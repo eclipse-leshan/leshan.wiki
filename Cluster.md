@@ -16,12 +16,12 @@ We don't explore DNS round robin load balancing, because the amount of state to 
 ## States
 * A DTLS connection contains a lot of states (fragment, epoch, handshake states, master key etc..)
 * CoAP states: MID, tokens
-* LWM2M: registrations, security parameters, observations.
+* LWM2M: registrations, security parameters, observations
 
 If we try to share all of those states we are going to greatly reduce the performance. We should try to keep some on the leshan instance.
 For example we can say the MID and most of the DTLS states (outside of the ones needed for DTLS resume) can be kept in the Leshan instance because the level3 state-full load-balancer will push all the UDP packets coming from the same source IP/port to the same Leshan instance.
 
-The re-meaning long term states to share would be: CoAP observations (Tokens), LWM2M registration, and parameters for starting a DTLS handshake.
+The remaining long term states to share would be: CoAP observations (Tokens), LWM2M registration, and parameters for starting a DTLS handshake.
 
 For a first step DTLS resume can be excluded because we can force the client into a full re-handshake (which is not so costly with PSK schemes).
 
