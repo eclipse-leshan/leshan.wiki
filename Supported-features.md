@@ -1,3 +1,5 @@
+Based on LWM2M 1.0 draft released the 2016-02-02.
+
 | Feature  | Status Server | Status Client |
 | ------------- | ------------- | ------------- |
 | Bootstrap (D.I.) | :green_heart: | :green_heart: |
@@ -6,6 +8,7 @@
 | Register update | :green_heart: | :green_heart: |
 | De-register | :green_heart: | :green_heart: |
 | Read | :green_heart: | :green_heart: |
+| Discover | :yellow_heart: | :no_entry: |
 | Write | :green_heart: | :green_heart: |
 | Write attributes | :no_entry: | :no_entry: |
 | Execute | :green_heart: | :green_heart: |
