@@ -23,7 +23,6 @@ Based on LWM2M 1.0 draft released the 2016-02-02.
 | Pre-Shared-Key | :green_heart: | :green_heart: |
 | Raw-Public-Key | :green_heart: | :green_heart: |
 | X.509 | :green_heart: | :green_heart: |
-| Pre-Shared-Key | :green_heart: | :green_heart: |
 | NoSec | :green_heart: | :green_heart: |
 | SMS | :no_entry: | :no_entry: |
 | Access control list | :no_entry: | :no_entry: |
