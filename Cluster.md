@@ -1,6 +1,5 @@
 # Leshan Cluster
 
-## TL;DR:
 Today a Leshan server cannot be easily deployed in a cluster for high-availability and scalability. This page list the modification to be done to Leshan and Californium and propose an example on how to deploy Leshan as a cluster.
 We will focus on the southbound interface: the device to server communication (CoAP).
 
