@@ -35,4 +35,4 @@ A first implementation based on [Redis](http://redis.io) will be proposed.
 **Scandium:** on a second step we can extract the information for re-handshaking and share it.
 
 ## Northbound interface
-![](clustering.mp4)
+![](cluster.gif)
