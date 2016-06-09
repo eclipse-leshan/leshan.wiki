@@ -46,4 +46,9 @@ The proposed solution is to use fan-out publishing in a broker. The request is p
 
 The client put a ticket id (a token) on the request and use it to correlate with the received fan-out responses.
 
-![](cluster.gif)
+![](cluster1.png)
+![](cluster2.png)
+![](cluster3.png)
+![](cluster4.png)
+![](cluster5.png)
+![](cluster6.png)
