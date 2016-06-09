@@ -35,4 +35,15 @@ A first implementation based on [Redis](http://redis.io) will be proposed.
 **Scandium:** on a second step we can extract the information for re-handshaking and share it.
 
 ## Northbound interface
+
+The northbound interface is the interface between the Leshan cluster and the end user, like an IoT backend.
+
+When you have a device connected to a server, only this server (which contains all the DTLS states) is able to communicate with the device.
+
+So when a northbound interface user send a request it should be "routed" to the server in charge of this client.
+
+The proposed solution is to use fan-out publishing in a broker. The request is published from the user to all the leshan server instanced and if one of the server sees it's a request for one of it's devices it needs to answer back to the client that it's going to process the request. Once the request is processed the server publish the result in the broker (still in fan-out).
+
+The client put a ticket id (a token) on the request and use it to correlate with the received fan-out responses.
+
 ![](cluster.gif)
