@@ -53,8 +53,11 @@ The client put a ticket id (a token) on the request and use it to correlate with
 ![](cluster5.png)
 ![](cluster6.png)
 
+(source: https://docs.google.com/presentation/d/1rGkpmPx_W37ojvlp6SL4oLuCkDlIAdd6XkTyHx2Li5k/edit?usp=sharing)
+
 ### HTTP API and Demo
 
 Since Leshan server exposes its capabilities from a broker interface (redis pub/sub, AMQP, etc..) the demo web UI will not be provided in the Leshan server.
 
 So for demo/testing the leshan-server-demo project can use an in memory implementation of the borker and tunnel this to the javascript UI using web-sockets.
+
