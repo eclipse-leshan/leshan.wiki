@@ -42,7 +42,7 @@ When you have a device connected to a server, only this server (which contains a
 
 So when a northbound interface user send a request it should be "routed" to the server in charge of this client.
 
-The proposed solution is to use fan-out publishing in a broker. The request is published from the user to all the leshan server instanced and if one of the server sees it's a request for one of it's devices it needs to answer back to the client that it's going to process the request. Once the request is processed the server publish the result in the broker (still in fan-out).
+The proposed solution is to use fan-out publishing in a broker. The request is published from the user to all the Leshan server instanced and if one of the server sees it's a request for one of it's devices it needs to answer back to the client that it's going to process the request. Once the request is processed the server publish the result in the broker (still in fan-out).
 
 The client put a ticket id (a token) on the request and use it to correlate with the received fan-out responses.
 
@@ -52,3 +52,9 @@ The client put a ticket id (a token) on the request and use it to correlate with
 ![](cluster4.png)
 ![](cluster5.png)
 ![](cluster6.png)
+
+### HTTP API and Demo
+
+Since Leshan server exposes its capabilities from a broker interface (redis pub/sub, AMQP, etc..) the demo web UI will not be provided in the Leshan server.
+
+So for demo/testing the leshan-server-demo project can use an in memory implementation of the borker and tunnel this to the javascript UI using web-sockets.
