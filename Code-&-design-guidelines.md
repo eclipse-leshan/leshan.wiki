@@ -18,6 +18,7 @@ In eclipse just do "File->Import" pick "Existing projects" and point to the dire
 * try hard to keep class and method names small
 * javadoc on every class for at least explaining purpose
 * javadoc on API public methods
+* favour final keyword only for class attributes
 
 ## Tests
 * explicit test name as a sentence in snake case not in camel case: not testSendMessage() but send_a_message_and_expect_a_response()
