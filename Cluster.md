@@ -26,8 +26,6 @@ The remaining long term states to share would be: CoAP observations (Tokens), LW
 
 For a first step DTLS resume can be excluded because we can force the client into a full re-handshake (which is not so costly with PSK schemes).
 
-A first implementation based on [Redis](http://redis.io) will be proposed.
-
 ### Code impacts
 
 **Leshan:** the registration store is already good, the only problem is the Observation registry.
@@ -63,3 +61,161 @@ Since Leshan server exposes its capabilities from a broker interface (redis pub/
 
 So for demo/testing the leshan-server-demo project can use an in memory implementation of the borker and tunnel this to the javascript UI using web-sockets.
 
+## Redis
+A first cluster implementation will be based on [Redis](http://redis.io).
+### Northbound API
+This API will be based on redis [Pub/Sub] (http://redis.io/topics/pubsub).
+#### Registration
+New registration event will be accessible on **LESHAN_REG_NEW** channel. The payload is the new registration.
+```javascript
+{
+    regDate: 1467883514122,
+    address: "127.0.0.1",
+    port: 60071,
+    regAddr: "0.0.0.0",
+    regPort: 5683,
+    lt: 30,
+    ver: "1.0",
+    bnd: "U",
+    ep: "myDevice",
+    regId: "ELP5Ql2v4b",
+    objLink: [{
+          "url": "/","at": {"rt": "oma.lwm2m"}
+      }, {
+          "url": "/1/0","at": {}
+      }, {
+          "url": "/3/0","at": {}
+      }, {
+          "url": "/6/0", "at": {}
+    }],
+    addAttr: {},
+    root: "/",
+    lastUp: 1467883514122
+}
+```
+Registration update event will be accessible on **LESHAN_REG_UP** channel.
+The payload is the new registration (regUpdated) and the registration update (regUpdate).
+```javascript
+{
+    regUpdate: {
+        regId: "ELP5Ql2v4b",
+        address: "127.0.0.1",
+        port: 60071
+    },
+    regUpdated: {
+        regDate: 1467883514122,
+        address: "127.0.0.1",
+        port: 60071,
+        regAddr: "0.0.0.0",
+        regPort: 5683,
+        lt: 30,
+        ver: "1.0",
+        bnd: "U",
+        ep: "myEndpoint",
+        regId: "ELP5Ql2v4b",
+        objLink: [{
+            url: "/", at: {rt: "oma.lwm2m"}
+        }, {
+            url: "/1/0", at: {}
+        }, {
+            url: "/3/0", at: {}
+        }, {
+            url: "/6/0", at: {}
+        }],
+        addAttr: {},
+        root: "/",
+        lastUp: 1467884189419
+    }
+}
+```
+
+De-registration event will be accessible on **LESHAN_REG_DEL** channel.
+The payload is the registration.
+```javascript
+{
+    regDate: 1467883514122,
+    address: "127.0.0.1",
+    port: 60071,
+    regAddr: "0.0.0.0",
+    regPort: 5683,
+    lt: 30,
+    ver: "1.0",
+    bnd: "U",
+    ep: "myDevice",
+    regId: "ELP5Ql2v4b",
+    objLink: [{
+          "url": "/","at": {"rt": "oma.lwm2m"}
+      }, {
+          "url": "/1/0","at": {}
+      }, {
+          "url": "/3/0","at": {}
+      }, {
+          "url": "/6/0", "at": {}
+    }],
+    addAttr: {},
+    root: "/",
+    lastUp: 1467883514122
+}
+```
+### Request/Response
+ The channel **LESHAN_REQ** is used to send request. The payload is a ticket for this request (ticket), the destination endpoint (ep) and the request to send (req)
+```javascript
+{
+  ep:"myEndpoint",
+  ticket:"8c90592249c74a9b8a2da5754145dcc0",
+  req:{
+    kind:"read",
+    path:"/3/0/1",
+    contentFormat:1541,
+  }
+}
+```
+ The channel **LESHAN_RESP** is used to receive response. Several message can be received on this channel.
+ 
+An Ack message which means that the request is handled by 1 instance in the cluster.
+
+```javascript
+{
+  ticket:"8c90592249c74a9b8a2da5754145dcc0",
+  ack:true
+}
+```
+An Error message which means that an error occurred on the instance which choose to handle the request.
+```javascript
+{
+  ticket:"8c90592249c74a9b8a2da5754145dcc0",
+  err:{
+    errorMessage:"an error message",
+  }
+}
+```
+A Response message with the response returned by the device.
+
+```javascript
+{
+  ticket:"8c90592249c74a9b8a2da5754145dcc0",
+  resp:{
+    kind: "read",
+    code: "CONTENT",
+    node: {
+        kind:"singleresource",
+        id:1,
+        type: "string",
+        value: "Lightweight M2M Client",
+    }
+  }
+}
+```
+or
+```javascript
+{
+  ticket:"8c90592249c74a9b8a2da5754145dcc0",
+  resp:{
+    kind: "read",
+    code: "NOT_FOUND",
+    errorMessage:"a custom CoAP error message",
+  }
+}
+```
+
+API to define: Timeout? cancel request ? observe ?
