@@ -28,4 +28,4 @@ Based on LWM2M 1.0 draft released the 2016-02-02.
 | NoSec | :green_heart: | :green_heart: |
 | SMS | :no_entry: | :no_entry: |
 | Access control list | :no_entry: | :no_entry: |
-| Queue Mode | :yellow_heart: | :no_entry: |
+| Queue Mode | :no_entry: | :no_entry: |
