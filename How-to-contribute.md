@@ -49,7 +49,7 @@ git checkout -b yourBranchName
 
 If you are coding with [eclipse](https://www.eclipse.org/downloads/eclipse-packages/), you should [configure it like this](https://github.com/eclipse/leshan/wiki/How-to-contribute#configure-eclipse).  
 We strongly advice you to read our [Code-&-design-guidelines](https://github.com/eclipse/leshan/wiki/Code-&-design-guidelines).  
-You should also have a look to the description of each [[Leshan modules]].
+You should also have a look to the description of each [Leshan modules](https://github.com/eclipse/leshan/wiki/Modules).
 
 You are now reading to modify Leshan !
 
