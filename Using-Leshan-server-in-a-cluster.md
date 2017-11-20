@@ -2,7 +2,7 @@ This page aims to regroup all information about using Leshan servers (Device man
 
 # Short answer
 ## Can I use Leshan Server in a cluster ?
-This is clearly not so easy, we face a lot of problems here which is detailed [below in this page](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster#consequences-at-southbound-interface). But doing more DTLS handshake and if you implements your kind [northbound interface](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster#terminology) this should be doable. Actually we do it in production. 
+This is clearly not so easy, we face a lot of problems here which is detailed [below in this page](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster#consequences-at-southbound-interface). But doing more DTLS handshake and if you implements your kind of [northbound interface](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster#terminology) this should be doable. Actually we do it in production. 
 
 ## Can I use Leshan Bootstrap Server in a cluster ? 
 You should easily be able to create a cluster of bootstrap servers. Just by implementing some shared stores (`BootstrapStore` and `SecurityStore`). There is no such implementation provided for now.
