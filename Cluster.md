@@ -1,3 +1,5 @@
+:warning: **This page is deprecated !** :warning: You should look at [this](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster) instead !
+
 # Leshan Cluster
 
 Today a Leshan server cannot be easily deployed in a cluster for high-availability and scalability. This page list the modification to be done to Leshan and Californium and propose an example on how to deploy Leshan as a cluster.
