@@ -26,6 +26,16 @@ The client put a ticket id (a token) on the request and use it to correlate with
 
 (source: https://docs.google.com/presentation/d/1rGkpmPx_W37ojvlp6SL4oLuCkDlIAdd6XkTyHx2Li5k/edit?usp=sharing)
 
+## How Leshan server instances know which request they should handle ?
+As you can see a Northbound request is broadcasted to each Leshan server instance and only one instance should handle it.
+In our current implementation we choose to give an ID to each Leshan server instance. When a client do a registration or an update, the instance which receive this request will store in Redis that this client is now handle by this server instance. 
+On deregistration we remove it.
+(see RedisTokenHandler)
+
+**What does it happen if an instance die ?**   
+- If you are using Queue mode the client should start its new communication with an update, so the instance which will receive this update will be the next instance in charge.
+- If you are not using Queue mode, all the request will be lost until client do a new registration or registration update. This is not exactly what we could expect... Note that if we find a way to enhance it allowing another instance to handle new requests, the DTLS session/connection is lost so a new DTLS connection should be established and so leshan server will act as DTLS client and device should act as DTLS server. 
+
 ### Northbound API
 This API will be based on redis [Pub/Sub] (http://redis.io/topics/pubsub).
 #### Registration
