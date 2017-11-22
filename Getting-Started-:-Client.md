@@ -93,7 +93,8 @@ initializer.setInstancesForObject(LwM2mId.DEVICE, new Device("Eclipse Leshan", "
 initializer.setInstancesForObject(7, new ConnectivityStatistics());
 
 // add it to the client
-builder.setObjects(initializer.create(LwM2mId.SECURITY,LwM2mId.SERVER, LwM2mId.DEVICE, 7));
+// DO NOT FORGET TO ASK TO CREATE THE NEW OBJECT "7"
+builder.setObjects(initializer.create(7, LwM2mId.SECURITY,LwM2mId.SERVER, LwM2mId.DEVICE));
 ```
 
 ## To go further
