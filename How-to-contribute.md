@@ -47,7 +47,7 @@ then create a new branch for your feature.
 git checkout -b yourBranchName
 ```
 
-If you are coding with [eclipse](https://www.eclipse.org/downloads/eclipse-packages/), you should [configure it like this](https://github.com/eclipse/leshan/wiki/How-to-contribute#configure-eclipse).  
+If you are coding with [eclipse](https://www.eclipse.org/downloads/eclipse-packages/), you should [configure it like this](https://github.com/eclipse/leshan/wiki/Code-&-design-guidelines#eclipse-workspace-setup).  
 We strongly advice you to read our [Code-&-design-guidelines](https://github.com/eclipse/leshan/wiki/Code-&-design-guidelines).  
 You should also have a look to the description of each [Leshan modules](https://github.com/eclipse/leshan/wiki/Modules).
 
@@ -70,32 +70,15 @@ You should also consider to write some [JUnit](http://junit.org/junit4/) tests.
 ## Share it !
 Commit your changes in your feature branches (do not forgot to [sign it](https://github.com/eclipse/leshan/wiki/How-to-contribute#legal-stuff-)), then push it to your remote fork.
 
-Now you need to [send a pull-request](https://help.github.com/articles/about-pull-requests/).  
+Now you need to [send a pull-request](https://help.github.com/articles/about-pull-requests/).
 :warning: Do not use this branch for any **other** development, otherwise further changes that you make will be visible in the PR.
 
 ## Refine it!
 Committers/Users will review it and give you some feedbacks.  
-To fix your code depending on their remarks, **no need** to create a new PR.  
+You should also review it yourself to be sure this is readable for committers. If not fix before the first comment.
+To fix your code, **no need** to create a new PR.  
 Just modify your works in the same git branch then push it again.  
 
 You can even rewrite your git history if you want using rebase and push --force : 
 - https://anavarre.net/how-to-rebase-a-github-pull-request/
 - https://help.github.com/articles/about-git-rebase/
-
-
-
-# Configure Eclipse
-You need to add the M2_REPO to your java classpath variables. To do that you can execute the following command:
-
-```
-mvn -Declipse.workspace=<path-to-eclipse-workspace> eclipse:add-maven-repo
-```
-An eclipse restart is needed (if you already have it open).
-
-You can also do that inside eclipse: From the menu bar, select Window > Preferences. Select the *Java > Build Path > Classpath Variables* page.
-
-Now, you need to "eclipsify" leshan java projects,so run:
-
-```
-mvn eclipse:eclipse
-```
