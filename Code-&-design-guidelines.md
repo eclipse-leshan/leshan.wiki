@@ -1,8 +1,20 @@
 This page try to collect all the Leshan development rules and good practices.
 
 ## Eclipse workspace setup
+You need to add the M2_REPO to your java classpath variables. To do that you can execute the following command:
+```
+mvn -Declipse.workspace=<path-to-eclipse-workspace> eclipse:add-maven-repo
+```
+You must to restart eclipse(if you was opened).
 
-At the  project root, run "mvn eclipse:eclipse" it will generate the project files and classpath with the correct code formater.
+You can also do that inside eclipse: From the menu bar, select Window > Preferences. Select the *Java > Build Path > Classpath Variables* page.
+
+Now, you need to "eclipsify" leshan java projects,so run:
+
+```
+mvn eclipse:eclipse
+```
+It will generate the project files and classpath with the correct code formater.
 
 In eclipse just do "File->Import" pick "Existing projects" and point to the directory where you cloned the Leshan project.
 
