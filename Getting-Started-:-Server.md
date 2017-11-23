@@ -83,4 +83,4 @@ public void registered(Registration registration, Registration previousReg,
 ```
 
 ## To go further
-You can have a look to the code of our client demo: `LeshanServerDemo`. 
+You can have a look to the code of our server demo: `LeshanServerDemo` in `leshan-server-demo`. 
