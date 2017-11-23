@@ -98,4 +98,4 @@ builder.setObjects(initializer.create(7, LwM2mId.SECURITY,LwM2mId.SERVER, LwM2mI
 ```
 
 ## To go further
-You can have a look to the code of our client demo: `LeshanClientDemo`. 
+You can have a look to the code of our client demo: `LeshanClientDemo` in `leshan-client-demo`. 
