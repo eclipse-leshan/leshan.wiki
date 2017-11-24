@@ -6,6 +6,6 @@ The project also provides a client, a server and a bootstrap server demonstratio
 This wiki contains all the official documentation about Leshan.
 This is not so much for now ... but we will enhance it !
 
-Before to start we largely advice you to take a look at our **[readme](https://github.com/eclipse/leshan/blob/master/README.md)** and the [OMA Lightweight M2M](http://technical.openmobilealliance.org/Technical/release_program/lightweightM2M_v1_0.aspx) specification.
+Before to start we largely advice you to take a look at our **[readme](https://github.com/eclipse/leshan/blob/master/README.md)** and the [OMA Lightweight M2M  specification](http://www.openmobilealliance.org/release/LightweightM2M/V1_0_1-20170704-A/OMA-TS-LightweightM2M-V1_0_1-20170704-A.pdf).
 
 To go futher look at the sidebar on your right. 👉
