@@ -75,7 +75,7 @@ Now you need to [send a pull-request](https://help.github.com/articles/about-pul
 
 ## Refine it!
 Committers/Users will review it and give you some feedbacks.  
-You should also review it yourself to be sure this is readable for committers. If not fix before the first comment.
+You should also review it yourself to be sure this is readable for committers. If this is not, don't wait for comment and fix it.
 To fix your code, **no need** to create a new PR.  
 Just modify your works in the same git branch then push it again.  
 
