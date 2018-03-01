@@ -1,0 +1,1 @@
+TODO create a wiki page explaining how using `ClientAwakeTimeProvider` for dynamic awake time.
