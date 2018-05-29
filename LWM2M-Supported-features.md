@@ -62,7 +62,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 |   | Server | Client|
 | ------------- | ------------- |------------- |
 | UDP | :green_heart: | :green_heart: |
-| Queue Mode | :green_heart: [#191](https://github.com/eclipse/leshan/issues/191) | :no_entry: |
+| Queue Mode | :green_heart: | :no_entry: |
 | SMS | :no_entry: | :no_entry: |
 
 ### Bootstrap
