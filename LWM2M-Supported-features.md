@@ -47,7 +47,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Object Instance | :green_heart: | :green_heart: | :green_heart: |
 | Single Resource | :green_heart: | :green_heart: | :green_heart: |
 | Multi-instance Resource | :green_heart: | :green_heart: | :green_heart: |
-| Object Version | :no_entry: | :no_entry: | :no_entry: |
+| Object Version | :yellow_heart: [#438](https://github.com/eclipse/leshan/pull/438) | :no_entry: | :green_heart: |
 | Reusable Resource | :no_entry: [#329](https://github.com/eclipse/leshan/issues/329) |  |  |
 
 # Security
@@ -62,7 +62,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 |   | Server | Client|
 | ------------- | ------------- |------------- |
 | UDP | :green_heart: | :green_heart: |
-| Queue Mode | :no_entry: [#191](https://github.com/eclipse/leshan/issues/191) | :no_entry: |
+| Queue Mode | :green_heart: [#191](https://github.com/eclipse/leshan/issues/191) | :no_entry: |
 | SMS | :no_entry: | :no_entry: |
 
 ### Bootstrap
