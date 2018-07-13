@@ -10,7 +10,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 |   | Server | Client | Server Demo | Client Demo |
 | ------------- | ------------- | ------------- |------------- |------------- |
 | Register | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
-| Register update | :green_heart: | :yellow_heart: [#433](https://github.com/eclipse/leshan/issues/433) [#434](https://github.com/eclipse/leshan/issues/434) | :green_heart: | :yellow_heart: |
+| Register update | :green_heart: | :yellow_heart: [#433](https://github.com/eclipse/leshan/issues/433) [#434](https://github.com/eclipse/leshan/issues/434) | :green_heart: | :yellow_heart: [#453](https://github.com/eclipse/leshan/issues/453)|
 | De-register | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 
 ## Device Management
@@ -21,8 +21,8 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Execute | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | Create | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | Delete | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
-| Write attributes | :green_heart: | :no_entry: | :no_entry: [#341](https://github.com/eclipse/leshan/issues/341)| :no_entry: |
-| Discover | :green_heart: | :yellow_heart: [#369](https://github.com/eclipse/leshan/issues/369) |:yellow_heart: [#432](https://github.com/eclipse/leshan/issues/432)|:yellow_heart: |
+| Write attributes | :green_heart: | :no_entry: [#534](https://github.com/eclipse/leshan/issues/534) | :no_entry: [#341](https://github.com/eclipse/leshan/issues/341)| :no_entry: |
+| Discover | :green_heart: | :yellow_heart: [#534](https://github.com/eclipse/leshan/issues/534) |:yellow_heart: [#536](https://github.com/eclipse/leshan/issues/536)|:yellow_heart: |
 
 ## Information Reporting
 |   | Server | Client | Server Demo | Client Demo |
@@ -47,7 +47,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Object Instance | :green_heart: | :green_heart: | :green_heart: |
 | Single Resource | :green_heart: | :green_heart: | :green_heart: |
 | Multi-instance Resource | :green_heart: | :green_heart: | :green_heart: |
-| Object Version | :yellow_heart: [#438](https://github.com/eclipse/leshan/pull/438) | :no_entry: | :green_heart: |
+| Object Version | :yellow_heart: [#535](https://github.com/eclipse/leshan/pull/535) | :no_entry: | :green_heart: |
 | Reusable Resource | :no_entry: [#329](https://github.com/eclipse/leshan/issues/329) |  |  |
 
 # Security
@@ -55,7 +55,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | ------------- | ------------- | ------------- |------------- |
 | NoSec | :green_heart: | :green_heart: |:green_heart:|
 | Pre-Shared-Key | :green_heart: | :green_heart: |:green_heart:|
-| Raw-Public-Key | :green_heart: | :yellow_heart: |:no_entry: [#435](https://github.com/eclipse/leshan/issues/435) |
+| Raw-Public-Key | :green_heart: | :yellow_heart: [#537](https://github.com/eclipse/leshan/issues/537) |:no_entry: [#435](https://github.com/eclipse/leshan/issues/435) |
 | X.509 | :green_heart: | :yellow_heart: [#431](https://github.com/eclipse/leshan/issues/431)|:no_entry: [#436](https://github.com/eclipse/leshan/issues/436) |
 
 # Transport binding and mode
@@ -86,8 +86,8 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 # Attributes
 |   | Server |  Client|
 | ------------- | ------------- | ------------- |
-| Version | :no_entry: | :no_entry: |
-| Dimension | :no_entry: | :no_entry: |
+| Version | :green_heart: | :green_heart: |
+| Dimension | :green_heart: | :no_entry: |
 | Minimum Period | :green_heart: | :no_entry: |
 | Maximum Period | :green_heart: | :no_entry: |
 | GreateThan | :green_heart: | :no_entry: |
