@@ -55,7 +55,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | ------------- | ------------- | ------------- |------------- |
 | NoSec | :green_heart: | :green_heart: |:green_heart:|
 | Pre-Shared-Key | :green_heart: | :green_heart: |:green_heart:|
-| Raw-Public-Key | :green_heart: | :yellow_heart: [#537](https://github.com/eclipse/leshan/issues/537) | :green_heart: |
+| Raw-Public-Key | :green_heart: | :green_heart: | :green_heart: |
 | X.509 | :green_heart: | :yellow_heart: [#431](https://github.com/eclipse/leshan/issues/431)|:no_entry: [#436](https://github.com/eclipse/leshan/issues/436) |
 
 # Transport binding and mode
