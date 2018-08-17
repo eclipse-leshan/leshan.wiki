@@ -24,6 +24,13 @@ To find coordonates(x,y) of an elliptic curve public key, you can look at this [
 ## X509   :scroll:
 (Not yet available)
 
+## Get hexa string from file
+### On Linux
+To get hexa string :
+```
+xxd -p -c 512 cpubk.der
+```
+
 ## Credential file formats
 To try to find your way in the jungle of credentials file format your could have a look at :  
  - https://tls.mbed.org/kb/cryptography/asn1-key-structures-in-der-and-pem
