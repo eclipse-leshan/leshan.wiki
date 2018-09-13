@@ -22,7 +22,7 @@ For further information about Elliptic curves and OpenSSL, refer to [openSSL wik
 To find coordonates(x,y) of an elliptic curve public key, you can look at this [post](https://davidederosa.com/basic-blockchain-programming/elliptic-curve-keys/).  
 
 ## X509   :scroll:
-(Not yet available)
+(Not yet done but you could have a look at [how we do for our integration tests](https://github.com/eclipse/leshan/tree/X509_client_support/leshan-integration-tests/credentials))
 
 ## Get hexa string from file
 ### On Linux
