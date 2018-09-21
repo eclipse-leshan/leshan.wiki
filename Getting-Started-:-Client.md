@@ -39,7 +39,7 @@ If you execute this code (with internet access), you should see something like t
 That's means that you are successfully register your client to the leshan sandbox. You can check if you see your device [in the web UI](http://leshan.eclipse.org/#/clients) and you can play with it (Read or Write on Device object).
 
 ### Create my own objects
-By default the Leshan client is created with mandatory objects (Security, Server and Device) by using the `ObjectsInitializer` to create it.
+By default the Leshan client is created with mandatory objects (Security, Server and Device). Internally it uses the `ObjectsInitializer` to create this object, like this :
 ```java
 // create objects
 ObjectsInitializer initializer = new ObjectsInitializer();
