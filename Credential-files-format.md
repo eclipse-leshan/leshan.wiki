@@ -31,7 +31,8 @@ openssl ecparam -out keys.pem -name prime256v1 -genkey
 ```
 To create a self-signed certificate
 ```
-openssl req -x509 -new -key keys.pem -sha256 -days 36500 -outform DER -out self_signed_cert.der
+openssl req -x509 -new -key keys.pem -sha256 -days 36500 \
+                       -outform DER -out self_signed_cert.der
 ```
 
 ## Get string value from file
