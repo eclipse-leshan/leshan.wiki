@@ -28,7 +28,7 @@ But this mapping expired after a configurable timeout(last time we check LVS def
 
 ## Shared Stores
 Here is short description of what could be shared or not shared thought instances :
-- At **DTLS/Scandium** level : there is no shared state. DTLS session or connection is not shared. 
+- At **DTLS/Scandium** level : By default there is no shared state. DTLS session or connection is not shared. Scandium provide a way to share Session via [SessionCache](https://github.com/eclipse/californium/blob/2.0.x/scandium-core/src/main/java/org/eclipse/californium/scandium/dtls/SessionCache.java) but we never experiment it.
 - At **CoAP/Californium** level : The only state shared is about observation. MID/Token for short living request could not be shared.
 - At **LWM2M/Leshan** level : we share registrations, observations, bootstrap configuration and security information. 
 
@@ -44,7 +44,7 @@ So,
 One exception, observe notification could be sent to any leshan-server-instance as registration and observation state was shared between instances.
 
 ### DTLS session and connection
-DTLS session and connection are not shared. So if client send encrypted packet to a different Leshan server instance than the one which established the connection, this packet will be ignored as this server instance will not be able to decrypt it.
+DTLS connection are not shared. So if client send encrypted packet to a different Leshan server instance than the one which established the connection, this packet will be ignored as this server instance will not be able to decrypt it.
 
 **What are consequences of this ?**
 That's mean if LVS UDP timed-out, client should re-do a full handshake.
@@ -58,7 +58,8 @@ Keep this in mind when you configure the LVS UDP timeout.
 We will see below that this have also impact the northbound API !
 
 **Can I use DTLS Session resumption ?**
- You could try to use session resumption but there is a lot of chance that you don't fall on the same server instance and as DTLS session are not shared, so this will often end up with a full handshake.
+ You could try to use session resumption but there is a lot of chance that you don't fall on the same server instance and as DTLS session are not shared, this will end up with a full handshake.
+(Using [SessionCache](https://github.com/eclipse/californium/blob/2.0.x/scandium-core/src/main/java/org/eclipse/californium/scandium/dtls/SessionCache.java) to share session state could solve this issue but we never experiment it)
 
 ## Consequences at Northbound interface
 Here is a simple way to defined the northbound interface. We have one or several northbound client(s) which are probably kind of backend or UI component. This northbound client can be notified for event (registration, observe notification) and can ask for sending request.  
