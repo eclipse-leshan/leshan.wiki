@@ -3,7 +3,7 @@ This page aims to explain how to Leshan Server behave after a restart/crash or r
 # Persistent state
 
 Here is a short description of what could be persisted or not with Leshan.
-- At **DTLS/Scandium** level : By default there is no persisted state. DTLS session or connection is not persisted. Scandium provide a way to persist Session via [SessionCache](https://github.com/eclipse/californium/blob/2.0.x/scandium-core/src/main/java/org/eclipse/californium/scandium/dtls/SessionCache.java), we never experiment it but you can try it with Leshan.
+- At **DTLS/Scandium** level : By default there is no persisted state. DTLS session or connection is not persisted. Scandium provide a way to persist Session but we never tested it. (see below  for more details)
 - At **CoAP/Californium** level : The only state which could be persisted is about observation. MID/Token for short living request can not be persist.
 - At **LWM2M/Leshan** level : we could persist registrations, observations, bootstrap configuration and security information by implemented corresponding store.
 
@@ -28,7 +28,7 @@ A full handshake create a new session with a corresponding connection.
 A session can be reused to create new connection using abbreviated handshake (also called session resumption).
 Session resumption allow to save some cryptographic parameters transfer and computation (saving some latency, CPU and bandwidth). The benefits is mainly present for X509 where certificates can be very large. For PSK there is almost no benefits...
 
-By default session is not persisted. But as explained above, Scandium provides a way to do that.
+By default session is not persisted. But Scandium provides a way to do that. Look at [SessionCache](https://github.com/eclipse/californium/blob/2.0.x/scandium-core/src/main/java/org/eclipse/californium/scandium/dtls/SessionCache.java) and if your server will act as DTLS client (as explained above), you should probably implements [ClientSessionCache](https://github.com/eclipse/californium/blob/2.0.x/scandium-core/src/main/java/org/eclipse/californium/scandium/dtls/ClientSessionCache.java) too.
 
 ### For CoAP (Californium)
 Californium handles some states in memory like MID and token.
