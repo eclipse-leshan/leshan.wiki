@@ -1,12 +1,11 @@
-The page regroups all information/questions relative to observation mechanism in LWM2M 1.0.
- 
+The page regroups all information/questions relative to observation mechanism in LWM2M 1.0.  
 
 # The spirit of observe feature
 
 The LWM2M observation feature is based on CoAP Observe.  
 :warning: With observation, the LWM2M server acts the CoAP client and the LWM2M client acts the CoAP server.
 
-This is how [Observing Resources in CoAP - RFC 7641](https://tools.ietf.org/html/rfc7641) specifies this feature :
+This is how [Observing Resources in CoAP - RFC 7641](https://tools.ietf.org/html/rfc7641) describes this feature :
 
     This document specifies a simple protocol extension for CoAP that enables 
     CoAP clients to "observe" resources, i.e., to retrieve a representation of 
@@ -48,7 +47,17 @@ Generally the RST message is sent when a notification is received about an obser
 What could happen ?
 1. the observe relation does not exist.
 2. the observe relation was cancelled. (and so does not exist anymore)
-3. the notification does not match (see Request/Notifications Matching above).
+3. the notification does not match (see [Request/Notifications Matching](https://github.com/eclipse/leshan/wiki/LWM2M-Observe#requestnotifications-matching) above).
 
-The 3. could happen if IP address/port change at client side (for unsecure connection) or if DTLS identity changes. 
+The 3. could happen if IP address/port change at client side (for unsecure connection) or if DTLS identity changes.  
 This could also be a bug/bad implementation at client or server side.
+
+# I want Leshan Client to send CON notifications
+There is now way to configure the use of CON or NON by resource/object for now.  
+But there a way to configure this for whole system using californium NetworkConfig.
+
+There is 2 parameters about that :  
+`NOTIFICATION_CHECK_INTERVAL_COUNT` (default 100) : number of NON (-1) notifications between 2 CON notifications.
+`NOTIFICATION_CHECK_INTERVAL`(default 86400000ms = 1d) : number of seconds between 2 CON notifications.
+
+(see [#564](https://github.com/eclipse/leshan/issues/564))
