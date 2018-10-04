@@ -26,7 +26,7 @@ See [Using-Leshan-server-in-a-cluster](https://github.com/eclipse/leshan/wiki/Us
 ## All questions relative to LWM2M observe.
 See [LWM2M observe](https://github.com/eclipse/leshan/wiki/LWM2M-Observe).
 
-## Will Leshan support LWM2M 1.0.?
+## Will Leshan support LWM2M 1.1 ?
 See https://github.com/eclipse/leshan/issues/563.
 
 ## What is the difference between MQTT and LWM2M ?
