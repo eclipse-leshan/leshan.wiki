@@ -43,27 +43,9 @@ So what happen after a restart ?
 - deduplication of old messages is not possible. Generally this is not an issue as duplicate messages do not cross the DTLS layer as connection is lost...
 - retransmission(reliability) of outgoing messages is lost.
 - response of request sent before the restart can not be handled.
-- for observe, once the relation is established, notification could be handle after a reboot. (see more detailed above)
+- for observe, once the relation is established, notification could be handle after a reboot. (see more detailed below)
 
 ### For LWM2M (Leshan)
-Registration could be persisted and so could survive to a restart.
-Observation could be persisted with registration (see more detailed above)
-
-### More detailed about observation/notifications
-A digression will be necessary to better understand the way Leshan works with notifications.
-
-The [CoAP Observe RFC](https://tools.ietf.org/html/rfc7641) is very strict about request/notification matching over DTLS. Maybe a bit too strict. This brings to frictions with real world and some LWM2M features.  
-It says : 
-_"All notifications resulting from a GET request with an Observe Option MUST be returned within the same epoch of the same connection as the request."_
-This means that if you lost the DTLS connection, observe relation is lost...
-
-This problem is discussed at OMA (see [here](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues/177)) and IETF (see [there](https://www.ietf.org/mail-archive/web/core/current/msg08825.html)).
-
-At IETF, core team seems to be aware about the issue but we don't see any proposition to change this for now.
-
-At OMA, the solution was to strictly linked session lifetime and registration lifetime which does not really respect the CoAP Observe RFC too. This allows notification to be handled after an abbreviated handshake but not after a full-handshake...
-
-Faced with this situation, the Californium team chose to go with a fully customizable way to match requests and responses/notifications. (see [EndpointContextMatcher](https://github.com/eclipse/californium/blob/2.0.x/element-connector/src/main/java/org/eclipse/californium/elements/EndpointContextMatcher.java))  
-At Leshan side, we chose to use the flexibility offered by Californium to relaxed by default the CoAP observe constraint(up to you to make it stricter if you prefer). We currently accept notifications if the DTLS identity is the same as the one linked to the registration. So this means if you do a full handshake, meaning having a new DTLS connection/session, we will accept your notification as long as you are using the good DTLS identity.
-
-This allow to keep observation relationship after a restart even if you don't persist DTLS connection or session.
+Registration could be persisted and so could survive to a restart.  
+Observation could be persisted with registration.  
+To better understand what happen for observation/notification you could have a look at [this](https://github.com/eclipse/leshan/wiki/LWM2M-Observe#requestnotifications-matching).
