@@ -30,7 +30,9 @@ But this mapping expired after a configurable timeout(last time we check LVS def
 Here is short description of what could be shared or not shared thought instances :
 - At **DTLS/Scandium** level : By default there is no shared state. DTLS session or connection is not shared. Scandium provide a way to share Session via [SessionCache](https://github.com/eclipse/californium/blob/2.0.x/scandium-core/src/main/java/org/eclipse/californium/scandium/dtls/SessionCache.java) but we never experiment it.
 - At **CoAP/Californium** level : The only state shared is about observation. MID/Token for short living request could not be shared.
-- At **LWM2M/Leshan** level : we share registrations, observations, bootstrap configuration and security information. 
+- At **LWM2M/Leshan** level : we share registrations, observations, bootstrap configuration and security information.
+
+_(You could also look at [Failover wiki page](https://github.com/eclipse/leshan/wiki/Server-Failover))_
 
 ## Consequences at southbound interface
 ### CoAP Request/response
