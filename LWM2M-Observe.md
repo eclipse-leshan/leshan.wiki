@@ -24,7 +24,10 @@ An OBSERVE request is pretty much the same as a GET request. The response from o
 
 Notifications are just other responses to the original OBSERVE request.
 
-# Request/Notifications Matching 
+# Request/Notifications Matching
+In all case token is used to match request and notification, but this is not the only data used.
+
+### For DTLS
 The [CoAP Observe RFC](https://tools.ietf.org/html/rfc7641) is very strict about request/notification matching over DTLS. Maybe a bit too strict. This brings to frictions with real world and some LWM2M features.  
 It says : 
 _"All notifications resulting from a GET request with an Observe Option MUST be returned within the same epoch of the same connection as the request."_
@@ -41,6 +44,24 @@ At Leshan side, we chose to use the flexibility offered by Californium to relaxe
 
 This allow to keep observation relationship after a restart even if you don't persist DTLS connection or session.  
 See [Server Failover](https://github.com/eclipse/leshan/wiki/Server-Failover) wiki page for more details.
+
+### For UDP (without security)
+The CoAP Observe RFC is less explicit for unsecured channel but the [CoAP 7252 RFC](https://tools.ietf.org/html/rfc7252#section-2.1) say :
+
+    Regardless of how a response is sent, it is matched to the request by
+    means of a token that is included by the client in the request, along
+    with additional address information of the corresponding endpoint.
+
+So this means IP address/port must be the same. This is the default behavior of Californium and Leshan for UDP (without DTLS).
+
+If you want to only use token for matching, you could use the `NetworkConfig` and set the `RESPONSE_MATCHING` from 
+`STRICT` to `RELAXED`.
+```java
+coapConfig = LeshanServerBuilder.createDefaultNetworkConfig();
+coapConfig.set(NetworkConfig.Keys.RESPONSE_MATCHING, MatcherMode.RELAXED);
+builder.setCoapConfig(coapConfig);
+```
+(You could also consider to implement your own [EndpointContextMatcher](https://github.com/eclipse/californium/blob/2.0.x/element-connector/src/main/java/org/eclipse/californium/elements/EndpointContextMatcher.java))
 
 # My device receive RST CoAP Message ?
 Generally the RST message is sent when a notification is received about an observe relation which does not exist at server side. 
@@ -59,5 +80,12 @@ But there a way to configure this for whole system using californium NetworkConf
 There is 2 parameters about that :  
 `NOTIFICATION_CHECK_INTERVAL_COUNT` (default 100) : number of NON (-1) notifications between 2 CON notifications.
 `NOTIFICATION_CHECK_INTERVAL`(default 86400000ms = 1d) : number of seconds between 2 CON notifications.
+
+```java
+coapConfig = LeshanServerBuilder.createDefaultNetworkConfig();
+coapConfig.set(NetworkConfig.Keys.NOTIFICATION_CHECK_INTERVAL_COUNT, value);
+coapConfig.set(NetworkConfig.Keys.NOTIFICATION_CHECK_INTERVAL, anotherValue);
+builder.setCoapConfig(coapConfig);
+```
 
 (see [#564](https://github.com/eclipse/leshan/issues/564))
