@@ -15,7 +15,7 @@ This is how [Observing Resources in CoAP - RFC 7641](https://tools.ietf.org/html
     the state observed by each client and the actual resource state at
     the server.
 
-This was not thought as a way to send data from device to server but more as a best-effort way for a peer to keep aware of foreign peer resource value over the time.
+This was not thought as a way to send data from device to server but more as a best-effort way for a peer to keep aware of foreign peer resource value over the time. In other words, RFC 7641 tries to sync the "most recent state" and doesn't care about a "complete history".
 
 The fine detail is that the protocol could ignore some responses/notifications if they are older(out-of-date) than the last received. (This could happen with UDP as packet order is not warranty)
 
