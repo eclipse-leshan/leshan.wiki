@@ -4,5 +4,4 @@ ________________________
 **[[How to contribute]]**  
 **[[LWM2M supported features]]**  
 **[[Roadmap]]**  
-**[[Using Leshan server in a cluster]]**  
 **[[F.A.Q.]]**
