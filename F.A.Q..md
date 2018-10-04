@@ -26,6 +26,9 @@ See [Using-Leshan-server-in-a-cluster](https://github.com/eclipse/leshan/wiki/Us
 ## All questions relative to LWM2M observe.
 See [LWM2M observe](https://github.com/eclipse/leshan/wiki/LWM2M-Observe).
 
+## Will Leshan support LWM2M 1.0.?
+See https://github.com/eclipse/leshan/issues/563.
+
 ## What is the difference between MQTT and LWM2M ?
 1. LWM2M and MQTT are not really at same level. This would be more relevant to compare CoAP and MQTT. MQTT is just a communication protocol and does not define data meaning. LWM2M talk about device, location, firmware update, bootstrap devices ... This makes probably MQTT more flexible but less interoperable than LWM2M. Some time ago there was discussion about doing LWM2M over MQTT. (like there is LWM2M over CoAP+tcp in LWM2M v1.1)
 
