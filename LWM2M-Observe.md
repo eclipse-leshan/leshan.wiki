@@ -1,0 +1,54 @@
+The page regroups all information/questions relative to observation mechanism in LWM2M 1.0.
+ 
+
+# The spirit of observe feature
+
+The LWM2M observation feature is based on CoAP Observe.  
+:warning: With observation, the LWM2M server acts the CoAP client and the LWM2M client acts the CoAP server.
+
+This is how [Observing Resources in CoAP - RFC 7641](https://tools.ietf.org/html/rfc7641) specifies this feature :
+
+    This document specifies a simple protocol extension for CoAP that enables 
+    CoAP clients to "observe" resources, i.e., to retrieve a representation of 
+    a resource and keep this representation updated by the server over a period of
+    time.  The protocol follows a best-effort approach for sending new
+    representations to clients and provides eventual consistency between
+    the state observed by each client and the actual resource state at
+    the server.
+
+This was not thought as a way to send data from device to server but more as a best-effort way for a peer to keep aware of foreign peer resource value over the time.
+
+The fine detail is that the protocol could ignore some responses/notifications if they are older(out-of-date) than the last received. (This could happen with UDP as packet order is not warranty)
+
+# CoAP GET vs OBSERVE 
+An OBSERVE request is pretty much the same as a GET request. The response from one should be the same than the other. The exception is the observe option which is used to say : "ok the observe relation is established".
+
+Notifications are just other responses to the original OBSERVE request.
+
+# Request/Notifications Matching 
+The [CoAP Observe RFC](https://tools.ietf.org/html/rfc7641) is very strict about request/notification matching over DTLS. Maybe a bit too strict. This brings to frictions with real world and some LWM2M features.  
+It says : 
+_"All notifications resulting from a GET request with an Observe Option MUST be returned within the same epoch of the same connection as the request."_
+This means that if you lost the DTLS connection, observe relation is lost...
+
+This problem is discussed at OMA (see [here](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues/177)) and IETF (see [there](https://www.ietf.org/mail-archive/web/core/current/msg08825.html)).
+
+At IETF, core team seems to be aware about the issue but we don't see any proposition to change this for now.
+
+At OMA, the solution was to strictly linked session lifetime and registration lifetime which does not really respect the CoAP Observe RFC too. This allows notification to be handled after an abbreviated handshake but not after a full-handshake...
+
+Faced with this situation, the Californium team chose to go with a fully customizable way to match requests and responses/notifications. (see [EndpointContextMatcher](https://github.com/eclipse/californium/blob/2.0.x/element-connector/src/main/java/org/eclipse/californium/elements/EndpointContextMatcher.java))  
+At Leshan side, we chose to use the flexibility offered by Californium to relaxed by default the CoAP observe constraint(up to you to make it stricter if you prefer). We currently accept notifications if the DTLS identity is the same as the one linked to the registration. So this means if you do a full handshake, meaning having a new DTLS connection/session, we will accept your notification as long as you are using the good DTLS identity.
+
+This allow to keep observation relationship after a restart even if you don't persist DTLS connection or session.  
+See [Server Failover](https://github.com/eclipse/leshan/wiki/Server-Failover) wiki page for more details.
+
+# My device receive RST CoAP Message ?
+Generally the RST message is sent when a notification is received about an observe relation which does not exist at server side. 
+What could happen ?
+1. the observe relation does not exist.
+2. the observe relation was cancelled. (and so does not exist anymore)
+3. the notification does not match (see Request/Notifications Matching above).
+
+The 3. could happen if IP address/port change at client side (for unsecure connection) or if DTLS identity changes. 
+This could also be a bug/bad implementation at client or server side.
