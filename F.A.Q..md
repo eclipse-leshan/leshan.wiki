@@ -23,7 +23,7 @@ See [Server Failover](https://github.com/eclipse/leshan/wiki/Server-Failover).
 ## Using Leshan Server in a Cluster ?
 See [Using-Leshan-server-in-a-cluster](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster).
 
-## All questions relative to LWM2M observer.
+## All questions relative to LWM2M observe.
 See [LWM2M observe](https://github.com/eclipse/leshan/wiki/LWM2M-Observe).
 
 ## What is the difference between MQTT and LWM2M ?
