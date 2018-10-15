@@ -30,7 +30,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Observe | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | Passive Cancel observation | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | Active Cancel observation | :no_entry: | :no_entry: | :no_entry: | :no_entry: |
-| Notify | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
+| Notify | :green_heart: | :yellow_heart: [#596](https://github.com/eclipse/leshan/issues/596) | :green_heart: | :yellow_heart: [#596](https://github.com/eclipse/leshan/issues/596) |
 
 # Format
 |   | Server | Bootstrap Server | Client|
@@ -62,7 +62,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 |   | Server | Client|
 | ------------- | ------------- |------------- |
 | UDP | :green_heart: | :green_heart: |
-| Queue Mode | :green_heart: | :no_entry: |
+| Queue Mode | :green_heart: | :no_entry: [#596](https://github.com/eclipse/leshan/issues/596) |
 | SMS | :no_entry: | :no_entry: |
 
 ### Bootstrap
