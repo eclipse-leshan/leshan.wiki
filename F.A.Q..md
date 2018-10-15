@@ -2,6 +2,8 @@
 Leshan demos are a good way to explore LWM2M or quickly test interoperability but this should not be reused for production. This are just demos. There is no effort about scalability and they could be completely modify between 2 releases.  
 However you could look at the code as an example of the Leshan API.
 
+(It's still not clear see this [discussion](https://www.eclipse.org/lists/leshan-dev/msg01007.html))
+
 ## Is there a REST API for leshan-*server-demo ?
 Yes, there is, but as explained above we don't encourage you to use it. This API is just here to be used by our Web UI demos.
 
