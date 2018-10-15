@@ -89,3 +89,6 @@ builder.setCoapConfig(coapConfig);
 ```
 
 (see [#564](https://github.com/eclipse/leshan/issues/564))
+
+# Could I store notification when device is off-line ?
+see : #595
