@@ -16,17 +16,28 @@ E.g. :
 
 To explore all the API, the easy way is to use web development tools of your browser(like firefox) and see REST request sent when using the leshan-*-demo web UI.
 
+## How to add new objects ?
+See [Adding-new-objects](https://github.com/eclipse/leshan/wiki/Adding-new-objects)
+
 ## How request timeout works ?
 See [Request-Timeout](https://github.com/eclipse/leshan/wiki/Request-Timeout).
 
 ## What happen after a reboot of Leshan Server ?
 See [Server Failover](https://github.com/eclipse/leshan/wiki/Server-Failover).
 
-## Using Leshan Server in a Cluster ?
-See [Using-Leshan-server-in-a-cluster](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster).
-
 ## All questions relative to LWM2M observe.
 See [LWM2M observe](https://github.com/eclipse/leshan/wiki/LWM2M-Observe).
+
+## Could I configure the awake time of a device (Queue mode) ?
+Meaning the time during Leshan server consider the device present when using queue mode.  
+The default value is 93000ms but you could change this value :
+```java
+builder.setClientAwakeTimeProvider(new StaticClientAwakeTimeProvider(60000));
+```
+This is out of the spec but you could see how to have a dynamic per client awake time [here](https://github.com/eclipse/leshan/wiki/Dynamic-awake-time-for-Queue-mode).
+
+## Using Leshan Server in a Cluster ?
+See [Using-Leshan-server-in-a-cluster](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster).
 
 ## Will Leshan support LWM2M 1.1 ?
 See https://github.com/eclipse/leshan/issues/563.
@@ -41,11 +52,3 @@ See https://github.com/eclipse/leshan/issues/563.
 4. Theorically using CoAP over UDP should make LWM2M more adapted to constraint environment. In real world, IF you begin to use all the available features (CoAP observe/CoAP blockwise transfer/ DTLS role exchange ...), this is maybe not so true.
 
 5. In LWM2M 1.0, requests are mainly sent by the server. Server send READ, WRITE. If you need to send data from device to server, this is no so adapted. You can eventually fiddle with OBSERVE but [this is not so good](https://github.com/eclipse/leshan/wiki/LWM2M-Observe#the-spirit-of-observe-feature). LWM2M 1.1 fix this "issue" by adding  the [SEND request](http://www.openmobilealliance.org/release/LightweightM2M/V1_1-20180710-A/HTML-Version/OMA-TS-LightweightM2M_Core-V1_1-20180710-A.html#6-3-10-0-6310-Send) (from device to server).
-
-## Could I configure the awake time of a device (Queue mode) ?
-Meaning the time during Leshan server consider the device present when using queue mode.  
-The default value is 93000ms but you could change this value :
-```java
-builder.setClientAwakeTimeProvider(new StaticClientAwakeTimeProvider(60000));
-```
-This is out of the spec but you could see how to have a dynamic per client awake time [here](https://github.com/eclipse/leshan/wiki/Dynamic-awake-time-for-Queue-mode).
