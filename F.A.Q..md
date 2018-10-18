@@ -17,7 +17,7 @@ E.g. :
 To explore all the API, the easy way is to use web development tools of your browser(like firefox) and see REST request sent when using the leshan-*-demo web UI.
 
 ## How to add new objects ?
-See [Adding-new-objects](https://github.com/eclipse/leshan/wiki/Adding-new-objects)
+See [Adding-new-objects](https://github.com/eclipse/leshan/wiki/Adding-new-objects).
 
 ## How request timeout works ?
 See [Request-Timeout](https://github.com/eclipse/leshan/wiki/Request-Timeout).
