@@ -78,7 +78,7 @@ There is now way to configure the use of CON or NON by resource/object for now.
 But there a way to configure this for whole system using californium NetworkConfig.
 
 There is 2 parameters about that :  
-`NOTIFICATION_CHECK_INTERVAL_COUNT` (default 100) : number of NON (-1) notifications between 2 CON notifications.
+`NOTIFICATION_CHECK_INTERVAL_COUNT` (default 100) : number of NON (-1) notifications between 2 CON notifications.  
 `NOTIFICATION_CHECK_INTERVAL`(default 86400000ms = 1d) : number of seconds between 2 CON notifications.
 
 ```java
