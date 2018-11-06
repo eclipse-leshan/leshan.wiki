@@ -4,7 +4,7 @@ Eclipse Leshan™ is an OMA Lightweight M2M server and client Java implementatio
 This is a not standalone server and client but **a set of java libraries** which help people to develop their own Lightweight M2M server and client. So to use Leshan, **you need to write java code**!
 
 ## Could I reuse leshan-*-demo ?
-**Leshan demos** are a good way to explore LWM2M or quickly test interoperability but this **should not be reused for production**. This are just demos. There is no effort about scalability and they could be completely modify between 2 releases.
+**Leshan demos** are a good way to explore LWM2M or quickly test interoperability but this **should not be reused for production**. These are just demos. There is no effort about scalability and they could be completely modify between 2 releases.
 However you could look at the code as an example of the Leshan API.
 
 (It's still not clear see this [discussion](https://www.eclipse.org/lists/leshan-dev/msg01007.html))
