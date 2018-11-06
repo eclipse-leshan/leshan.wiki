@@ -53,10 +53,10 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 # Security
 |   | Server | Bootstrap Server | Client|
 | ------------- | ------------- | ------------- |------------- |
-| NoSec | :green_heart: | :green_heart: |:green_heart:|
-| Pre-Shared-Key | :green_heart: | :green_heart: |:green_heart:|
+| NoSec | :green_heart: | :green_heart: | :green_heart: |
+| Pre-Shared-Key | :green_heart: | :green_heart: | :green_heart: |
 | Raw-Public-Key | :green_heart: | :green_heart: | :green_heart: |
-| X.509 | :green_heart: | :yellow_heart: [#431](https://github.com/eclipse/leshan/issues/431)|:no_entry: [#436](https://github.com/eclipse/leshan/issues/436) |
+| X.509 | :green_heart: | :green_heart: | :green_heart: |
 
 # Transport binding and mode
 |   | Server | Client|
