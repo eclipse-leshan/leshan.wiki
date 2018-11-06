@@ -40,7 +40,7 @@ Leshan use californium transparent blockwise. This mean that blockwise mode is a
 If any of the bloc request is not acknowledged in time the request will timed-out (see **CoAP timeout**)
 
 The maximum time between "a block request and a block response" or between "a block response and a block request" is `BLOCKWISE_STATUS_LIFETIME` (5min by default).
-If no request or response is received this expected time, the request will timed-out too.
+If no request or response is received in this expected time, the request will timed-out too.
 Let's call this **Block timeout**
 This value can be set for all block requests  via the coapConfig.
 ```java
@@ -55,3 +55,5 @@ builder.setCoapConfig(coapConfig);
 When a request timed out in any way all the internal data relative to this request will be released.
 It's up to you to define the right value for all this timeout.
 If you plan to send or receive large data using block mode the default 2minutes one is probably too short.
+
+For very large payload, using CoAP block-wise transfer is maybe not the better choice. This [study](https://www.hs-owl.de/init/uploads/tx_initdb/Duerkop__Czybik__Jasperneite_-_Performance_Evaluation_of_M2M_Protocols_Over_Cellular_Networks.pdf) seems to show that TCP-based protocol is more adapted to optimization transmission time over Cellular Networks.
