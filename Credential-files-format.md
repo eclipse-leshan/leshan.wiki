@@ -24,12 +24,21 @@ To find coordonates(x,y) of an elliptic curve public key, you can look at this [
 
 ## X509   :scroll:
 ### Using OpenSSL
-Create EC keys using default openssl pem encoding :  
+Create EC keys (**private** and **public**) using default openssl pem encoding :
 (prime256v1 also know as secp256r1, is the default curve)
+
 ```
 openssl ecparam -out keys.pem -name prime256v1 -genkey 
 ```
-To create a self-signed certificate
+
+Now we will convert those keys in formats which is used for Security(id 0) object in LWM2M specification and which is also well supported by the JVM.
+Convert **private Key** to PKCS#8 format (DER encoding) :
+
+```
+openssl pkcs8 -topk8 -inform PEM -outform DER -in keys.pem -out cprik.der -nocrypt
+```
+
+Final step, create a **self-signed certificate** :
 ```
 openssl req -x509 -new -key keys.pem -sha256 -days 36500 \
                        -outform DER -out self_signed_cert.der
