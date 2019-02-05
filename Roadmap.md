@@ -17,8 +17,8 @@ That does not mean that Leshan can not be used in a cluster, this just mean that
 
 Currently, users show interest and/or bring contributions for : 
 - Object versioning,
-- Server side Queue Mode,
-- RPK+X509 at client side,
+- ~Server side Queue Mode~ (:heavy_check_mark:),
+- ~RPK+X509 at client side~ (:heavy_check_mark:),
 - ACL for bootstrap server.
 So this feature should be integrated in Leshan 1.0.0.
 
