@@ -21,6 +21,14 @@ E.g. :
 
 To explore all the API, the easy way is to use web development tools of your browser(like firefox) and see REST request sent when using the leshan-*-demo web UI.
 
+## How to activate more log ?
+Leshan libraries are using [SLF4J](https://en.wikipedia.org/wiki/SLF4J) as logging facade, meaning that you can use any compatible backend for your application.  
+
+Our server demos are using [logback](https://logback.qos.ch/) backend.   
+To activate more logs for those demos, look at [this](https://github.com/eclipse/leshan/issues/566#issuecomment-422337631) or read [logback documentation](https://logback.qos.ch/manual/configuration.html).
+
+Client demo is using [simple logger](https://www.slf4j.org/api/org/slf4j/impl/SimpleLogger.html) backend.
+
 ## How to add new objects ?
 See [Adding-new-objects](https://github.com/eclipse/leshan/wiki/Adding-new-objects).
 
