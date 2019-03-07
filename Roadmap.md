@@ -20,7 +20,8 @@ Currently, users show interest and/or bring contributions for :
 - ~Server side Queue Mode~ (:heavy_check_mark:),
 - ~RPK+X509 at client side~ (:heavy_check_mark:),
 - ACL for bootstrap server.
-So this feature should be integrated in Leshan 1.0.0.
+
+So those features should be integrated in Leshan 1.0.0.
 
 But this is a community project, you can have influence on what will be available in the 1.0.0.
 Just [manifest yourself and even better contribute to the project](https://github.com/eclipse/leshan/wiki/How-to-contribute).
