@@ -81,7 +81,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 # Access Control
 |   | Server | Bootstrap Server | Client|
 | ------------- | ------------- | ------------- |------------- |
-| Access Control | :green_heart: | :no_entry:[#404](https://github.com/eclipse/leshan/issues/404) | :no_entry: |
+| Access Control | :green_heart: | :green_heart: | :no_entry: |
 
 # Attributes
 |   | Server |  Client|
