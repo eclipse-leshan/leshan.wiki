@@ -29,7 +29,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | ------------- | ------------- | ------------- |------------- |------------- |
 | Observe | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | Passive Cancel observation | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
-| Active Cancel observation | :no_entry: | :no_entry: | :no_entry: | :no_entry: |
+| Active Cancel observation | :green_heart: | :green_heart: | :no_entry: | :green_heart: |
 | Notify | :green_heart: | :yellow_heart: [#596](https://github.com/eclipse/leshan/issues/596) | :green_heart: | :yellow_heart: [#596](https://github.com/eclipse/leshan/issues/596) |
 
 # Format
