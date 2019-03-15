@@ -19,7 +19,7 @@ Currently, users show interest and/or bring contributions for :
 - Object versioning,
 - ~Server side Queue Mode~ (:heavy_check_mark:),
 - ~RPK+X509 at client side~ (:heavy_check_mark:),
-- ACL for bootstrap server.
+- ~ACL for bootstrap server~ (:heavy_check_mark:).
 
 So those features should be integrated in Leshan 1.0.0.
 
