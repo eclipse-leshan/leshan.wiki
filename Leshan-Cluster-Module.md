@@ -134,12 +134,12 @@ The payload is the registration.
  The channel **LESHAN_REQ** is used to send request. The payload is a ticket for this request (ticket), the destination endpoint (ep) and the request to send (req)
 ```javascript
 {
-  ep:"myEndpoint",
-  ticket:"8c90592249c74a9b8a2da5754145dcc0",
-  req:{
-    kind:"read",
-    path:"/3/0/1",
-    contentFormat:1541,
+  "ep":"myEndpoint",
+  "ticket":"8c90592249c74a9b8a2da5754145dcc0",
+  "req":{
+    "kind":"read",
+    "path":"/3/0/1",
+    "contentFormat":1541
   }
 }
 ```
