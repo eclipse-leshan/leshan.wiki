@@ -1,5 +1,13 @@
 This page try to collect all the Leshan development rules and good practices.
 
+
+## Configure your IDE.
+
+Most Leshan commiters are using Eclipse IDE, if this is your case, take a look at  [Eclipse workspace setup](https://github.com/eclipse/leshan/wiki/Code-&-design-guidelines#eclipse-workspace-setup). 
+If you are using another IDE, maybe it is able to understand our [eclipse-formatter file](https://github.com/eclipse/leshan/blob/master/eclipse/eclipse-code-style.xml).
+
+_(If you want to add links or documentation for your IDE to this guide, let us know !)_
+
 ## Eclipse workspace setup
 You need to add the M2_REPO to your java classpath variables. To do that you can execute the following command:
 ```
