@@ -63,7 +63,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | ------------- | ------------- |------------- |
 | UDP | :green_heart: | :green_heart: |
 | Queue Mode | :green_heart: | :no_entry: [#596](https://github.com/eclipse/leshan/issues/596) |
-| SMS | :no_entry: | :no_entry: |
+| SMS | :no_entry: [#695](https://github.com/eclipse/leshan/issues/695) | :no_entry: [#695](https://github.com/eclipse/leshan/issues/695)|
 
 ### Bootstrap
 |   | Bootstrap Server | Client | Bootstrap Server Demo | Client Demo | 
@@ -75,7 +75,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Bootstrap finished request |  :green_heart:  | :green_heart: | :green_heart: | :green_heart: |
 | Bootstrap Factory |  :green_heart: | :green_heart:  |  :green_heart: | :green_heart: |
 | Bootstrap Smartcard |  |  |  |  |  |
-| Bootstrap Device Initiated |  :yellow_heart: [#437](https://github.com/eclipse/leshan/issues/437) [#404](https://github.com/eclipse/leshan/issues/404)| :yellow_heart:  | :yellow_heart: | :yellow_heart: |
+| Bootstrap Device Initiated |  :yellow_heart: [#437](https://github.com/eclipse/leshan/issues/437) | :yellow_heart:  | :yellow_heart: [#404](https://github.com/eclipse/leshan/issues/404) | :yellow_heart: |
 | Bootstrap Server Initiated | :no_entry: | :no_entry: | :no_entry: | :no_entry: |
 
 # Access Control
