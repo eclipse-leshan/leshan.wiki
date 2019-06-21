@@ -25,9 +25,6 @@ To know the [last version](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22le
 You need to use Leshan builder to create server.
 ```java
 LeshanServerBuilder builder = new LeshanServerBuilder();
-// add this line if you are using leshan 1.0.0-M4 because of 
-// https://github.com/eclipse/leshan/issues/392
-// builder.setSecurityStore(new InMemorySecurityStore());
 LeshanServer server = builder.build();
 server.start();
 ```
