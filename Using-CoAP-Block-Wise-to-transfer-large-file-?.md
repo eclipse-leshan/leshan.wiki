@@ -55,7 +55,7 @@ lwServer.coap().getServer().add(new MyFileServerResource());
 lwServer.start();
 ```
 
-You should also have a look at [how timer is handle with in Leshan/Californium](https://github.com/eclipse/leshan/wiki/Request-Timeout).
+You should also have a look at [how timer is handled in Leshan/Californium](https://github.com/eclipse/leshan/wiki/Request-Timeout).
 
 You should also be aware of the some Californium properties about Block-Wise Transfert :
  - `PREFERRED_BLOCK_SIZE`
