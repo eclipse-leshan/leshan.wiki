@@ -16,7 +16,7 @@ This is not set in stone but SMS and Bootstrap Server initiated is out of scope.
 That does not mean that Leshan can not be used in a cluster, this just mean that this is not so easy. You could get more details about [using Leshan server in a cluster](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster)
 
 Currently, users show interest and/or bring contributions for : 
-- Object versioning,
+- ~Object versioning~ (:heavy_check_mark:),
 - ~Server side Queue Mode~ (:heavy_check_mark:),
 - ~RPK+X509 at client side~ (:heavy_check_mark:),
 - ~ACL for bootstrap server~ (:heavy_check_mark:).
