@@ -47,7 +47,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Object Instance | :green_heart: | :green_heart: | :green_heart: |
 | Single Resource | :green_heart: | :green_heart: | :green_heart: |
 | Multi-instance Resource | :green_heart: | :green_heart: | :green_heart: |
-| Object Version | :yellow_heart: [#535](https://github.com/eclipse/leshan/pull/535) | :no_entry: | :green_heart: |
+| Object Version | :green_heart:  | :no_entry: | :green_heart: |
 | Reusable Resource | :no_entry: [#329](https://github.com/eclipse/leshan/issues/329) |  |  |
 
 # Security
