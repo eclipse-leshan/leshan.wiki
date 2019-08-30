@@ -13,7 +13,7 @@ You need to add the M2_REPO to your java classpath variables. To do that you can
 ```
 mvn -Declipse.workspace=<path-to-eclipse-workspace> eclipse:add-maven-repo
 ```
-You must to restart eclipse(if you was opened).
+You must to restart eclipse(if it was opened).
 
 You can also do that inside eclipse: From the menu bar, select Window > Preferences. Select the *Java > Build Path > Classpath Variables* page.
 
