@@ -21,7 +21,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Execute | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | Create | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | Delete | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
-| Write attributes | :green_heart: | :no_entry: [#534](https://github.com/eclipse/leshan/issues/534) | :no_entry: [#341](https://github.com/eclipse/leshan/issues/341)| :no_entry: |
+| Write attributes | :green_heart: | :no_entry: [#534](https://github.com/eclipse/leshan/issues/534) | :yellow_heart: [#341](https://github.com/eclipse/leshan/issues/341)| :no_entry: |
 | Discover | :green_heart: | :yellow_heart: [#534](https://github.com/eclipse/leshan/issues/534) |:yellow_heart: [#536](https://github.com/eclipse/leshan/issues/536)|:yellow_heart: |
 
 ## Information Reporting
