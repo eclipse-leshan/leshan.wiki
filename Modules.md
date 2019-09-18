@@ -21,8 +21,9 @@ Leshan project is divided in several maven modules.
 ### `leshan-client-cf` 
  The Client implementation based on [californium](https://github.com/eclipse/californium).  
  This is the module you need if you want to create your own LWM2M Client
-### `leshan-all` 
- All previous modules in 1 jar. It could be useful if you want to start quickly without maven (old school jar dependency).
+### `leshan-server-redis`
+ It contains redis implementation of server stores (RegistrationStore, SecurityStore)
+
 
 # Demos
 All our demos are not intended to be re-used but could be good example to start.
@@ -39,8 +40,8 @@ All our demos are not intended to be re-used but could be good example to start.
 
 # Experimentals
 ### `leshan-server-cluster`
-  This is a really expiremental work in process module which aims to experiment Leshan in cluster environment.  
+  Not available anymore in master anymore.  
+  This is a really experimental work in process module which aims to experiment Leshan in cluster environment.  
   See [cluster page](https://github.com/eclipse/leshan/wiki/Leshan-Cluster-Module) for more details.  
   Northbound API is in pre-alpha state and you should not be used it in production.  
-  RedisStore implementation is more mature and you could consider to reuse it.
   
