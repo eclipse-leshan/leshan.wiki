@@ -1,9 +1,13 @@
 This is documentation about our experimental [`leshan-server-cluster`](https://github.com/eclipse/leshan/wiki/Modules#leshan-server-cluster) module. This first implementation is based on [Redis](http://redis.io).  
-If you are interested about Using Leshan Server in a cluster, you should read [this](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster) first.
+If you are interested about using Leshan Server in a cluster, you should read [this](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster) first.
 
 ## Should I use `leshan-server-cluster` in production now ? 
-This is clearly an experimental works and this should not be reasonable to use it in production, except maybe for redis store implementation which are in a more stable state.
-But you can use it as an example or as a good start to implement your own. You could ever consider to help Leshan project by contributing to this part of the project.
+Development on this module is not really active anymore.  
+You can find the last version of it in the [Leshan-1.0.0-M12](https://github.com/eclipse/leshan/tree/leshan-1.0.0-M12) (see [#679](https://github.com/eclipse/leshan/issues/679) for more details).  
+This is clearly an experimental works and this should not be reasonable to use it in production.
+But you can use it as an example or as a good start to implement your own.
+
+You could ever consider revive the module by contributing to this part of the project.
 
 ## What is Northbound interface
 
@@ -11,9 +15,9 @@ The northbound interface is the interface between the Leshan cluster and the end
 
 When you have a device connected to a server, only this server (which contains all the DTLS states) is able to communicate with the device.
 
-So when a northbound interface user send a request it should be "routed" to the server in charge of this client.
+So when a northbound interface user send a request it should be "routed" to the server in charge of this device.
 
-The proposed solution is to use fan-out publishing in a broker. The request is published from the user to all the Leshan server instanced and if one of the server sees it's a request for one of it's devices it needs to answer back to the client that it's going to process the request. Once the request is processed the server publish the result in the broker (still in fan-out).
+The proposed solution is to use fan-out publishing in a broker. The request is published from the user to all the Leshan server instances. if one of them sees that request is for a device it currently "managed", it must acknowledge back to the user that it's going to process the request and send the request to the device. Once the request is processed the server publish the result in the broker (still in fan-out).
 
 The client put a ticket id (a token) on the request and use it to correlate with the received fan-out responses.
 
@@ -36,8 +40,10 @@ On deregistration we remove it.
 - If you are using Queue mode the client should start its new communication with an update, so the instance which will receive this update will be the next instance in charge.
 - If you are not using Queue mode, all the request will be lost until client do a new registration or registration update. This is not exactly what we could expect... Note that if we find a way to enhance it allowing another instance to handle new requests, the DTLS session/connection is lost so a new DTLS connection should be established and so leshan server will act as DTLS client and device should act as DTLS server. 
 
+(see [Server-Failover](https://github.com/eclipse/leshan/wiki/Server-Failover) for more details)
+
 ### Northbound API
-This API will be based on redis [Pub/Sub] (http://redis.io/topics/pubsub).
+This API will be based on redis [Pub/Sub](http://redis.io/topics/pubsub).
 #### Registration
 New registration event will be accessible on **LESHAN_REG_NEW** channel. The payload is the new registration.
 ```javascript
