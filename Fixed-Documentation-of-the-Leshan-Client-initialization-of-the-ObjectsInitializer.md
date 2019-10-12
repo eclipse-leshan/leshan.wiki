@@ -83,7 +83,7 @@ String[] modelPaths = new String[] {"10242.xml"};
 models.addAll(ObjectLoader.loadDdfResources("/models", modelPaths));
 
 // Create initializer with your models
-ObjectsInitializer initializer = new ObjectsInitializer(new LwM2mModel(models));
+ObjectsInitializer initializer = new ObjectsInitializer(new StaticModel(models));
 // Create `LwM2mInstanceEnabler` instances.
 initializer.setInstancesForObject(SECURITY, Security.noSec("leshan.eclipse.org", 123));
 initializer.setInstancesForObject(SERVER, new Server(123, 30, BindingMode.U, false));
