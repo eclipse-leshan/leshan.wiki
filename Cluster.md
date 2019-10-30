@@ -66,7 +66,9 @@ So for demo/testing the leshan-server-demo project can use an in memory implemen
 ## Redis
 A first cluster implementation will be based on [Redis](http://redis.io).
 ### Northbound API
-This API will be based on redis [Pub/Sub] (http://redis.io/topics/pubsub).
+This API will be based on redis [Pub/Sub](http://redis.io/topics/pubsub).
+This API was experimentally implemented but is no more available in **master**.
+This old code is still available in branch [`cluster`](https://github.com/eclipse/leshan/tree/cluster) but it is not up to date.
 #### Registration
 New registration event will be accessible on **LESHAN_REG_NEW** channel. The payload is the new registration.
 ```javascript
