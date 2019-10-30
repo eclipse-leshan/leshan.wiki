@@ -1,9 +1,9 @@
-This is documentation about our experimental [`leshan-server-cluster`](https://github.com/eclipse/leshan/wiki/Modules#leshan-server-cluster) module. This first implementation is based on [Redis](http://redis.io).  
+This is documentation about our experimental `leshan-server-cluster`/wiki/Modules#leshan-server-cluster) module. This first implementation is based on [Redis](http://redis.io).  
 If you are interested about using Leshan Server in a cluster, you should read [this](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster) first.
 
 ## Should I use `leshan-server-cluster` in production now ? 
 Development on this module is not really active anymore.  
-You can find the last version of it in the [Leshan-1.0.0-M12](https://github.com/eclipse/leshan/tree/leshan-1.0.0-M12) (see [#679](https://github.com/eclipse/leshan/issues/679) for more details).  
+The last milestones version of Leshan containing this module is [Leshan-1.0.0-M12](https://github.com/eclipse/leshan/tree/leshan-1.0.0-M12) and the most recent version of the code is available in [`cluster`](https://github.com/eclipse/leshan/tree/cluster) branch. (see [#679](https://github.com/eclipse/leshan/issues/679) for more details).  
 This is clearly an experimental works and this should not be reasonable to use it in production.
 But you can use it as an example or as a good start to implement your own.
 
