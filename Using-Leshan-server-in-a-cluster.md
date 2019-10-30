@@ -2,7 +2,7 @@ This page aims to regroup all information about using Leshan servers (Device man
 
 # Short answer
 ## Can I use Leshan Server in a cluster ?
-This is clearly not so easy, we face a lot of problems here which is detailed [below in this page](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster#consequences-at-southbound-interface). But doing more DTLS handshake and if you implements your kind of [northbound interface](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster#terminology) this should be doable. Actually we do it in production. 
+This is clearly not so easy, we face a lot of problems here which is detailed [below in this page](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster#consequences-at-southbound-interface). But doing more DTLS handshake and if you implements your kind of [northbound interface](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster#terminology) this should be doable. Actually we do it in production.
 
 ## Can I use Leshan Bootstrap Server in a cluster ? 
 You should easily be able to create a cluster of bootstrap servers. Just by implementing some shared stores (`BootstrapStore` and `SecurityStore`). There is no such implementation provided for now.
@@ -30,7 +30,7 @@ But this mapping expired after a configurable timeout(last time we check LVS def
 Here is short description of what could be shared or not shared thought instances :
 - At **DTLS/Scandium** level : By default there is no shared state. DTLS session or connection is not shared. Scandium provide a way to share Session via [SessionCache](https://github.com/eclipse/californium/blob/2.0.x/scandium-core/src/main/java/org/eclipse/californium/scandium/dtls/SessionCache.java) but we never experiment it.
 - At **CoAP/Californium** level : The only state shared is about observation. MID/Token for short living request could not be shared.
-- At **LWM2M/Leshan** level : we share registrations, observations, bootstrap configuration and security information.
+- At **LWM2M/Leshan** level : we share registrations, observations, bootstrap configuration and security information. [`leshan-server-redis`](https://github.com/eclipse/leshan/wiki/Modules#leshan-server-redis) contains persistent shared implementation for registration, observation and security stores.
 
 _(You could also look at [Failover wiki page](https://github.com/eclipse/leshan/wiki/Server-Failover))_
 
