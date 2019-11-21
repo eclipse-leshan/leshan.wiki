@@ -56,7 +56,7 @@ To do that you need to create a class which implement `LwM2mInstanceEnabler` or 
 public class ConnectivityStatistics extends BaseInstanceEnabler {
 
     @Override
-    public ReadResponse read(int resourceid) {
+    public ReadResponse read(ServerIdentity identity, int resourceid) {
         switch (resourceid) {
         case 0:
             return ReadResponse.success(resourceid, getSmsTxCounter());
@@ -65,7 +65,7 @@ public class ConnectivityStatistics extends BaseInstanceEnabler {
     }
 
     @Override
-    public WriteResponse write(int resourceid, LwM2mResource value) {
+    public WriteResponse write(ServerIdentity identity, int resourceid, LwM2mResource value) {
         switch (resourceid) {
         case 15: 
             setCollectionPeriod((Long) value.getValue());
@@ -75,7 +75,7 @@ public class ConnectivityStatistics extends BaseInstanceEnabler {
     }
 
     @Override
-    public ExecuteResponse execute(int resourceid, String params) {
+    public ExecuteResponse execute(ServerIdentity identity, int resourceid, String params) {
         switch (resourceid) {
         case 12: 
             start();
