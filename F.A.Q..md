@@ -7,7 +7,8 @@ This is a not standalone server and client but **a set of java libraries** which
 **Leshan demos** are a good way to explore LWM2M or quickly test interoperability but this **should not be reused for production**. These are just demos. There is no effort about scalability and they could be completely modify between 2 releases.
 However you could look at the code as an example of the Leshan API.
 
-(It's still not clear see this [discussion](https://www.eclipse.org/lists/leshan-dev/msg01007.html))
+(It's still not clear see this [discussion](https://www.eclipse.org/lists/leshan-dev/msg01007.html))  
+([Some reasons](https://github.com/eclipse/leshan/issues/789#issuecomment-576732936) to no use demo in a product)
 
 ## Is there a REST API for leshan-*server-demo ?
 Yes, there is, but as explained above we don't encourage you to use it. This API is just here to be used by our Web UI demos.
