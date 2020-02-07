@@ -52,6 +52,13 @@ This is out of the spec but you could see how to have a dynamic per client awake
 ## Using Leshan Server in a Cluster ?
 See [Using-Leshan-server-in-a-cluster](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster).
 
+## Can I use Leshan with Android ?
+Developers team never tested it.  
+But we activate [animal-sniffer-maven-plugin](https://www.mojohaus.org/animal-sniffer/animal-sniffer-maven-plugin/) for ensure we don't use class which are not present in android, so we should be compliant with Android 4.4.2 (API level 19).  
+We also know there are some project/demo which are using leshan with android : [leshan-android-demo](https://github.com/xgswus/leshan-android-demo), [LwM2MDemoClientAndroid](https://github.com/ApplicationPlatformForIoT/LwM2MDemoClientAndroid).
+
+(see [#573](https://github.com/eclipse/leshan/issues/573) for more details)
+
 ## Will Leshan support LWM2M 1.1 ?
 See https://github.com/eclipse/leshan/issues/563.
 
