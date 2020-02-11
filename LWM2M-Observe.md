@@ -94,6 +94,6 @@ builder.setCoapConfig(coapConfig);
 see : [#595](https://github.com/eclipse/leshan/issues/595)
 
 # Duplicate observation.
-The way to handle several sending of the same observe request is not so clear.  
+How we should handle several sending of the same observe request [is not so clear](https://github.com/eclipse/californium/pull/87#issuecomment-245219476).  
 Currently Leshan try to cancel previous request and send the new one but there is not clean API to do that in an atomic way in californium.  
 See [californium#87](https://github.com/eclipse/californium/pull/87) and [leshan#332](https://github.com/eclipse/leshan/issues/332) for more details.
