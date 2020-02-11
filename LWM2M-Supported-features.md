@@ -10,8 +10,10 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 |   | Server | Client | Server Demo | Client Demo |
 | ------------- | ------------- | ------------- |------------- |------------- |
 | Register | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
-| Register update | :green_heart: | :yellow_heart: [#433](https://github.com/eclipse/leshan/issues/433) [#434](https://github.com/eclipse/leshan/issues/434) | :green_heart: | :yellow_heart: [#453](https://github.com/eclipse/leshan/issues/453)|
+| Register update | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | De-register | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
+
+:warning: Leshan client does not support multi-server.
 
 ## Device Management
 |   | Server | Client | Server Demo | Client Demo |
