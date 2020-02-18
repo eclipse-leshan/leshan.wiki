@@ -51,6 +51,21 @@ coapConfig.setInt(NetworkConfig.Keys.BLOCKWISE_STATUS_LIFETIME, 5*60*1000); // i
 builder.setCoapConfig(coapConfig);
 ```
 
+## DTLS Handshake timeout
+If when sending the request there is no DTLS connection available, a new DTLS handshake could be initiated. If we don't get handshake flight answer in time, handshake can time-out. (see [RFC6347§4.2.4](https://tools.ietf.org/html/rfc6347#section-4.2.4)) 
+
+The value can be change using :
+```java
+LeshanServerBuilder builder = super.createServerBuilder();
+
+Builder dtlsConfig = new DtlsConnectorConfig.Builder();
+dtlsConfig.setMaxRetransmissions(4);
+dtlsConfig.setRetransmissionTimeout(1000); // in ms
+
+builder.setDtlsConfig(dtlsConfig);
+```
+The default value (4 retransmission with 1s of retransmission timeout) makes that a flight will time-out in around 31s.
+
 # Be aware !
 When a request timed out in any way all the internal data relative to this request will be released.
 It's up to you to define the right value for all this timeout.
