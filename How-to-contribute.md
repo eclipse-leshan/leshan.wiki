@@ -8,7 +8,7 @@ In this guide we will focus on code contribution.
 
 # How to contribute code
 Here we consider that you already played with Leshan, if this is not the case please have a look to our [Getting-started](https://github.com/eclipse/leshan/wiki/Getting-started).  
-Before to propose code, you should consider to open a github [issues](https://github.com/eclipse/leshan/issues) to discuss about your changes with the community.  
+Before to propose code, you should consider to open a github [issue](https://github.com/eclipse/leshan/issues) to discuss about your changes with the community.  
 Code contribution is done via github pull-request, so if you're not so familiar with that, you can have a look to [this guide](https://help.github.com/articles/github-flow/).
 
 ## Legal stuff ...
