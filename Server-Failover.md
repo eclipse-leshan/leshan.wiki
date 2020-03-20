@@ -26,7 +26,7 @@ A session contains a set of negotiated cryptography parameters from which a conn
 
 A full handshake create a new session with a corresponding connection.
 A session can be reused to create new connection using abbreviated handshake (also called session resumption).
-Session resumption allow to save some cryptographic parameters transfer and computation (saving some latency, CPU and bandwidth). The benefits is mainly present for X509 where certificates can be very large. For PSK there is almost no benefits...
+Session resumption allow to save some cryptographic parameters transfer and computation (saving some latency, CPU and bandwidth). The bandwith benefits is mainly present for X509 where certificates can be very large.
 
 By default session is not persisted. But Scandium provides a way to do that. Look at [SessionCache](https://github.com/eclipse/californium/blob/2.0.x/scandium-core/src/main/java/org/eclipse/californium/scandium/dtls/SessionCache.java) and if your server will act as DTLS client (as explained above), you should probably implements [ClientSessionCache](https://github.com/eclipse/californium/blob/2.0.x/scandium-core/src/main/java/org/eclipse/californium/scandium/dtls/ClientSessionCache.java) too.
 
