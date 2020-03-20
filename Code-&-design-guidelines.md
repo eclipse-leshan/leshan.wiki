@@ -20,7 +20,7 @@ If your projects are already imported in eclipse, you should close eclipse befor
 
 
 ### The deprecated way
-> **:information_source: This way is not recommended anyway as  [`maven-eclipse-plugin`](https://maven.apache.org/plugins/maven-eclipse-plugin/) is no more maintained.**
+> **:information_source: This way is not recommended anymore as  [`maven-eclipse-plugin`](https://maven.apache.org/plugins/maven-eclipse-plugin/) is no more maintained.**
   
 You need to add the M2_REPO to your java classpath variables. To do that you can execute the following command:
 ```
@@ -47,7 +47,8 @@ In eclipse just do "File->Import" pick "Existing projects" and point to the dire
 * throw IllegalArgumentException if a given method parameter is not following the contract (like a null value where it's illegal)
 * log using SLF4J facade, at rutime use Logback
 * log as INFO, WARN, ERROR only low traffic messages (INFO is really only for "ok this component is started" but never for "I replied to  this request")
-* high traffic log as TRACE or DEBUG
+* pretty low traffic DEBUG
+* high traffic log as TRACE 
 * try hard to keep class and method names small
 * javadoc on every class for at least explaining purpose
 * javadoc on API public methods
