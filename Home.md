@@ -7,8 +7,8 @@ This wiki contains all the official documentation about Leshan.
 
 Before to start we largely advice you to take a look at our **[readme](https://github.com/eclipse/leshan/blob/master/README.md)** and the [OMA Lightweight M2M  specification](http://openmobilealliance.org/release/LightweightM2M/V1_0_2-20180209-A/OMA-TS-LightweightM2M-V1_0_2-20180209-A.pdf).
 
-To go futher look :
-- [Getting started](https://github.com/eclipse/leshan/wiki/Getting-started)
-- [How to contribute](https://github.com/eclipse/leshan/wiki/How-to-contribute)
-- [LWM2M supported features](https://github.com/eclipse/leshan/wiki/LWM2M-Supported-features)
-- [F.A.Q.](https://github.com/eclipse/leshan/wiki/F.A.Q.)
+#### To go futher look :  
+ - [Getting started ! :beginner:](https://github.com/eclipse/leshan/wiki/Getting-started)  
+ - [How to contribute ? :construction_worker:](https://github.com/eclipse/leshan/wiki/How-to-contribute)  
+ - [LWM2M supported features. :heavy_check_mark:](https://github.com/eclipse/leshan/wiki/LWM2M-Supported-features)  
+ - [F.A.Q. :question:](https://github.com/eclipse/leshan/wiki/F.A.Q.)
