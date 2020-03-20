@@ -2,7 +2,7 @@ This page aims to regroup all information about using Leshan servers (Device man
 
 # Short answer
 ## Can I use Leshan Server in a cluster ?
-This is clearly not so easy, we face a lot of problems here which is detailed [below in this page](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster#consequences-at-southbound-interface). But doing more DTLS handshake and if you implements your kind of [northbound interface](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster#terminology) this should be doable. Actually we do it in production.
+This is clearly not so easy, we face a lot of problems which are detailed [below in this page](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster#consequences-at-southbound-interface). But doing more DTLS handshake and if you implements your kind of [northbound interface](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster#terminology) this should be doable. Actually we do it in production.
 
 ## Can I use Leshan Bootstrap Server in a cluster ? 
 You should easily be able to create a cluster of bootstrap servers. Just by implementing some shared stores (`BootstrapStore` and `SecurityStore`). There is no such implementation provided for now.
@@ -18,7 +18,7 @@ Here is the network infrastructure we aim. There are probably other solutions bu
 ![](https://raw.githubusercontent.com/wiki/eclipse/leshan/cluster/cluster.png)
 
 ## Load-Balancer
-The idea is use a load balancer for the southbound interface and so deploy Leshan as mutiple machine behind this load balancer for sending the incoming messages to one of the cluster Leshan instance.
+The idea is to use a load balancer for the southbound interface and so deploy Leshan as mutiple machine behind this load balancer for sending the incoming messages to one of the cluster Leshan instance.
 
 Today Leshan accept CoAP+DTLS device communications. It's all based on UDP (maybe later TCP). One of the few load-balancer supporting UDP is [LVS - Linux Virtual Server](http://www.linuxvirtualserver.org/). We will focus on providing a solution compatible with it. 
 
@@ -28,7 +28,7 @@ But this mapping expired after a configurable timeout(last time we check LVS def
 
 ## Shared Stores
 Here is short description of what could be shared or not shared thought instances :
-- At **DTLS/Scandium** level : By default there is no shared state. DTLS session or connection is not shared. Scandium provide a way to share Session via [SessionCache](https://github.com/eclipse/californium/blob/2.0.x/scandium-core/src/main/java/org/eclipse/californium/scandium/dtls/SessionCache.java) but we never experiment it.
+- At **DTLS/Scandium** level : By default there is no shared state. DTLS session or connection is not shared. Scandium provides a way to share Session via [SessionCache](https://github.com/eclipse/californium/blob/2.0.x/scandium-core/src/main/java/org/eclipse/californium/scandium/dtls/SessionCache.java) but we never experiment it.
 - At **CoAP/Californium** level : The only state shared is about observation. MID/Token for short living request could not be shared.
 - At **LWM2M/Leshan** level : we share registrations, observations, bootstrap configuration and security information. [`leshan-server-redis`](https://github.com/eclipse/leshan/wiki/Modules#leshan-server-redis) contains persistent shared implementation for registration, observation and security stores.
 
@@ -74,4 +74,4 @@ Until now we have been pretty vague about Northbound API. This is because we don
 `leshan-server-cluster` is an [**experimental** module](https://github.com/eclipse/leshan/wiki/Modules#leshan-server-cluster) which aims to provide this kind of API based on redis pub/sub.
 [This page](https://github.com/eclipse/leshan/wiki/Leshan-Cluster-Module) is some documentation of what we try to achieve.
 
-This works is currently in standby as we are focused on delivering a 1.0.0 version of Leshan, but if you think this is valuable and/or you want to contribute to it, do not hesitate to manifest yourself trough the [mailing list](https://dev.eclipse.org/mailman/listinfo/leshan-dev) or via [github issues](https://github.com/eclipse/leshan/issues). Help is welcomed ;)
+This works (Northbound API) is currently abandoned but if you think this is valuable and/or you want to contribute to it, do not hesitate to manifest yourself through the [mailing list](https://dev.eclipse.org/mailman/listinfo/leshan-dev) or via [github issues](https://github.com/eclipse/leshan/issues). Help is welcomed ;)
