@@ -40,8 +40,8 @@ All our demos are not intended to be re-used but could be good example to start.
 
 # Experimentals
 ### `leshan-server-cluster`
-  Not available anymore in master anymore.  
-  This is a really experimental work in process module which aims to experiment Leshan in cluster environment.  
+  **Not available anymore in master anymore.**  
+  This is a really experimental module which aims to experiment a Northbound API for Leshan in cluster environment.  
   See [cluster page](https://github.com/eclipse/leshan/wiki/Leshan-Cluster-Module) for more details.  
-  Northbound API is in pre-alpha state and you should not be used it in production.  
+  This should not be used it in production.  
   
