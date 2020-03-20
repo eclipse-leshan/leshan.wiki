@@ -2,7 +2,7 @@ Here you will see how to code your own LWM2M Bootstrap Server with Leshan.
 
 ## Get Leshan
 To develop your server you need to use the `leshan-server-cf` module.
-To know the [last version](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22leshan-server-cf%22).
+To know the [last 1.x version](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22leshan-server-cf%22).
 ### Using maven 
 ```xml
 <dependencies>
@@ -15,7 +15,7 @@ To know the [last version](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22le
     <dependency>
         <groupId>org.slf4j</groupId>
         <artifactId>slf4j-simple</artifactId>
-        <version>1.7.10</version>
+        <version>1.7.30</version>
         <scope>runtime</scope>
     </dependency>
 </dependencies>
