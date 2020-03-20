@@ -2,7 +2,7 @@ Here you will see how to code your own LWM2M client with Leshan.
 
 ## Get Leshan
 To develop your client you need to use the `leshan-client-cf` module.
-To know the [last version](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22leshan-client-cf%22).
+To know the [last 1.x version](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22leshan-client-cf%22).
 ### Using maven 
 ```xml
 <dependencies>
@@ -15,7 +15,7 @@ To know the [last version](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22le
     <dependency>
         <groupId>org.slf4j</groupId>
         <artifactId>slf4j-simple</artifactId>
-        <version>1.7.10</version>
+        <version>1.7.30</version>
         <scope>runtime</scope>
     </dependency>
 </dependencies>
@@ -39,7 +39,7 @@ If you execute this code (with internet access), you should see something like t
 That's means that you are successfully register your client to the leshan sandbox. You can check if you see your device [in the web UI](http://leshan.eclipseprojects.io/#/clients) and you can play with it (Read or Write on Device object).
 
 ### Create my own objects
-By default the Leshan client is created with mandatory objects (Security, Server and Device). Internally it uses the `ObjectsInitializer` to create this object, like this :
+By default the Leshan client is created with mandatory objects (Security, Server and Device). Internally `LeshanClientBuilder` uses the `ObjectsInitializer` to create those objects, like this :
 ```java
 // create objects
 ObjectsInitializer initializer = new ObjectsInitializer();
