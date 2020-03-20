@@ -26,6 +26,9 @@ LVS will do the load balancing using IP/Port, we can't find better for now, if y
 This means that client UDP datagrams from the same IP/port will be redirect to the same Leshan server instance.
 But this mapping expired after a configurable timeout(last time we check LVS default timeout was 300s). If client and server stop to talk each other during more than this timeout, mapping is deleted!
 
+> **:information_source: As you will see in this page LVS has many drawback for our use case, and so we begin to develop a UDP Load balancer more adapted to LWM2M/Leshan use case. You could have a look at [SBULB](https://github.com/AirVantage/sbulb), waiting we write a more complete documentation about that.**
+
+
 ## Shared Stores
 Here is short description of what could be shared or not shared thought instances :
 - At **DTLS/Scandium** level : By default there is no shared state. DTLS session or connection is not shared. Scandium provides a way to share Session via [SessionCache](https://github.com/eclipse/californium/blob/2.0.x/scandium-core/src/main/java/org/eclipse/californium/scandium/dtls/SessionCache.java) but we never experiment it.
