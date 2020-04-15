@@ -103,5 +103,22 @@ Look at [Leshan client Getting-Started](https://github.com/eclipse/leshan/wiki/G
 In all those examples we are using `initializer.setInstancesForObject`, which will set all the instances available at client start-up. But you should ask yourself how we handle to add a new object instance ? To create new instance, `ObjectEnabler` need a `LwM2mInstanceEnablerFactory`. By default `ObjectsInitializer` will create it for you, it will use the no-arguments constructor of the `LwM2mInstanceEnabler`. If you need a more complex factory, you can use `initializer.setFactoryForObject(objectId, factory)`. If you want to define a class for an object but not having any instance of this class at startup, just use : `initializer.setClassForObject(objectId, clazz)`
 
 ## Leshan Client Demo
-Currently there is no way to add new object to `leshan-client-demo` without modify code.  
-But we could imagine to do that, see [#598](https://github.com/eclipse/leshan/issues/598).
+By default, `leshan-client-demo` support a lot of models and you can enable an object just by calling the `create` command : 
+```
+  - create <objectId> : to enable a new object.
+  - delete <objectId> : to disable a new object.
+```
+When you call this command, you should see in the logs : 
+```
+...  INFO LeshanClientDemo - Object XXXX enabled.
+```
+or if the model in not supported by default : 
+```
+... INFO LeshanClientDemo - Unable to enable Object XXXX : there no model for this.
+```
+In this case, just download models (xml file) of the objects you want to support [here](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html) or create your own one (range 32769-42768), then add it using the `-m` command line option.
+```
+-m <arg>       A folder which contains object models in OMA DDF(.xml)format.
+```
+
+By default `leshan-client-demo` will create only create ["dummy" instance](https://github.com/eclipse/leshan/blob/leshan-1.0.0-RC2/leshan-client-core/src/main/java/org/eclipse/leshan/client/resource/DummyInstanceEnabler.java). This is enough to test a server but if you need to implement a real behavior you must modify the `leshan-client-demo` code.
