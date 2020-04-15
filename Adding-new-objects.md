@@ -85,12 +85,12 @@ models.addAll(ObjectLoader.loadDdfResources("/models", modelPaths));
 // Create initializer with your models
 ObjectsInitializer initializer = new ObjectsInitializer(new StaticModel(models));
 // Create `LwM2mInstanceEnabler` instances.
-initializer.setInstancesForObject(SECURITY, Security.noSec("leshan.eclipse.org", 123));
-initializer.setInstancesForObject(SERVER, new Server(123, 30, BindingMode.U, false));
-initializer.setInstancesForObject(DEVICE, new Device("Manufacturer", "modelNumber", "serialNumber", BindingMode.U.name()));
+initializer.setInstancesForObject(LwM2mId.SECURITY, Security.noSec("leshan.eclipseprojects.io", 123));
+initializer.setInstancesForObject(LwM2mId.SERVER, new Server(123, 30, BindingMode.U, false));
+initializer.setInstancesForObject(LwM2mId.DEVICE, new Device("Manufacturer", "modelNumber", "serialNumber", BindingMode.U.name()));
 initializer.setInstancesForObject(10242, new Your10242InstanceEnabler());
 // Use it to create LWM2MObjectEnabler
-List<LwM2mObjectEnabler> enablers = initializer.create(LwM2mId.SECURITY,LwM2mId.SERVER, LwM2mId.DEVICE, 10242);
+List<LwM2mObjectEnabler> enablers = initializer.createAll();
 
 // Create and start the client
 LeshanClientBuilder builder = new LeshanClientBuilder("myendpoint");
