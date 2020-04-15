@@ -50,7 +50,7 @@ initializer.setInstancesForObject(LwM2mId.DEVICE, new Device("Eclipse Leshan", "
 // add it to the client
 builder.setObjects(initializer.createAll());
 ```
-We provide only 3 really simple object implementation and you will need to create your own LWM2M objects.  
+We provide only 3 really simple object implementation and you will need to create your [own LWM2M objects](https://github.com/eclipse/leshan/wiki/Adding-new-objects).  
 To do that you need to create a class which implement `LwM2mInstanceEnabler` or `BaseInstanceEnabler`.
 ```java
 public class ConnectivityStatistics extends BaseInstanceEnabler {
