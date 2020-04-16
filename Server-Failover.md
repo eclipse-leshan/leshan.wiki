@@ -1,23 +1,23 @@
-This page aims to explain how to Leshan Server behave after a restart/crash or reboot.
+This page aims to explain how Leshan Server behave after a restart/crash or reboot.
 
 # Persistent state
 
 Here is a short description of what could be persisted or not with Leshan.
-- At **DTLS/Scandium** level : By default there is no persisted state. DTLS session or connection is not persisted. Scandium provide a way to persist Session but we never tested it. (see below  for more details)
-- At **CoAP/Californium** level : The only state which could be persisted is about observation. MID/Token for short living request can not be persist.
-- At **LWM2M/Leshan** level : we could persist registrations, observations, bootstrap configuration and security information by implemented corresponding store.
+- At **DTLS/Scandium** level : By default there is no persisted state. DTLS session or connection is not persisted. Scandium provide a way to persist Session but we have never tested it. (see below for more details)
+- At **CoAP/Californium** level : The only state which can be persisted is about observation. MID/Token for short living request cannot be persist.
+- At **LWM2M/Leshan** level : we can persist registrations, observations, bootstrap configuration and security information by implemented corresponding store.
 
 # Consequences
-Concretely what does it means ?
+What exactly does it mean?
 
 ### For DTLS (Scandium)
 #### About connections
-A connection in DTLS contains all information needed to decrypt a message. Without any DTLS extension a connection is identified by address/port of foreign peer. 
+A connection in DTLS contains all the information needed to decrypt a message. Without any DTLS extension a connection is identified by address/port of foreign peer. 
 
-So when an encrypted packet **is received**, server will search if there is connection associated to this packet, if there is no connection or if connection available does not allow to decrypt packet, packet will be dropped/ignored. So after a restart, all encrypted packet will be dropped. Meaning that clients need to established a new connection by doing a full or abbreviated handshake.
+So when an encrypted packet **is received**, server will search if there is a connection associated to this packet, if there is no connection or if the available connection does not allow to decrypt packet, packet will be dropped/ignored. So after restart, all encrypted packets will be dropped. Meaning that clients need to established a new connection by doing a full or abbreviated handshake.
 
-What's happen if server **send a request** to a client after a restart ? 
-1. For queue mode, this should not really happen as this is always client which initiates the connection.
+What happens if a server **sends a request** to a client after restart?
+1. For queue mode, this should not really happen as it is always client who initiates the connection.
 2. For "standard/connected" mode, [the LWM2M specification is not clear about that](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues/410) but currently Leshan server will try to established a connection to the client : So Leshan server will act as DTLS client.
 
 #### About sessions
