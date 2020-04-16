@@ -3,5 +3,4 @@ ________________________
 **[[Getting started]]**  
 **[[How to contribute]]**  
 **[[LWM2M supported features]]**  
-**[[Roadmap]]**  
 **[[F.A.Q.]]**
