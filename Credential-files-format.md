@@ -23,7 +23,7 @@ For further information about Elliptic curves and OpenSSL, refer to [openSSL wik
 To find coordonates(x,y) of an elliptic curve public key, you can look at this [post](https://davidederosa.com/basic-blockchain-programming/elliptic-curve-keys/).  
 
 ## X509   :scroll:
-### Using OpenSSL
+### Using OpenSSL to create self-signed certificat
 Create EC keys (**private** and **public**) using default openssl pem encoding :
 (prime256v1 also know as secp256r1, is the default curve)
 
@@ -42,6 +42,39 @@ Final step, create a **self-signed certificate** :
 ```
 openssl req -x509 -new -key keys.pem -sha256 -days 36500 \
                        -outform DER -out self_signed_cert.der
+```
+
+### Using OpenSSL to create CA signed certificat
+First you need a CA certificate and its private key.  
+To do that you can create your own **root CA self-signed certificate**. (like above but we need the certificate in PEM encoding)
+```
+openssl ecparam -out root_keys.pem -name prime256v1 -genkey
+openssl req -x509 -new -key root_keys.pem -sha256 -days 36500 \
+                       -outform PEM -out root_cert.pem
+```
+If you want to use this root certificate as **truststore** for leshan demos, you need to convert it into DER encoded file.
+```
+openssl x509 -inform PEM -in root_cert.pem  -outform DER -out root_cert.der
+```
+
+Now we have a CA certificate(root_cert.pem) and its key(root_keys.pem), we will be able to create CA signed certificate for our keys.  
+To do that we need to create a CSR (Certificate Signing Request) for our keys.  
+So create your keys :
+```
+openssl req -new -key keys.pem -out csr.pem 
+```
+Then create a CSR for this key :
+```
+openssl req -new -key keys.pem -out csr.pem 
+```
+Now use to CSR, the CA certificate and the CA key to create your **CA-signed certificate** :
+```
+openssl x509 -req -in csr.pem -CA root_cert.pem -CAkey root_keys.pem -CAcreateserial -days 36500 \
+                  -outform DER -out ccert.der
+```
+You probably need the **private key** too : 
+```
+openssl pkcs8 -topk8 -inform PEM -outform DER -in keys.pem -out cprik.der -nocrypt
 ```
 
 ## Get string value from file
