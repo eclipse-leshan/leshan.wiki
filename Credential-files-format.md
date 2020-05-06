@@ -87,7 +87,16 @@ To get base64 string :
 ```
 base64 credential.der
 ```
+## About Java Keystore
+**leshan-server-demo** allow to provide credentials in a Java Keystore thanks to `-ks, -ksp, [-kst], [-ksa], -ksap` option but this is a deprecated way for leshan-server-demo.  
+To be clear Java Keystore is a good way to store credentials and can be used with Leshan library but for our demo we want to keep it simple and so propose only one way.  
+That's why those options will probably be removed at short term.
 
+ If you want to use a Java keystore, you should have a look at java [keytool documentation](https://docs.oracle.com/javase/10/tools/keytool.htm#JSWOR-GUID-5990A2E4-78E3-47B7-AE75-6D1826259549).
+
+ Here some [usage example](https://github.com/eclipse/leshan/blob/master/leshan-integration-tests/credentials/generate_credentials.sh) by **leshan-integration-tests**. 
+
+ Here the [demo code](https://github.com/eclipse/leshan/blob/leshan-1.0.0/leshan-server-demo/src/main/java/org/eclipse/leshan/server/demo/LeshanServerDemo.java#L281) to better understand how keystore is expected to be setup for leshan-server-demo.
 
 ## Credential file formats
 To try to find your way in the jungle of credentials file format your could have a look at :  
