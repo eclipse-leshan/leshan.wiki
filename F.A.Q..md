@@ -42,6 +42,9 @@ See [Server Failover](https://github.com/eclipse/leshan/wiki/Server-Failover).
 ## All questions relative to LWM2M observe.
 See [LWM2M observe](https://github.com/eclipse/leshan/wiki/LWM2M-Observe).
 
+## My devices IP address/port change, How can I handle it ?
+See [[LWM2M-Devices-with-Dynamic-IP]]
+
 ## Could I configure the awake time of a device (Queue mode) ?
 Meaning the time during Leshan server consider the device present when using queue mode.  
 The default value is 93000ms but you could change this value :
