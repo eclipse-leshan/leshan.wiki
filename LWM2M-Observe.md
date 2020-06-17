@@ -90,6 +90,10 @@ builder.setCoapConfig(coapConfig);
 
 (see [#564](https://github.com/eclipse/leshan/issues/564))
 
+# I want to update the IP address/port of registration on notifications 
+
+See [[LWM2M-Devices-with-Dynamic-IP#is-the-update-request-mandatory--should-i-update-registration-on-notification-]]
+
 # Could I store notification when device is off-line ?
 see : [#595](https://github.com/eclipse/leshan/issues/595)
 
