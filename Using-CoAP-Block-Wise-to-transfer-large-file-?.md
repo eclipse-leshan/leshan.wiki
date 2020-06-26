@@ -1,4 +1,4 @@
-One of the frequent asked question is about **how using Leshan to download firmware package ?** 
+One of the frequent asked question is about **how using Leshan to download firmware package?** 
 
 Specifications says : 
 
@@ -9,9 +9,9 @@ Specifications says :
 A LwM2M Server MUST support block-wise transfer_  
  -- The LWM2M specification v1.0 (§E.6 LwM2M Object: Firmware Update)
 
-But in real world this is not so easy !
+But in real world this is not that easy!
 
-### What is our recommended way ?
+### What is our recommended way?
 
 In LWM2M there are 3 common ways to get the firmware package :
 1. Server sends package to client writing resource `package`(5/0/0), this will use CoAP(s) block1.
@@ -21,7 +21,7 @@ In LWM2M there are 3 common ways to get the firmware package :
 If you can we **strongly advice to use the 3) HTTP/HTTPS way**, because it should be the more reliable way.  
 If for some reasons you can not use it, we advice to fallback with **2)** block2 solution.
 
-### What are problem using CoAP for large payload ?
+### What are problem using CoAP for large payload?
 
 1. This [study](https://www.hs-owl.de/init/uploads/tx_initdb/Duerkop__Czybik__Jasperneite_-_Performance_Evaluation_of_M2M_Protocols_Over_Cellular_Networks.pdf) talks a bit of CoAP blockwise transmission time over cellular networks :
 _" Especially in the case of LTE the transmission time depends not only on the total amount of data,
@@ -57,7 +57,7 @@ lwServer.start();
 
 You should also have a look at [how timer is handled in Leshan/Californium](https://github.com/eclipse/leshan/wiki/Request-Timeout).
 
-You should also be aware of the some Californium properties about Block-Wise Transfert :
+You should also be aware of the some Californium properties about Block-Wise Transfert:
  - `PREFERRED_BLOCK_SIZE`
  - `MAX_MESSAGE_SIZE`
  - `MAX_RESOURCE_BODY_SIZE`
