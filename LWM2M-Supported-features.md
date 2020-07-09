@@ -71,7 +71,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 |   | Bootstrap Server | Client | Bootstrap Server Demo | Client Demo | 
 | ------------- | ------------- | ------------- |------------- |------------- |
 | Bootstrap request | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
-| Discover request | :no_entry: | :no_entry: |:no_entry: | :no_entry: |
+| Discover request |  :yellow_heart: [#858](https://github.com/eclipse/leshan/pull/858)  since 1.1 | :green_heart: since 1.1  |:no_entry:| :green_heart: since 1.1 |
 | Write request | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | Delete request | :green_heart:  | :green_heart: | :green_heart: | :green_heart: |
 | Bootstrap finished request |  :green_heart:  | :green_heart: | :green_heart: | :green_heart: |
