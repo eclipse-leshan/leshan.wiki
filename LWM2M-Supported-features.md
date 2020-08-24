@@ -1,4 +1,4 @@
-Based on LWM2M v1.0.2
+**Based on LWM2M v1.0.2**, for LWM2M 1.1 look at [this](https://github.com/eclipse/leshan/wiki/LWM2M-1.1-supported-features).
 
 Keep in mind that sometimes features are supported by Leshan but not yet present in our demos.
 
