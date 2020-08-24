@@ -1,6 +1,13 @@
 This concerns only new features added in LWM2M v1.1.x.
+ 
+_(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclipse/leshan/wiki/LWM2M-Supported-features) to now about LWM2M 1.0 supported features)_
 
-**Support & embed new Models :** :heavy_check_mark: 
+:green_heart:: Fully implemented.  
+:yellow_heart:: Partially implemented or implemented without enough flexibility.  
+:construction:: In progress.  
+:no_entry:: Not implemented.  
+
+**Support & embed new Models :** :construction: [#870](https://github.com/eclipse/leshan/pull/870)
 
 | Resource Instance Operation |tlv|txt|json|opaque|cbor|senml-json|senml-cbor|
 |-|-|-|-|-|-|-|-|
