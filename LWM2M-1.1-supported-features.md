@@ -11,8 +11,8 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 
 | Resource Instance Operation |tlv|txt|json|opaque|cbor|senml-json|senml-cbor|
 |-|-|-|-|-|-|-|-|
-| Read | :construction: [#877](https://github.com/eclipse/leshan/pull/877)|:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
-| write |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
+| Read | :construction: [#877](https://github.com/eclipse/leshan/pull/877)| :construction: [#882](https://github.com/eclipse/leshan/pull/882) |:construction: [#882](https://github.com/eclipse/leshan/pull/882) |:construction: [#882](https://github.com/eclipse/leshan/pull/882) |:no_entry: |:no_entry: |:no_entry: |
+| write |:construction: [#882](https://github.com/eclipse/leshan/pull/882) |:construction: [#882](https://github.com/eclipse/leshan/pull/882) |:construction: [#882](https://github.com/eclipse/leshan/pull/882) |:construction: [#882](https://github.com/eclipse/leshan/pull/882) |:no_entry: |:no_entry: |:no_entry: |
 | observe |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
 | cancel observe |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
 | write attributes |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
