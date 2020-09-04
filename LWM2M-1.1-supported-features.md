@@ -28,6 +28,10 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 | senML-JSON |:construction: [#681](https://github.com/eclipse/leshan/pull/681) [#708](https://github.com/eclipse/leshan/pull/708)|
 | senML-CBOR |:no_entry:|
 
+| New Bootstrap request ||
+|-|-|
+| Bootstrap-Read | :no_entry: |
+
 | New Device Management request ||
 |-|-|
 | Read-Composite | :no_entry: |
