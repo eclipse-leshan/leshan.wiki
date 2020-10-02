@@ -7,7 +7,7 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 :construction:: In progress.  
 :no_entry:: Not implemented.  
 
-**Support & embed new Models :** :construction: [#870](https://github.com/eclipse/leshan/pull/870)
+**Support & embed new Models :** :green_heart: 
 
 | Resource Instance Operation |tlv|txt|json|opaque|cbor|senml-json|senml-cbor|
 |-|-|-|-|-|-|-|-|
