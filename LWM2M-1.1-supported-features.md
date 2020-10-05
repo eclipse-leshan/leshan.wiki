@@ -17,10 +17,10 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 | cancel observe |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
 | write attributes |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
 
-| New data type |tlv|txt|json|opaque|cbor|senml-json|senml-cbor|
-|-|-|-|-|-|-|-|-|
-| Unsigned Integer |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
-| coreLnk|:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
+| New data type |tlv|txt|json|cbor|senml-json|senml-cbor|
+|-|-|-|-|-|-|-|
+| Unsigned Integer |:green_heart: |:green_heart: |:green_heart: |:no_entry: |:no_entry: |:no_entry: |
+| coreLnk|:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
 
 | New Data Formats ||
 |-|-|
