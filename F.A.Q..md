@@ -67,13 +67,13 @@ We also know there are some project/demo which are using leshan with android : [
 See https://github.com/eclipse/leshan/issues/563.
 
 ## What is the difference between MQTT and LWM2M ?
-1. LWM2M and MQTT are not really at same level. This would be more relevant to compare CoAP and MQTT. MQTT is just a communication protocol and does not define data meaning. LWM2M talk about device, location, firmware update, bootstrap devices ... This makes probably MQTT more flexible but less interoperable than LWM2M. Some time ago there was discussion about doing LWM2M over MQTT. (like there is LWM2M over CoAP+tcp in LWM2M v1.1)
+1. LWM2M and MQTT are not really at same level. This would be more relevant to compare CoAP and MQTT. MQTT is just a communication protocol and does not define data meaning. LWM2M talk about device, location, firmware update, bootstrap devices ... This makes probably MQTT more flexible but less interoperable than LWM2M. LWM2M 1.1 bring LWM2M over CoAP+tcp and LWM2M 1.2 bring it over MQTT and HTTP.
 
 2. LWM2M is mainly designed for device management but you could use it for application management. MQTT is just a publish/subscribe protocol.
 
-3. In LWM2M 1.0, only CoAP is supported. This means LWM2M run over UDP(DTLS) and MQTT over TCP(TLS).
+3. In LWM2M 1.0, only CoAP is supported. This means LWM2M run over UDP(DTLS) and MQTT over TCP(TLS). But with LWM2M 1.1/1.2 there is TCP(TLS) support too with CoAP+tcp, MQTT and HTTP as LWM2M transport layer. (There is ever Non-IP transport layer)
 
-4. Theorically using CoAP over UDP should make LWM2M more adapted to constraint environment. In real world, IF you begin to use all the available features (CoAP observe/CoAP blockwise transfer/ DTLS role exchange ...), this is maybe not so true.
+4. Theorically using CoAP over UDP should make LWM2M more adapted to constraint environment. In real world, **IF**(only if) you begin to use all the available features (CoAP observe/CoAP blockwise transfer/ DTLS role exchange ...), this is maybe not so true.
 
 5. In LWM2M 1.0, requests are mainly sent by the server. Server send READ, WRITE. If you need to send data from device to server, this is no so adapted. You can eventually fiddle with OBSERVE but [this is not so good](https://github.com/eclipse/leshan/wiki/LWM2M-Observe#the-spirit-of-observe-feature). LWM2M 1.1 fix this "issue" by adding  the [SEND request](http://www.openmobilealliance.org/release/LightweightM2M/V1_1-20180710-A/HTML-Version/OMA-TS-LightweightM2M_Core-V1_1-20180710-A.html#6-3-10-0-6310-Send) (from device to server).
 
