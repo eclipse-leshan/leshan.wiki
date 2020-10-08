@@ -11,4 +11,5 @@ Before to start we largely advice you to take a look at our **[readme](https://g
  - [Getting started ! :beginner:](https://github.com/eclipse/leshan/wiki/Getting-started)  
  - [How to contribute ? :construction_worker:](https://github.com/eclipse/leshan/wiki/How-to-contribute)  
  - [LWM2M supported features. :heavy_check_mark:](https://github.com/eclipse/leshan/wiki/LWM2M-Supported-features)  
+ - [Roadmap :dart:](https://github.com/eclipse/leshan/wiki/Roadmap)  
  - [F.A.Q. :question:](https://github.com/eclipse/leshan/wiki/F.A.Q.)
