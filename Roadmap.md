@@ -1,45 +1,51 @@
 ## Goal !
+We are currently focusing on [Leshan 2.0.0 which aims to implement LWM2M v1.1](https://github.com/eclipse/leshan/issues/563)  
 We are mainly driven by user inputs and user contributions. So we don't really have a defined roadmap for Leshan.
 
-Our **main priority** is to **release a stable 1.0.0** version which aims to support the **1.0.x version of the LWM2M specification**.
-
 ## What is currently implemented ?
-You can have a look to [LWM2M supported features](https://github.com/eclipse/leshan/wiki/LWM2M-Supported-features).
+You can have a look to [LWM2M supported features](https://github.com/eclipse/leshan/wiki/LWM2M-1.1-supported-features).
 
 ## What will be integrated at short term ?
-Concerning LWM2M server and LWM2M bootstrap server, there is no more changes planned for the final 1.0.0 release.   
-Next milestone will focus on the LWM2M client part.  
-You could have an idea about what will be available at short term looking at [opened PR](https://github.com/eclipse/leshan/pulls).
+In a general way, you could have an idea about what will be available at short term looking at [opened PR](https://github.com/eclipse/leshan/pulls).  
+Current short term topic should be :
+- SenML-JSON support
+- SenML-CBOR support
+- CBOR support
 
-## What is in the scope of the release 1.0.0 ?
-Potentially, any 1.0.x LWM2M feature could be integrated in Leshan 1.0.0.  
-This is not set in stone but SMS and Bootstrap Server initiated is out of scope.  
-`leshan-server-cluster` module is really experimental and it is also out of scope.
-That does not mean that Leshan can not be used in a cluster, this just mean that this is not so easy. You could get more details about [using Leshan server in a cluster](https://github.com/eclipse/leshan/wiki/Using-Leshan-server-in-a-cluster)
+## What is in the scope of the release 2.0.0 ?
+Potentially, any 1.1.x LWM2M feature could be integrated in Leshan 2.0.0.  
 
 Currently, users show interest and/or bring contributions for : 
-- ~Object versioning~ (:heavy_check_mark:),
-- ~Server side Queue Mode~ (:heavy_check_mark:),
-- ~RPK+X509 at client side~ (:heavy_check_mark:),
-- ~ACL for bootstrap server~ (:heavy_check_mark:).
+- OSCORE [#725](https://github.com/eclipse/leshan/issues/725),
+- Support of EST and better certificate support [859](https://github.com/eclipse/leshan/issues/859),
+- SenML-JSON support,
+- SenML-CBOR support,
+- CBOR support,
+- Send operation,
+- Composite operation.
 
-So those features ~should~ will be available in Leshan 1.0.0 .
+Those features should be available in final Leshan 2.0.0.
 
-But this is a community project, you can have influence on what will be available in the 1.0.0.
-Just [manifest yourself and even better contribute to the project](https://github.com/eclipse/leshan/wiki/How-to-contribute).
+There is also some interests for : 
+- Non-IP transport. (for this one we will need more feedback to know what we can do, see #904)
 
-## When the 1.0.0 version will be available ?
-The 1.0.0 version will be available when it will be ready. (Debian spirit !)  
-We hope we will be able to release it during **spring 2020**.
+Keep in mind this is a community project, you can have influence on what will be available in the 2.0.0.
 
-## What is missing for a 1.0.0 ?
-- LWM2M Server and LWM2M Bootstrap server API should be stable, **next work would be focused on LWM2M client part**.
-- ~Leshan is based on californium 2.0.x which is not yet released.~
+## When the final 2.0.0 version will be available ?
+The 2.0.0 version will be available when it will be ready. (Debian spirit !)   
 
-## What should I do waiting 1.0.0 release ?
-There are [milestone releases](https://github.com/eclipse/leshan/releases). There are usable, but the API is not stable. We currently use those milestones version in production.
-So, You should use it and do feedbacks to make the future 1.0.0 version as better as possible.
+## What should I do waiting final release  ?
+If you are fine with LWM2M 1.0, just use  [1.x stable version of Leshan](https://github.com/eclipse/leshan/issues/831).
+
+If you need LWM2M 1.1 features, there are [milestone releases](https://github.com/eclipse/leshan/releases). They should be usable, but the API is not stable. 
+So, if you are interested in LWM2M 1.1 support in Leshan, you should : 
+ - use/test those milestone releases, 
+ - [report us any bug or feebacks](https://github.com/eclipse/leshan/issues/new),
+ - [share what part of LWM2M 1.1 missing you more](https://github.com/eclipse/leshan/issues/563),
+ - [contribute code](https://github.com/eclipse/leshan/wiki/How-to-contribute).
+
+This is the best way to get a final 2.0.0 release which fits your needs.
 
 ## When the next milestones release will be available ?
 We do not define release date for milestones. Generally this is each 2 or 3 month.
-But if you need a release sooner, just ask us on the mailing list [leshan-dev](https://accounts.eclipse.org/mailing-list/leshan-dev) !
+But if you need a release sooner, just ask us on the mailing list [leshan-dev](https://accounts.eclipse.org/mailing-list/leshan-dev) or [github issue](https://github.com/eclipse/leshan/issues/new)!
