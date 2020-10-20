@@ -100,7 +100,8 @@ That's why those options will probably be removed at short term.
 
 ## Credential file formats
 To try to find your way in the jungle of credentials file format your could have a look at :  
+ - https://embeddedinn.xyz/articles/tutorial/understanding-X.509-certificate-structure/
  - https://tls.mbed.org/kb/cryptography/asn1-key-structures-in-der-and-pem
  - https://serverfault.com/questions/9708/what-is-a-pem-file-and-how-does-it-differ-from-other-openssl-generated-key-file
-- https://support.ssl.com/Knowledgebase/Article/View/19/0/der-vs-crt-vs-cer-vs-pem-certificates-and-how-to-convert-them
+ - https://support.ssl.com/Knowledgebase/Article/View/19/0/der-vs-crt-vs-cer-vs-pem-certificates-and-how-to-convert-them
 
