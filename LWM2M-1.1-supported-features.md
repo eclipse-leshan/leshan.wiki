@@ -9,23 +9,28 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 
 **Support & embed new Models :** :green_heart: 
 
-| Resource Instance Operation |tlv|txt|json|opaque|cbor|senml-json|senml-cbor|
+| Resource Instance Codec |tlv|txt|json|opaque|cbor|senml-json|senml-cbor|
 |-|-|-|-|-|-|-|-|
-| Read | :green_heart:| :green_heart: |:green_heart: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
-| write |:green_heart: |:green_heart: |:green_heart: |:no_entry:  |:no_entry: |:no_entry: |:no_entry: |
-| observe |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
-| cancel observe |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
-| write attributes |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
+| encoding | :green_heart:| :green_heart: |:green_heart: |:no_entry: |:no_entry: |:construction: [#911](https://github.com/eclipse/leshan/pull/911) |:no_entry: |
+| decoding |:green_heart: |:green_heart: |:green_heart: |:no_entry:  |:no_entry: |:construction: [#911](https://github.com/eclipse/leshan/pull/911) |:no_entry: |
+
+| Resource Instance Operation |Server|client|
+|-|-|-|
+| Read | :green_heart:| :green_heart: |
+| write |:green_heart: |:green_heart: |
+| observe |:no_entry: |:no_entry: |
+| cancel observe |:no_entry: |:no_entry: |
+| write attributes |:no_entry: |:no_entry: |
 
 | New data type |tlv|txt|json|cbor|senml-json|senml-cbor|
 |-|-|-|-|-|-|-|
-| Unsigned Integer |:green_heart: |:green_heart: |:green_heart: |:no_entry: |:no_entry: |:no_entry: |
+| Unsigned Integer |:green_heart: |:green_heart: |:green_heart: |:no_entry: |:construction: [#911](https://github.com/eclipse/leshan/pull/911)|:no_entry: |
 | coreLnk|:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
 
 | New Data Formats ||
 |-|-|
 | CBOR |:no_entry:|
-| senML-JSON |:construction: [#681](https://github.com/eclipse/leshan/pull/681) [#708](https://github.com/eclipse/leshan/pull/708)|
+| senML-JSON |:construction: [#911](https://github.com/eclipse/leshan/pull/911) [#708](https://github.com/eclipse/leshan/pull/708)|
 | senML-CBOR |:no_entry:|
 
 | New Bootstrap request ||
