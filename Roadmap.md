@@ -7,10 +7,9 @@ You can have a look to [LWM2M supported features](https://github.com/eclipse/les
 
 ## What will be integrated at short term ?
 In a general way, you could have an idea about what will be available at short term looking at [opened PR](https://github.com/eclipse/leshan/pulls).  
-Current short term topic should be :
-- SenML-JSON support
-- SenML-CBOR support
-- CBOR support
+Current short/mid term topic should be :
+- Composite operation (at least read/write maybe not observe)
+- Send operation
 
 ## What is in the scope of the release 2.0.0 ?
 Potentially, any 1.1.x LWM2M feature could be integrated in Leshan 2.0.0.  
@@ -18,9 +17,9 @@ Potentially, any 1.1.x LWM2M feature could be integrated in Leshan 2.0.0.
 Currently, users show interest and/or bring contributions for : 
 - OSCORE [#725](https://github.com/eclipse/leshan/issues/725),
 - Support of EST and better certificate support [859](https://github.com/eclipse/leshan/issues/859),
-- SenML-JSON support,
-- SenML-CBOR support,
-- CBOR support,
+- ~SenML-JSON support~ (done),
+- ~SenML-CBOR support~ (done),
+- ~CBOR support~ (done),
 - Send operation,
 - Composite operation.
 
