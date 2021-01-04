@@ -35,7 +35,9 @@ If all of this is not clear, we strongly recommend to read the LWM2M specificati
 # Leshan needs LW2M2M object model
 Leshan needs model of objects to work, mainly for encoding/decoding data but not only.
 
-By default Leshan client and server embed the 8 objects model of the core specification (Security, Server, Devices ...), but you could add more.
+By default : 
+ - Leshan client and server library embed objects model from the core specification (Security, Server, Devices ...), but you could add more.
+ - Leshan client and server demo embed a lot of models available in the official [LWM2M registry](https://github.com/OpenMobileAlliance/lwm2m-registry/). 
 
 # How to add object support to Leshan ?
 
