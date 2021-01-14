@@ -46,7 +46,7 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 
 | New Device Management request ||
 |-|-|
-| Read-Composite | :no_entry: |
+| Read-Composite | :construction: [#958](https://github.com/eclipse/leshan/pull/958)|
 | Write-Composite | :no_entry: |
 
 | New Information reporting ||
