@@ -51,7 +51,7 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 
 | New Information reporting ||
 |-|-|
-| Send | :no_entry: |
+| Send | :construction: [#971](https://github.com/eclipse/leshan/pull/971) |
 | Observe-Composite | :no_entry: |
 | Cancel-Observe-Composite | :no_entry: |
 
