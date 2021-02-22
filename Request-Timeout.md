@@ -37,7 +37,7 @@ Note that in CoAP you can send acknowledgement and response in the same packet (
 
 ## Block timeout
 Leshan use californium transparent blockwise. This mean that blockwise mode is automatically use when payload is too large. (see [RFC-7959](https://tools.ietf.org/html/rfc7959))
-If any of the bloc request is not acknowledged in time the request will timed-out (see **CoAP timeout**)
+If any of the block request is not acknowledged in time the request will timed-out (see **CoAP timeout**)
 
 The maximum time between "a block request and a block response" or between "a block response and a block request" is `BLOCKWISE_STATUS_LIFETIME` (5min by default).
 If no request or response is received in this expected time, the request will timed-out too.
