@@ -20,8 +20,8 @@ Currently, users show interest and/or bring contributions for :
 - ~SenML-JSON support~ (:heavy_check_mark: done),
 - ~SenML-CBOR support~ (:heavy_check_mark: done),
 - ~CBOR support~ (:heavy_check_mark: done),
-- Composite operation. (Read-Composite [#957](https://github.com/eclipse/leshan/issues/957))
-- Send operation,
+- Composite operation. (Read-Composite [#957](https://github.com/eclipse/leshan/issues/957) Write-Composite[#959](https://github.com/eclipse/leshan/pull/959))
+- Send operation, ([#971](https://github.com/eclipse/leshan/pull/971))
 
 Those features should be available in final Leshan 2.0.0.
 
