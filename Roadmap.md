@@ -8,8 +8,8 @@ You can have a look to [LWM2M supported features](https://github.com/eclipse/les
 ## What will be integrated at short term ?
 In a general way, you could have an idea about what will be available at short term looking at [opened PR](https://github.com/eclipse/leshan/pulls).  
 Current short/mid term topic should be :
-- Composite operation (at least read/write maybe not observe)
-- Send operation
+- working on demo to provide more visibility to new features.
+- add dynamic default content format at registration. 
 
 ## What is in the scope of the release 2.0.0 ?
 Potentially, any 1.1.x LWM2M feature could be integrated in Leshan 2.0.0.  
@@ -20,8 +20,8 @@ Currently, users show interest and/or bring contributions for :
 - ~SenML-JSON support~ (:heavy_check_mark: done),
 - ~SenML-CBOR support~ (:heavy_check_mark: done),
 - ~CBOR support~ (:heavy_check_mark: done),
-- Composite operation. (Read-Composite [#957](https://github.com/eclipse/leshan/issues/957) Write-Composite[#959](https://github.com/eclipse/leshan/pull/959))
-- Send operation, ([#971](https://github.com/eclipse/leshan/pull/971))
+- Composite operation. (:heavy_check_mark: ~Read-Composite [#957](https://github.com/eclipse/leshan/issues/957)~ :heavy_check_mark: ~Write-Composite[#959](https://github.com/eclipse/leshan/pull/959)~)
+- ~Send operation~, (:heavy_check_mark: [#971](https://github.com/eclipse/leshan/pull/971))
 
 Those features should be available in final Leshan 2.0.0.
 
