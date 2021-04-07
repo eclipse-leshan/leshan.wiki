@@ -9,7 +9,7 @@ You can have a look to [LWM2M supported features](https://github.com/eclipse/les
 In a general way, you could have an idea about what will be available at short term looking at [opened PR](https://github.com/eclipse/leshan/pulls).  
 Current short/mid term topic should be :
 - working on demo to provide more visibility to new features.
-- add dynamic default content format at registration. 
+- add dynamic default content format using ct from Register request. 
 
 ## What is in the scope of the release 2.0.0 ?
 Potentially, any 1.1.x LWM2M feature could be integrated in Leshan 2.0.0.  
