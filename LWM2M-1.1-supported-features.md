@@ -46,12 +46,12 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 
 | New Device Management request ||
 |-|-|
-| Read-Composite | :construction: [#958](https://github.com/eclipse/leshan/pull/958)|
-| Write-Composite | :construction: [#959](https://github.com/eclipse/leshan/pull/959) |
+| Read-Composite | :green_heart: |
+| Write-Composite | :green_heart:  |
 
 | New Information reporting ||
 |-|-|
-| Send | :construction: [#971](https://github.com/eclipse/leshan/pull/971) |
+| Send | :green_heart:  |
 | Observe-Composite | :no_entry: |
 | Cancel-Observe-Composite | :no_entry: |
 
@@ -59,7 +59,7 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 |-|-|
 |OSCORE|:construction: [#725](https://github.com/eclipse/leshan/issues/725) |
 |Enhance x509 support| :construction: [#859](https://github.com/eclipse/leshan/issues/859)|
-|Certificate Usage| :construction: (implemented at client side) |
+|Certificate Usage| :green_heart: |
 
 |New Attributes ||
 |-|-|
