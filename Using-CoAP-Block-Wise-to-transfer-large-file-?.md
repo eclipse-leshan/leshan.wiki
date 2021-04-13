@@ -36,12 +36,8 @@ windowing."_
 2. Leshan is based on [Californium](https://github.com/eclipse/californium/). To handle block-Wise transfer, Leshan use the [Californium transparent block mode](https://github.com/eclipse/californium/issues/669#issuecomment-398664552) which will buffer the whole content of the payload in memory until the transfer is complete. So this will consume a lot of RAM.   
 (This is a Leshan limitation, as we could imagine to not use transparent block mode)
 
-3. Californium does not handle so well block1 transfer. 
-In particular the [block1 size negotiation](https://github.com/eclipse/californium/issues/395) is not supported.  
-(This is a transparent block mode Californium limitation)
-
-4. [block1 transfer does not support that address/port of a peer changes during transfer](https://github.com/eclipse/californium/issues/669#issuecomment-398664552). In Dynamic IP environment (like NAT), this could be an issue causing to retry sending from scratch. Maybe [dtls-connection-id draft](https://tools.ietf.org/html/draft-ietf-tls-dtls-connection-id-07) will help for this.  
-(There is an experimental implementation in Californium which should be usable with Leshan)
+3. [block1 transfer does not support that address/port of a peer changes during transfer](https://github.com/eclipse/californium/issues/669#issuecomment-398664552). In Dynamic IP environment (like NAT), this could be an issue causing to retry sending from scratch. Maybe [dtls-connection-id draft](https://tools.ietf.org/html/draft-ietf-tls-dtls-connection-id-10) will help for this.  
+(Connection ID is now available in Californium and so usable in Leshan)
 
 ### I want to use CoAP for large payload anyway.
 
