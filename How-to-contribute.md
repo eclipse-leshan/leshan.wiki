@@ -23,13 +23,7 @@ To sign the Eclipse ECA you need to:
 If you don’t, you need to [register](https://accounts.eclipse.org/user/register).
   * [Login to sign ECA](https://accounts.eclipse.org/user/login?destination=user/eca), select the “Contributor License Agreement” tab.
 * Add your github username in your Eclipse Foundation account settings. Log in it to Eclipse and go to account settings.
-* "Sign-off" your commits
-
-Every commit you make in your patch or pull request MUST be "signed off".
-You do this by adding the `-s` flag when you make the commit(s), e.g.
-
-    git commit -s -m "Shave the yak some more"
-    
+   
 For more details, you can read the [eclipse contribution guide](https://wiki.eclipse.org/Development_Resources/Contributing_via_Git).
 
 ## Get Ready to Code !
