@@ -49,7 +49,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Object Instance | :green_heart: | :green_heart: | :green_heart: |
 | Single Resource | :green_heart: | :green_heart: | :green_heart: |
 | Multi-instance Resource | :green_heart: | :green_heart: | :green_heart: |
-| Object Version | :green_heart:  | :no_entry: | :green_heart: |
+| Object Version | :green_heart:  | :green_heart: since 2.0 | :green_heart: |
 | Reusable Resource | :no_entry: [#329](https://github.com/eclipse/leshan/issues/329) |  |  |
 
 # Security
@@ -71,14 +71,14 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 |   | Bootstrap Server | Client | Bootstrap Server Demo | Client Demo | 
 | ------------- | ------------- | ------------- |------------- |------------- |
 | Bootstrap request | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
-| Discover request |  :yellow_heart: [#858](https://github.com/eclipse/leshan/pull/858)  since 1.1 | :green_heart: since 1.1  |:no_entry:| :green_heart: since 1.1 |
+| Discover request |  :yellow_heart: since 1.1 :green_heart: since 2.0 | :green_heart: since 1.1  |:green_heart: since 2.0| :green_heart: since 1.1 |
 | Write request | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | Delete request | :green_heart:  | :green_heart: | :green_heart: | :green_heart: |
 | Bootstrap finished request |  :green_heart:  | :green_heart: | :green_heart: | :green_heart: |
 | Bootstrap Factory |  :green_heart: | :green_heart:  |  :green_heart: | :green_heart: |
 | Bootstrap Smartcard |  |  |  |  |  |
-| Bootstrap Device Initiated |  :yellow_heart: [#437](https://github.com/eclipse/leshan/issues/437) | :yellow_heart:  | :yellow_heart: [#404](https://github.com/eclipse/leshan/issues/404) | :yellow_heart: |
-| Bootstrap Server Initiated | :no_entry: | :no_entry: | :no_entry: | :no_entry: |
+| Bootstrap Device Initiated |  :yellow_heart: for 1.x :green_heart: since 2.0 | :yellow_heart:  | :yellow_heart: [#404](https://github.com/eclipse/leshan/issues/404) | :yellow_heart: |
+| Bootstrap Server Initiated | :green_heart: since 2.0 | :green_heart: since 2.0 | :green_heart: since 2.0 | :green_heart: since 2.0 |
 
 # Access Control
 |   | Server | Bootstrap Server | Client|
