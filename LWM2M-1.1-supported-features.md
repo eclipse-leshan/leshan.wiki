@@ -11,8 +11,8 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 
 | Resource Instance Codec |tlv|txt|json|opaque|cbor|senml-json|senml-cbor|
 |-|-|-|-|-|-|-|-|
-| encoding | :green_heart:| :green_heart: |:green_heart: |:no_entry: |:green_heart: |:green_heart: |:green_heart: |
-| decoding |:green_heart: |:green_heart: |:green_heart: |:no_entry:  |:green_heart: |:green_heart: |:green_heart: |
+| encoding | :green_heart:| :green_heart: |:green_heart: |:green_heart: |:green_heart: |:green_heart: |:green_heart: |
+| decoding |:green_heart: |:green_heart: |:green_heart: |:green_heart:  |:green_heart: |:green_heart: |:green_heart: |
 
 | Resource Instance Operation |Server|client|
 |-|-|-|
@@ -35,14 +35,14 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 
 | Registration ||
 |-|-|
-| Supported content format (ct=?)|  :no_entry: |
+| Supported content format (ct=?)|  :green_heart: |
 
 
 | Bootstrap ||
 |-|-|
 | Bootstrap new supported content format param | :green_heart:|
-| Handle model versioning (using Discover request?) | :no_entry: |
-| Bootstrap-Read | :no_entry: |
+| Handle model versioning (using Discover request?) | :green_heart: |
+| Bootstrap-Read | :green_heart: |
 
 | New Device Management request ||
 |-|-|
@@ -63,9 +63,10 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 
 |New Attributes ||
 |-|-|
-|short server id|  :no_entry: |
-| server URI|  :no_entry: |
-| enabler version|  :no_entry: |
+|short server id| :green_heart: |
+| server URI|  :green_heart: |
+| enabler version|  :green_heart: |
+| epmin/epmax |  :green_heart: |
 
 | New Transport Binding ||
 |-|-|
