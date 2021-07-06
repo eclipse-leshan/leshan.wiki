@@ -77,8 +77,8 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Bootstrap finished request |  :green_heart:  | :green_heart: | :green_heart: | :green_heart: |
 | Bootstrap Factory |  :green_heart: | :green_heart:  |  :green_heart: | :green_heart: |
 | Bootstrap Smartcard |  |  |  |  |  |
-| Bootstrap Device Initiated |  :yellow_heart: for 1.x :green_heart: since 2.0 | :yellow_heart:  | :yellow_heart: [#404](https://github.com/eclipse/leshan/issues/404) | :yellow_heart: |
-| Bootstrap Server Initiated | :green_heart: since 2.0 | :green_heart: since 2.0 | :green_heart: since 2.0 | :green_heart: since 2.0 |
+| Bootstrap Device Initiated |  :yellow_heart: for 1.x :green_heart: since 2.0 | :yellow_heart: [#968](https://github.com/eclipse/leshan/issues/968)  | :yellow_heart: [#404](https://github.com/eclipse/leshan/issues/404) | :yellow_heart: |
+| Bootstrap Server Initiated | :green_heart: since 2.0 | :yellow_heart: [#968](https://github.com/eclipse/leshan/issues/968)  since 2.0 | :green_heart: since 2.0 | :green_heart: since 2.0 |
 
 # Access Control
 |   | Server | Bootstrap Server | Client|
