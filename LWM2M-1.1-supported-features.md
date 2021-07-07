@@ -58,7 +58,7 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 |Security||
 |-|-|
 |OSCORE|:construction: [#725](https://github.com/eclipse/leshan/issues/725) |
-|Enhance x509 support| :construction: [#859](https://github.com/eclipse/leshan/issues/859)|
+|EST| :construction: [#859](https://github.com/eclipse/leshan/issues/859) **abandoned?**|
 |Certificate Usage| :green_heart: |
 
 |New Attributes ||
