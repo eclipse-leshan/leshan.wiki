@@ -34,7 +34,7 @@ windowing."_
 (This is probably a CoAP limitation, [this is mitigates by Achim Kraus Californium maintainer](https://github.com/eclipse/leshan/issues/998#issuecomment-876633913) and so could be more a common implementation limitation)
 
 2. [Comparison and Evaluation of LwM2M and MQTT in Low-Power Wide-Area Networks.pdf](https://github.com/eclipse/leshan/files/6785520/Comparison.and.Evaluation.of.LwM2M.and.MQTT.in.Low-Power.Wide-Area.Networks.pdf) by Alessandro Parmigiani says that :   
-_"when  sending  single  messages from  client  to  server, MQTT  outperforms LwM2M for large payload-transfer, consuming 20% less average energy. On the other hand,  when  maintaining  packet lengths below LwM2M’s MTU, MQTT uses  44%  more average energy."_ [This is the case where block wise transfer is used](https://github.com/eclipse/leshan/issues/998#issuecomment-876567939)  
+_"when  sending  single  messages from  client  to  server, MQTT  outperforms LwM2M for large payload-transfer, consuming 20% less average energy. On the other hand,  when  maintaining  packet lengths below LwM2M’s MTU, MQTT uses  44%  more average energy."_ [Large payload-transfer is the case where Block-Wwise transfer is used](https://github.com/eclipse/leshan/issues/998#issuecomment-876567939).  
 (This is probably a CoAP limitation)
 
 3. Leshan is based on [Californium](https://github.com/eclipse/californium/). To handle block-Wise transfer, Leshan use the [Californium transparent block mode](https://github.com/eclipse/californium/issues/669#issuecomment-398664552) which will buffer the whole content of the payload in memory until the transfer is complete. So this will consume a lot of RAM.   
