@@ -77,5 +77,7 @@ See https://github.com/eclipse/leshan/issues/563.
 
 5. In LWM2M 1.0, requests are mainly sent by the server. Server send READ, WRITE. If you need to send data from device to server, this is no so adapted. You can eventually fiddle with OBSERVE but [this is not so good](https://github.com/eclipse/leshan/wiki/LWM2M-Observe#the-spirit-of-observe-feature). LWM2M 1.1 fix this "issue" by adding  the [SEND request](http://www.openmobilealliance.org/release/LightweightM2M/V1_1-20180710-A/HTML-Version/OMA-TS-LightweightM2M_Core-V1_1-20180710-A.html#6-3-10-0-6310-Send) (from device to server).
 
+(Some additional resources : [Comparison and Evaluation of LwM2M and MQTT in Low-Power Wide-Area Networks.pdf](https://github.com/eclipse/leshan/files/6785520/Comparison.and.Evaluation.of.LwM2M.and.MQTT.in.Low-Power.Wide-Area.Networks.pdf) by Alessandro Parmigiani) 
+
 ## How using Leshan to download firmware package ?
 Look a [Using CoAP Block Wise to transfer large file ?](https://github.com/eclipse/leshan/wiki/Using-CoAP-Block-Wise-to-transfer-large-file-%3F) wiki page.
