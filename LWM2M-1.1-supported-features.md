@@ -18,9 +18,9 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 |-|-|-|
 | Read | :green_heart:| :green_heart: |
 | write |:green_heart: |:green_heart: |
-| observe |:no_entry: |:no_entry: |
-| cancel observe |:no_entry: |:no_entry: |
-| write attributes |:no_entry: |:no_entry: |
+| observe |:green_heart:|:green_heart: |
+| cancel observe |:green_heart: |:green_heart: |
+| write attributes |:green_heart: |:green_heart: |
 
 | New data type |tlv|txt|json|cbor|senml-json|senml-cbor|
 |-|-|-|-|-|-|-|
@@ -46,14 +46,14 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 
 | New Device Management request ||
 |-|-|
-| Read-Composite | :green_heart: |
+| Read-Composite | :yellow_heart: [#989](https://github.com/eclipse/leshan/issues/989)  |
 | Write-Composite | :green_heart:  |
 
 | New Information reporting ||
 |-|-|
 | Send | :green_heart:  |
-| Observe-Composite | :no_entry: |
-| Cancel-Observe-Composite | :no_entry: |
+| Observe-Composite | :yellow_heart: [#1089](https://github.com/eclipse/leshan/issues/1089)   |
+| Cancel-Observe-Composite | :green_heart:|
 
 |Security||
 |-|-|
