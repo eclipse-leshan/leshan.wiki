@@ -39,8 +39,20 @@ openssl pkcs8 -topk8 -inform PEM -outform DER -in keys.pem -out cprik.der -nocry
 ```
 
 Final step, create a **self-signed certificate** :
-```
+```sh
+# YOUR_COMMON_NAME must be replaced by 
+# - the endpoint name for a client
+# - the server domain name or ip address for a server
 openssl req -x509 -new -key keys.pem -sha256 -days 36500 \
+                       -subj '/CN=YOUR_COMMON_NAME' \
+                       -outform DER -out self_signed_cert.der
+```
+You may want to generate a more advanced certificate with **keyUsage** and **extendedKeyUsage** like this : 
+```sh
+openssl req -x509 -new -key keys.pem -sha256 -days 36500 \
+                       -subj '/CN=mooky' \
+                       -addext "keyUsage = digitalSignature,keyAgreement" \
+                       -addext "extendedKeyUsage = serverAuth, clientAuth" \
                        -outform DER -out self_signed_cert.der
 ```
 
