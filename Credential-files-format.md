@@ -6,7 +6,7 @@ To use RPK you need a private and public key.
 ### Using OpenSSL
 Create EC keys (**private** and **public**) using default openssl pem encoding :  
 (prime256v1 also know as secp256r1, is the default curve)
-```
+```sh
 openssl ecparam -out keys.pem -name prime256v1 -genkey 
 ```
 
@@ -87,6 +87,24 @@ To get base64 string :
 ```
 base64 credential.der
 ```
+To display PEM keys : 
+```
+openssl ec -text -noout -in keys.pem
+```
+To display DER public key : 
+```
+openssl ec -text -noout -inform DER -pubin -in cpubk.der
+```
+To display DER private key : 
+```sh
+# We didn't find any best way to do that ... 
+openssl asn1parse -inform DER -in cprik.der
+```
+To display DER Certificate : 
+```
+openssl x509 -noout -text -inform DER -in self_signed_cert.der
+```
+
 ## About Java Keystore
 **leshan-server-demo** allow to provide credentials in a Java Keystore thanks to `-ks, -ksp, [-kst], [-ksa], -ksap` option but this is a deprecated way for leshan-server-demo.  
 To be clear Java Keystore is a good way to store credentials and can be used with Leshan library but for our demo we want to keep it simple and so propose only one way.  
