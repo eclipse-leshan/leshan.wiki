@@ -50,7 +50,7 @@ openssl req -x509 -new -key keys.pem -sha256 -days 36500 \
 You may want to generate a more advanced certificate with **keyUsage** and **extendedKeyUsage** like this : 
 ```sh
 openssl req -x509 -new -key keys.pem -sha256 -days 36500 \
-                       -subj '/CN=mooky' \
+                       -subj '/CN=YOUR_COMMON_NAME' \
                        -addext "keyUsage = digitalSignature,keyAgreement" \
                        -addext "extendedKeyUsage = serverAuth, clientAuth" \
                        -outform DER -out self_signed_cert.der
