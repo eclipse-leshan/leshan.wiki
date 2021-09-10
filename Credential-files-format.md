@@ -59,10 +59,19 @@ openssl req -x509 -new -key keys.pem -sha256 -days 36500 \
 ### Using OpenSSL to create CA signed certificat
 First you need a CA certificate and its private key.  
 To do that you can create your own **root CA self-signed certificate**. (like above but we need the certificate in PEM encoding)
-```
+```sh
+# create keys
 openssl ecparam -out root_keys.pem -name prime256v1 -genkey
+# create certificate without KeyUsage
 openssl req -x509 -new -key root_keys.pem -sha256 -days 36500 \
                        -outform PEM -out root_cert.pem
+
+# OR with keyUsage :
+openssl req -x509 -new -key root_keys.pem -sha256 -days 36500 \
+                       -subj '/CN=root' \
+                       -addext "keyUsage = keyCertSign,cRLSign" \
+                       -outform PEM -out root_cert.pem
+
 ```
 If you want to use this root certificate as **truststore** for leshan demos, you need to convert it into DER encoded file.
 ```
@@ -73,11 +82,24 @@ Now we have a CA certificate(root_cert.pem) and its key(root_keys.pem), we will 
 To do that we need to create a CSR (Certificate Signing Request) for our keys.  
 So create your keys :
 ```
-openssl req -new -key keys.pem -out csr.pem 
+openssl ecparam -out keys.pem -name prime256v1 -genkey 
 ```
 Then create a CSR for this key :
-```
-openssl req -new -key keys.pem -out csr.pem 
+```sh
+# YOUR_COMMON_NAME must be replaced by 
+# - the endpoint name for a client
+# - the server domain name or ip address for a server
+openssl req -new -key keys.pem \                                                                                                                                                             
+                       -subj '/CN=YOUR_COMMON_NAME/C=FR' \
+                       -out csr.pem
+
+# OR if you want to use KeyUsage and ExtendedKeyUsage
+openssl req -new -key keys.pem \                                                                                                                                                             
+                       -subj '/CN=YOUR_COMMON_NAME/C=FR' \
+                       -addext "keyUsage = digitalSignature,keyAgreement" \
+                       -addext "extendedKeyUsage = serverAuth, clientAuth" \
+                       -out csr.pem
+
 ```
 Now use to CSR, the CA certificate and the CA key to create your **CA-signed certificate** :
 ```
@@ -115,6 +137,14 @@ openssl asn1parse -inform DER -in cprik.der
 To display DER Certificate : 
 ```
 openssl x509 -noout -text -inform DER -in self_signed_cert.der
+```
+To display PEM Certificate : 
+```
+openssl x509 -noout -text -in self_signed_cert.pem
+```
+To display PEM Certificate Signing Request (CSR) : 
+```
+openssl req -noout -text -in csr.pem
 ```
 
 ## About Java Keystore
