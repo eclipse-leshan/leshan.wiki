@@ -8,9 +8,10 @@ You can have a look to [LWM2M supported features](https://github.com/eclipse/les
 ## What will be integrated at short term ?
 In a general way, you could have an idea about what will be available at short term looking at [opened PR](https://github.com/eclipse/leshan/pulls).  
 
-Current short/mid term topic should be :
-- Add Resource Instance level support to Observe ([1041](https://github.com/eclipse/leshan/issues/1041))
-- Use a more modern command line framework for demo ([#569](https://github.com/eclipse/leshan/issues/569))
+Current short/mid term topic are mainly housekeeping :
+- Removing old demo web UI
+- Keep only one JSON library dependencies 
+- Keep only one CBOR library dependencies
 - Probably try to add more feature to demos. 
 
 ## What is in the scope of the release 2.0.0 ?
@@ -18,20 +19,25 @@ Potentially, any 1.1.x LWM2M feature could be integrated in Leshan 2.0.0.
 
 Currently, users show interest and/or bring contributions for : 
 - OSCORE (:construction: [#725](https://github.com/eclipse/leshan/issues/725)),
+- ~Resource Instance Operation~ (:heavy_check_mark:  done)
 - ~SenML-JSON support~ (:heavy_check_mark: done),
 - ~SenML-CBOR support~ (:heavy_check_mark: done),
 - ~CBOR support~ (:heavy_check_mark: done),
-- Composite operation. (:heavy_check_mark: ~Read-Composite [#957](https://github.com/eclipse/leshan/issues/957)~ :heavy_check_mark: ~Write-Composite[#959](https://github.com/eclipse/leshan/pull/959)~, Observe-Composite :construction:  [#1034](https://github.com/eclipse/leshan/issues/1034))
+- ~Composite operation.~ (:heavy_check_mark: ~Read-Composite [#957](https://github.com/eclipse/leshan/issues/957)~ :heavy_check_mark: ~Write-Composite[#959](https://github.com/eclipse/leshan/pull/959)~, :heavy_check_mark: ~Observe-Composite [#1034](https://github.com/eclipse/leshan/issues/1034)~)
 - ~Send operation~, (:heavy_check_mark: [#971](https://github.com/eclipse/leshan/pull/971))
 
 Those features should be available in final Leshan 2.0.0.
 
 
-[**dachaac**](https://github.com/dachaac) began to work on _"Support of EST and better certificate support"_ (:construction:  [859](https://github.com/eclipse/leshan/issues/859)) but there is no more activity on this anymore, if somebody is interested on this it should manifest himself on this issue. 
+[**dachaac**](https://github.com/dachaac) began to work on _"Support of EST and better certificate support"_ (:construction:  [859](https://github.com/eclipse/leshan/issues/859)) but unfortunately there is no more activity on this anymore, if somebody is interested on this it should manifest himself on this issue. 
 
+Most missing impacting features are :
+- OSCORE (still in development [#725](https://github.com/eclipse/leshan/issues/725)) (needed by community)
+- Non-IP transport. ([#1046](https://github.com/eclipse/leshan/issues/1046))  (needed by community)
+- CoAP over TCP transport. ([#1047](https://github.com/eclipse/leshan/issues/1047)) (never asked by community)
 
-There is also some interests for : 
-- Non-IP transport. (for this one we will need more feedback to know what we can do, see [#1046](https://github.com/eclipse/leshan/issues/1046))
+To be able to add new transport layer and maybe decrease strong dependency to Californium an big task would be refactor the code to make easier to add new transport layer ([#1025](https://github.com/eclipse/leshan/issues/1025))
+
 
 Here is some works we identify but there is no guarantee that we implement all of this for the 2.0.0 : 
  - https://github.com/eclipse/leshan/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.0.0
