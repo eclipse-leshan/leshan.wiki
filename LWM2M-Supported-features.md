@@ -13,7 +13,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Register update | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | De-register | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 
-:warning: Leshan client does not support multi-server.
+:warning: Leshan client does not support multi-server. [#600](https://github.com/eclipse/leshan/issues/600)
 
 ## Device Management
 |   | Server | Client | Server Demo | Client Demo |
@@ -59,6 +59,7 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Pre-Shared-Key | :green_heart: | :green_heart: | :green_heart: |
 | Raw-Public-Key | :green_heart: | :green_heart: | :green_heart: |
 | X.509 | :green_heart: | :green_heart: | :green_heart: |
+| EST |  | :no_entry: [#1135](https://github.com/eclipse/leshan/issues/1135)| :no_entry: [#1135](https://github.com/eclipse/leshan/issues/1135)|
 
 # Transport binding and mode
 |   | Server | Client|
