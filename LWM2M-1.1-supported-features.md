@@ -52,7 +52,7 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 | New Information reporting ||
 |-|-|
 | Send | :green_heart:  |
-| Observe-Composite | :yellow_heart: [#1089](https://github.com/eclipse/leshan/issues/1089)   |
+| Observe-Composite | :yellow_heart: [#1089](https://github.com/eclipse/leshan/issues/1089) [#989](https://github.com/eclipse/leshan/issues/989)  |
 | Cancel-Observe-Composite | :green_heart:|
 
 |Security||
