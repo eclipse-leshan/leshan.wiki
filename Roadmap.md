@@ -9,9 +9,9 @@ You can have a look to [LWM2M supported features](https://github.com/eclipse/les
 In a general way, you could have an idea about what will be available at short term looking at [opened PR](https://github.com/eclipse/leshan/pulls).  
 
 Current short/mid term topic are mainly housekeeping :
-- Removing old demo web UI
-- Keep only one JSON library dependencies 
-- Keep only one CBOR library dependencies
+- ~Removing old demo web UI~
+- ~Keep only one JSON library dependencies~
+- ~Keep only one CBOR library dependencies~
 - Probably try to add more feature to demos. 
 
 ## What is in the scope of the release 2.0.0 ?
@@ -29,7 +29,7 @@ Currently, users show interest and/or bring contributions for :
 Those features should be available in final Leshan 2.0.0.
 
 
-[**dachaac**](https://github.com/dachaac) began to work on _"Support of EST and better certificate support"_ (:construction:  [859](https://github.com/eclipse/leshan/issues/859)) but unfortunately there is no more activity on this anymore, if somebody is interested on this it should manifest himself on this issue. 
+[**dachaac**](https://github.com/dachaac) began to work on _"Support of EST and better certificate support"_ (:construction:  [1135](https://github.com/eclipse/leshan/issues/1135)) but unfortunately there is no more activity on this anymore, if somebody is interested on this he should manifest himself on this issue. 
 
 Most missing impacting features are :
 - OSCORE (still in development [#725](https://github.com/eclipse/leshan/issues/725)) (needed by community)
