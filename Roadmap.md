@@ -9,10 +9,8 @@ You can have a look to [LWM2M supported features](https://github.com/eclipse/les
 In a general way, you could have an idea about what will be available at short term looking at [opened PR](https://github.com/eclipse/leshan/pulls).  
 
 Current short/mid term topic are mainly housekeeping :
-- ~Removing old demo web UI~
-- ~Keep only one JSON library dependencies~
-- ~Keep only one CBOR library dependencies~
-- Probably try to add more feature to demos. 
+- Refactoring about CoreLink Format and LWM2M Attributes. ([#1197](https://github.com/eclipse/leshan/pull/1197), [#1118](https://github.com/eclipse/leshan/issues/1118#issuecomment-961184229))
+- A minimal viable feature in OSCORE ([#725](https://github.com/eclipse/leshan/issues/725))
 
 ## What is in the scope of the release 2.0.0 ?
 Potentially, any 1.1.x LWM2M feature could be integrated in Leshan 2.0.0.  
