@@ -12,6 +12,7 @@ However you could look at the code as an example of the Leshan API.
 
 ## Is there a REST API for leshan-*server-demo ?
 Yes, there is, but as explained above we don't encourage you to use it. This API is just here to be used by our Web UI demos.
+We can change it at any moment even for minor or bugfix release. 
 
 If you still want to use it, it is available at http://yourhost:8080/api/*.
 
