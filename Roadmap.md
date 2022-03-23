@@ -9,8 +9,9 @@ You can have a look to [LWM2M supported features](https://github.com/eclipse/les
 In a general way, you could have an idea about what will be available at short term looking at [opened PR](https://github.com/eclipse/leshan/pulls).  
 
 Current short/mid term topic are mainly housekeeping :
-- Refactoring about CoreLink Format and LWM2M Attributes. ([#1197](https://github.com/eclipse/leshan/pull/1197), [#1118](https://github.com/eclipse/leshan/issues/1118#issuecomment-961184229))
 - A minimal viable feature in OSCORE ([#725](https://github.com/eclipse/leshan/issues/725))
+- timestamped node support for send Operation ([#1192](https://github.com/eclipse/leshan/issues/1192#issuecomment-1072428920))
+- refactoring to add better transport layer abstraction ([#1222](https://github.com/eclipse/leshan/issues/1222))
 
 ## What is in the scope of the release 2.0.0 ?
 Potentially, any 1.1.x LWM2M feature could be integrated in Leshan 2.0.0.  
