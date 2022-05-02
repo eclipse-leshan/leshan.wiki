@@ -5,7 +5,7 @@ LWM2M specification supports dynamic IP environment use cases like devices behin
 A specification compliant way to support a device which could change its IP address/port is :
 1. Devices should use Queue Mode (device initiated communication).
 2. When devices wake up/come back,
-    1. At DTLS level, devices must do a new handshake (full or abbreviated) or use [connection-Id](https://tools.ietf.org/html/draft-ietf-tls-dtls-connection-id-07).
+    1. At DTLS level, devices must do a new handshake (full or abbreviated) or use [connection-Id](https://datatracker.ietf.org/doc/rfc9146/).
     2. At LWM2M level, devices should start its communication with an UPDATE request. 
 3. When server receives the UPDATE, it will update the registration using the new IP address/port, then it can send pending requests for this devices.
 
