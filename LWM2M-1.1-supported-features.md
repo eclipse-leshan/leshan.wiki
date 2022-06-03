@@ -25,7 +25,7 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 | New data type |tlv|txt|json|cbor|senml-json|senml-cbor|
 |-|-|-|-|-|-|-|
 | Unsigned Integer |:green_heart: |:green_heart: |:green_heart: |:green_heart:  |:green_heart: | :green_heart: |
-| coreLnk|:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |:no_entry: |
+| coreLnk|:green_heart: |:green_heart: |:green_heart: |:green_heart: |:green_heart: |:green_heart: |
 
 | New Data Formats ||
 |-|-|
