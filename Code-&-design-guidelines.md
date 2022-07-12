@@ -18,27 +18,6 @@ If your projects are already imported in eclipse, you should close eclipse befor
    - [imports as maven projects](https://wiki.eclipse.org/EGit/User_Guide#Importing_projects).
 4. This should be OK, if you have some build errors, try to `clean` projects.
 
-
-### The deprecated way
-> **:information_source: This way is not recommended anymore as  [`maven-eclipse-plugin`](https://maven.apache.org/plugins/maven-eclipse-plugin/) is no more maintained.**
-  
-You need to add the M2_REPO to your java classpath variables. To do that you can execute the following command:
-```
-mvn -Declipse.workspace=<path-to-eclipse-workspace> eclipse:add-maven-repo
-```
-You must to restart eclipse(if it was opened).
-
-You can also do that inside eclipse: From the menu bar, select Window > Preferences. Select the *Java > Build Path > Classpath Variables* page.
-
-Now, you need to "eclipsify" leshan java projects,so run:
-
-```
-mvn eclipse:eclipse
-```
-It will generate the project files and classpath with the correct code formater.
-
-In eclipse just do "File->Import" pick "Existing projects" and point to the directory where you cloned the Leshan project.
-
 ## Code rules
 
 * license header on every source files
