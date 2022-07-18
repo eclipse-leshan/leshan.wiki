@@ -1,3 +1,5 @@
+**:warning: This is out of LWM2M specification and so you will lost interoperability ! :warning:** 
+
 In this page it is explained how to create a dynamic awake time provider, where the client awake time is not fixed since the beginning. The client specifies this time as an attribute in the update message. Leshan saves all the additional parameters that comes in the registration/update messages as a `Map` called `additionalRegistrationAttributes`. 
 
 The `ClientAwakeTimeProvider` API provides an interface that can be used to provide this dynamic provider. This API contains the method `getClientAwakeTime(Registration reg)` which takes a `Registration` object as a parameter, and returns the corresponding awake time for that client. Therefore, the `additionalRegistrationAttributes` can be taken from the `Registration` object, and the awake time attribute can be read, like: 
