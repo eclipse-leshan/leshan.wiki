@@ -63,8 +63,8 @@ This is a common mistake which are not always fixed (e.g. [TLV example error](ht
 
 ### 4. Design issue
 
-Sometime we can discover that **maybe** there is a design issue in the standard.
-Of course this should be discuss with authors to try to find a solution.
+Sometime we can discover something which looks like a design issue in the standard.
+Of course this should be discuss with authors to ensure this is the case and to find a solution.
 
 If finally, no solution is found and Leshan Team think that there is no better way than not strictly follow the specification, this should be strongly documented (e.g. by creating a wiki page) with links about all discussions about this.
 This last case should be avoided as much as possible. We target to be as near as possible of the specification. 
