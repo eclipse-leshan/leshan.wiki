@@ -6,7 +6,7 @@ This is a recurrent question that Leshan developers asks itself. Here we will tr
 
 By the past, when we began to face interoperability issues caused by Non-Compliant Implementations, we started to follow the [**robustness principle**](https://en.wikipedia.org/wiki/Robustness_principle) (also known as **Postel's law**) which could be resume by : _"be conservative in what you send, be liberal in what you accept"_.
 
-This is more or less what we do we Leshan v1.x (targeting LWM2M v1.0.x)
+This is more or less what we tried to do with Leshan v1.x (targeting LWM2M v1.0.x)
 
 **Why we finally think this is not a good idea ?**
 - Hard to decide which "out of specifications behavior" should be accepted and which should not.
