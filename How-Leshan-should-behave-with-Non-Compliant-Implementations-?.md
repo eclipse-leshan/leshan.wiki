@@ -61,7 +61,7 @@ A source of interoperability issue could be errors in examples.
 
 This is a common mistake which are not always fixed (e.g. [TLV example error](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues/281) ). If this is the case, this should be reported to authors but waiting we will generally follow specification body text and not the example.
 
-### 4. Design issue
+### 3. Design issue
 
 Sometime we can discover something which looks like a design issue in the standard.
 Of course this should be discuss with authors to ensure this is the case and to find a solution.
