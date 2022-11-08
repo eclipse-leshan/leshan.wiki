@@ -6,7 +6,7 @@ _:information_source:   Note CoAP over TCP in Leshan is under development and is
 
 # Why/When should I use **CoAP over TCP**
 
-**CoAP over UDP** (or CoAP over DTLS over UDP) is the **recommended** binding for [contrained-node networks](https://www.rfc-editor.org/rfc/rfc7228#section-2.3) mainly because of its low code footprint, and small over-the-wire message size. For those same reason, I guess you should even consider it as your primary choice in most use cases.  
+**CoAP over UDP** (or CoAP over DTLS over UDP) is the **recommended** binding for [constrained-node networks](https://www.rfc-editor.org/rfc/rfc7228#section-2.3) mainly because of its low code footprint, and small over-the-wire message size. For those same reason, I guess you should even consider it as your primary choice in most use cases.  
 
 But there are some reasons which could lead you to accept **CoAP over TCP** costs (a larger code size, more round trips, increased RAM requirements, and larger packet sizes).
 
