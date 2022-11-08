@@ -60,7 +60,7 @@ TCP is better than UDP in that case because:
 
 (source : [_RFC8323 - CoAP (Constrained Application Protocol) over TCP, TLS, and WebSockets § 1-Introduction_](https://www.rfc-editor.org/rfc/rfc8323#section-1))
 
-A pure LWM2M solution could be to send a `Registration Update` Request periodically to maintain NAT and also update the registration lifetime.
+A pure LWM2M solution could be sending a `Registration Update` Request periodically to maintain NAT and update the registration lifetime.
 But maybe a more optimal solution could rather be to send [CoAP Keep-Alive message](https://www.rfc-editor.org/rfc/rfc8323#section-5.4) : 
 >    In CoAP over reliable transports, Empty messages (Code 0.00) can
    always be sent and MUST be ignored by the recipient.  This provides a
@@ -79,17 +79,17 @@ See [RFC9006 - TCP Usage Guidance in the Internet of Things (IoT) § 4.3.TCP Con
 ### What is not clear is : 
 - for long-lived connection, if the server tries to send data when the device is "sleeping," this could lead to an unwanted closing connection from the server.
 - multi short-lived connections seem not compatible with [CoAP Observe][3] knowing that _"Responses MUST be returned over the same connection as the originating request"_ (from [rfc8323§4.3-Message Transmission](https://www.rfc-editor.org/rfc/rfc8323#section-4.3))
-- should the TCP connection state be used to guess sleeping/awake state of the device?
-- `CoAP MAX_TRANSMIT_WAIT` wait time sounds a strange value for CoAP over TCP ? 
-- Is there better strategy allowed at client side to known when to go back to sleep. Maybe using [Ping/Pong with custody Option](https://www.rfc-editor.org/rfc/rfc8323#section-5.4.1) instead of MAX_TRANSMIT_WAIT time-out ? 
+- should the TCP connection state be used to guess the sleeping/awake state of the device?
+- the `CoAP MAX_TRANSMIT_WAIT` wait time sounds strange for CoAP over TCP?
+- Is there a better strategy that lets the client know when to go back to sleep? Maybe using [Ping/Pong with custody Option](https://www.rfc-editor.org/rfc/rfc8323#section-5.4.1) instead of MAX_TRANSMIT_WAIT time-out? 
 
 ### How to deal with NAT :
 
-For long-lived connections, this is pretty much like `Always-reachable` use case : see [How to deal with NAT above :point_up: ](#how-to-deal-with-nat-).
+This is pretty much like the `Always-reachable` use case for long-lived connections: see [How to deal with NAT above :point_up: ](#how-to-deal-with-nat-).
 
-For short-lived connections, NAT traversal should be not an issue because not need to maintain a connection during inactivity period. 
+For short-lived connections, NAT traversal should not be an issue because there is no inactivity period. 
 
-# Dealing with half-open connection
+# Dealing with half-open connections
 
 >  An established connection is said to be "half-open" if one of the TCP
    peers has closed or aborted the connection at its end without the
@@ -100,26 +100,26 @@ For short-lived connections, NAT traversal should be not an issue because not ne
 
 (source : [rfc9293 - § 3.5.1 - Half-Open Connections and Other Anomalies ](https://datatracker.ietf.org/doc/html/rfc9293#section-3.5.1))
 
-As long as remaining peer doesn't send any data, the connection may remain in the half-open state and so consume memory resources. 
-Even if this is unusual, most implementation need to deal with it.
+As long as the remaining peer doesn't send any data, the connection may remain in the half-open state and consume memory resources. 
+Even if this is unusual, most implementations need to deal with it.
 
-Is LWM2M peer concerned by this ?
+Is LWM2M peer concerned by this?
 
 ## Half-open connection at server side
 
-Server must probably deals with lot of clients. Keeping half-open connection forever could maybe lead to kind of memory leak.
+The server must probably deal with a lot of clients. Keeping half-open connection forever could maybe lead to memory issues.
 
-As long as it exists a LWM2M registration for a given client, there is probably no need for a server to test if connection is still fully open. If long-lived connection is used in Queue Mode scenario, testing if client is still alive during "sleep" time could even lead to close TCP connection which should not be close.
+As long as it exists an LWM2M registration for a given client, there is probably no need for a server to test if the connection is still fully open. If long-lived connection is used in Queue Mode scenario, testing if the client is still alive during "sleep" time could even lead to closing a TCP connection which should not be closed.
 
-On registration expiration, I guess a server could close corresponding TCP connection and so no half-connection to deal with.  
-On de-registration, client should probably close the connection after receiving the server response. If for some reason, client doesn't close the connection server should probably close it after an arbitrary among of time.
+On registration expiration, I guess a server could close the corresponding TCP connection and so there is no half-connection to deal with.  
+The client should close the connection on de-registration after receiving the server response. If, for some reason, the client doesn't close the connection server should probably close it after an arbitrary among of time.
 
-More generally, an idle TCP connection which is not linked to a LWM2M registration should probably not be keept alive for a long time. 
+More generally, an idle TCP connection not linked to an LWM2M registration should probably not be kept alive for a long time. 
 
 ## Half-open connection at client side
 
-Client will deal with not so much server (only 1 most of the time, multi-server use case is not so common).
-So not really a memory leak issue.
+The client will deal with not so many servers (multi-server use case is not so common).
+So not a memory issue.
 
 The issue with half-open connection at client side is more about be sure to be reachable by the server.
 If connection is closed by foreign peer (server/middle-box), client knows that server can not send requests to it anymore and so it should probably try to reconnect few time later.
