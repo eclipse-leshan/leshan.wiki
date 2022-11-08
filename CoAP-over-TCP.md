@@ -1,22 +1,22 @@
 (work in progress)
 
-Since LWM2M v1.1.x, **CoAP over TCP** was added to LWM2M specification. Here we will try to summarize our understanding about this topic. Please to not hesitate to open issue if something seems not clear, incomplete or even wrong to you.  
+Since LWM2M v1.1.x, **CoAP over TCP** was added to LWM2M specification. Here we will try to summarize our understanding of this topic. Please do not hesitate to open an issue if something seems not clear, incomplete, or even wrong to you.  
 
-_:information_source:   Note CoAP over TCP in Leshan is under development and is based on experimental Californium feature ([#1047](https://github.com/eclipse/leshan/issues/1047))._
+_:information_source: Note CoAP over TCP in Leshan is under development and is based on an experimental Californium feature ([#1047](https://github.com/eclipse/leshan/issues/1047))._
 
 # Why/When should I use **CoAP over TCP**
 
-**CoAP over UDP** (or CoAP over DTLS over UDP) is the **recommended** binding for [constrained-node networks](https://www.rfc-editor.org/rfc/rfc7228#section-2.3) mainly because of its low code footprint, and small over-the-wire message size. For those same reason, I guess you should even consider it as your primary choice in most use cases.  
+**CoAP over UDP** (or CoAP over DTLS over UDP) is the **recommended** binding for [constrained-node networks](https://www.rfc-editor.org/rfc/rfc7228#section-2.3) mainly because of its low code footprint, and small over-the-wire message size. For those same reasons, you should consider it your primary choice in most use cases.
 
 But there are some reasons which could lead you to accept **CoAP over TCP** costs (a larger code size, more round trips, increased RAM requirements, and larger packet sizes).
 
 The known reasons are : 
 1. Your network blocks UDP traffic.
-2. You face some NAT traversal issue with UDP.  
- Using [LWM2M Queue Mode could help for UDP](https://github.com/eclipse/leshan/wiki/LWM2M-Devices-with-Dynamic-IP) but "Always-Reachable" use case could be very difficult to achieve on UDP when NAT is involved. 
-3. You plan do transfer large payload.
+2. You face some NAT traversal issues with UDP.  
+ Using [LWM2M Queue Mode could help for UDP](https://github.com/eclipse/leshan/wiki/LWM2M-Devices-with-Dynamic-IP), but the "Always-Reachable" use case could be very difficult to achieve on UDP when NAT is involved. 
+3. You plan to transfer large payloads.
 
-_Sources :_ 
+_Sources:_ 
  - [_LWM2M-v1.1.1@transport§6.2. Firewall Traversal_](http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Transport-V1_1_1-20190617-A.html#6-2-0-62-Firewall-Traversal)
  - [_LWM2M-v1.1.1@transport§6.3. NAT Traversal_](http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Transport-V1_1_1-20190617-A.html#6-3-0-63-NAT-Traversal)
  - [_RFC8323 - CoAP (Constrained Application Protocol) over TCP, TLS, and WebSockets § 1-Introduction_](https://www.rfc-editor.org/rfc/rfc8323#section-1)
@@ -25,17 +25,17 @@ _Sources :_
 # TCP Connection lifecycle in LWM2M
 
 The LWM2M specification doesn't specify anything about this.
-The only thing we know is that : 
+The only thing specified is:
 
 > "The LwM2M Server expects that the LwM2M Client is reachable via the TCP binding at any time."
 
 (from [LWM2M-v1.1.1@core§6.2.1.2. Behavior with Current Transport Binding and Modes](http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Core-V1_1_1-20190617-A.html#6-2-1-2-0-6212-Behaviour-with-Current-Transport-Binding-and-Modes))
 
-I think this sentence mainly concerns the default LWM2M use case but of course didn't apply to Queue Mode use case.  
-Note that actually, [chapter about Queue Mode][2] in LWM2M specification is strongly CoAP over UDP/DTLS oriented.  
+I think this sentence mainly concerns the default LWM2M use case but didn't apply to the Queue Mode use case.  
+Note that actually, [chapter about Queue Mode][2] in LWM2M specification is strongly CoAP over UDP/DTLS oriented.
 
-Let's try to go deeper in this 2 different use cases (Always-Reachable and Queue Mode).  
-_:information_source: : Note that this is just some thoughts and we don't really know what is expected by LWM2M specification authors._
+Let's try to go deeper into these two different use cases (Always-Reachable and Queue Mode).  
+_:information_source: Note these are just some thoughts, and we don't know what LWM2M specification authors expect._
 
 ## Always-Reachable use case
 
