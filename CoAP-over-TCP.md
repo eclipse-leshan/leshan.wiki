@@ -31,7 +31,7 @@ The only thing specified is:
 
 (from [LWM2M-v1.1.1@core§6.2.1.2. Behavior with Current Transport Binding and Modes](http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Core-V1_1_1-20190617-A.html#6-2-1-2-0-6212-Behaviour-with-Current-Transport-Binding-and-Modes))
 
-I think this sentence mainly concerns the default LWM2M use case but didn't apply to the Queue Mode use case.  
+This sentence mainly concerns the default LWM2M use case but doesn't apply to the Queue Mode use case.  
 Note that actually, [chapter about Queue Mode][2] in LWM2M specification is strongly CoAP over UDP/DTLS oriented.
 
 Let's try to go deeper into these two different use cases (Always-Reachable and Queue Mode).  
@@ -39,18 +39,18 @@ _:information_source: Note these are just some thoughts, and we don't know what 
 
 ## Always-Reachable use case
 
-In that case the client should be reachable all the LWM2M Registration lifetime. 
-Meaning a TCP connection should always be open during the whole registration lifetime even for long period of inactivity.
+In that case, the client should be reachable for the LWM2M Registration lifetime. 
+A TCP connection should always be open during the registration lifetime, even for long periods of inactivity.
 
 ### What is not clear is : 
- - How should behave the client if connection is closed by foreign peer (server/middleware) ? I guess it should try to re-established the connection as soon as possible but should it register itself again?
- - Is it allow for a server to initiate a TCP connection ?
- - How does it works with [CoAP Observe][3] knowing that _"Responses MUST be returned over the same connection as the originating request"_ (from [rfc8323§4.3-Message Transmission](https://www.rfc-editor.org/rfc/rfc8323#section-4.3))
+ - How should the client behave if the connection is closed by a foreign peer (server/middleware)? I guess it should try to re-established the connection as soon as possible but should it register itself again?
+ - Is it allowed for a server to initiate a TCP connection?
+ - How does it work with [CoAP Observe][3] knowing that _"Responses MUST be returned over the same connection as the originating request"_ (from [rfc8323§4.3-Message Transmission](https://www.rfc-editor.org/rfc/rfc8323#section-4.3))
 
 ### How to deal with NAT : 
 
-NAT binding expires after a certain time of inactivity. So if you want to keep your connection always-on, you need to periodically send data.
-TCP is better than UDP in that case because : 
+NAT binding expires after a certain time of inactivity. So if you want to keep your connection always on, you need to send data periodically.
+TCP is better than UDP in that case because:
 > According to [HomeGateway](https://www.rfc-editor.org/rfc/rfc8323#ref-HomeGateway), 
 > the mean for TCP and UDP NAT binding timeouts is
 > 386 minutes (TCP) and 160 seconds (UDP).  Shorter timeout values
@@ -60,7 +60,7 @@ TCP is better than UDP in that case because :
 
 (source : [_RFC8323 - CoAP (Constrained Application Protocol) over TCP, TLS, and WebSockets § 1-Introduction_](https://www.rfc-editor.org/rfc/rfc8323#section-1))
 
-A pure LWM2M solution could be to send `Registration Update` Request periodically to maintain NAT and also update registration lifetime.
+A pure LWM2M solution could be to send a `Registration Update` Request periodically to maintain NAT and also update the registration lifetime.
 But maybe a more optimal solution could rather be to send [CoAP Keep-Alive message](https://www.rfc-editor.org/rfc/rfc8323#section-5.4) : 
 >    In CoAP over reliable transports, Empty messages (Code 0.00) can
    always be sent and MUST be ignored by the recipient.  This provides a
@@ -68,18 +68,18 @@ But maybe a more optimal solution could rather be to send [CoAP Keep-Alive messa
 
 ## Queue Mode use case 
 
-In that case the client is not reachable most of the time, it is just "on" sporadically. 
+In that case, the client is not reachable most of the time, it is just "on" sporadically. 
 
 Regarding TCP, you have 2 strategies : 
-- either you use long-lived connection (with application-layer heartbeat if NAT is involved) 
-- or multi short-lived connections for each awake-time.
+- either you use a long-lived connection (with application-layer heartbeat if NAT is involved)
+- or multi short-lived connections for each awake time.
 
 See [RFC9006 - TCP Usage Guidance in the Internet of Things (IoT) § 4.3.TCP Connection Lifetime](https://www.rfc-editor.org/rfc/rfc9006.html#section-4.3)
 
 ### What is not clear is : 
-- for long-lived connection, if server try to send data when device is "sleeping" this could lead to unwanted closing connection at Server side.
-- multi short-lived connections seems not really compatible with [CoAP Observe][3] knowing that _"Responses MUST be returned over the same connection as the originating request"_ (from [rfc8323§4.3-Message Transmission](https://www.rfc-editor.org/rfc/rfc8323#section-4.3))
-- should TCP connection state  be used to guess sleeping/awake state of the device ?
+- for long-lived connection, if the server tries to send data when the device is "sleeping," this could lead to an unwanted closing connection from the server.
+- multi short-lived connections seem not compatible with [CoAP Observe][3] knowing that _"Responses MUST be returned over the same connection as the originating request"_ (from [rfc8323§4.3-Message Transmission](https://www.rfc-editor.org/rfc/rfc8323#section-4.3))
+- should the TCP connection state be used to guess sleeping/awake state of the device?
 - `CoAP MAX_TRANSMIT_WAIT` wait time sounds a strange value for CoAP over TCP ? 
 - Is there better strategy allowed at client side to known when to go back to sleep. Maybe using [Ping/Pong with custody Option](https://www.rfc-editor.org/rfc/rfc8323#section-5.4.1) instead of MAX_TRANSMIT_WAIT time-out ? 
 
