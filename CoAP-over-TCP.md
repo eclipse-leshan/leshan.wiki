@@ -107,7 +107,7 @@ Is LWM2M peer concerned by this?
 
 ## Half-open connection at server side
 
-The server must probably deal with a lot of clients. Keeping half-open connection forever could maybe lead to memory issues.
+The server must probably deal with a lot of clients. Keeping a half-open connection forever could maybe lead to memory issues.
 
 As long as it exists an LWM2M registration for a given client, there is probably no need for a server to test if the connection is still fully open. If long-lived connection is used in Queue Mode scenario, testing if the client is still alive during "sleep" time could even lead to closing a TCP connection which should not be closed.
 
@@ -121,17 +121,17 @@ More generally, an idle TCP connection not linked to an LWM2M registration shoul
 The client will deal with not so many servers (multi-server use case is not so common).
 So not a memory issue.
 
-The issue with half-open connection at client side is more about be sure to be reachable by the server.
-If connection is closed by foreign peer (server/middle-box), client knows that server can not send requests to it anymore and so it should probably try to reconnect few time later.
-In case of half-open connection, client doesn't know that it can not be reached anymore by the server.
+The issue with half-open connection on client side is more about being sure to be reachable by the server.
+If the connection is closed by the peer (server/middle-box), the client knows that the server can not send requests to it anymore and so it should probably try to reconnect later.
+In the case of a half-open connection, the client doesn't know that the server cannot reach it anymore.
 
-To mitigate this, a client could test if its connection is still OK. This could be probably be achieved by sending data on idle connection. This could be : 
+To mitigate this, a client could test if its connection is still OK. This could probably be achieved by sending data on an idle connection. This could be : 
  1. LWM2M registration update,
  2. [CoAP Ping message](https://www.rfc-editor.org/rfc/rfc8323#section-5.4),
  3. [Coap Keep-Alive](https://www.rfc-editor.org/rfc/rfc8323#section-5.4),
  4. [Optional TCP Keep-Alive](https://datatracker.ietf.org/doc/html/rfc9293#section-3.8.4) (which are more a detect-alive feature)
 
-Note that if server was allowed to initiate TCP connection this :point_up:  would not be an issue anymore but we currently don't know if this could be an acceptable solution.
+Note that if the server were allowed to initiate a TCP connection, this :point_up:  would not be an issue anymore, but we currently don't know if this could be an acceptable solution.
 
 [2]:http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Transport-V1_1_1-20190617-A.html#6-5-0-65-Queue-Mode-Operation "LWM2M Queue Mode Operation"
 [3]:https://www.rfc-editor.org/rfc/rfc7641 "Observing Resources in CoAP"
