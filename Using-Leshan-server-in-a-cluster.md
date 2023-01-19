@@ -20,7 +20,7 @@ Here is the network infrastructure we aim. There are probably other solutions bu
 ## Load-Balancer
 The idea is to use a load balancer for the southbound interface and so deploy Leshan as mutiple machine behind this load balancer for sending the incoming messages to one of the cluster Leshan instance.
 
-Today Leshan accept CoAP+DTLS device communications. It's all based on UDP (maybe later TCP). One of the few load-balancer supporting UDP is [LVS - Linux Virtual Server](http://www.linuxvirtualserver.org/). We will focus on providing a solution compatible with it. 
+Today Leshan accept CoAP+DTLS device communications. It's all based on UDP (maybe later TCP). One of the few load-balancer supporting UDP is [LVS - Linux Virtual Server](http://www.linuxvirtualserver.org/).
 
 LVS will do the load balancing using IP/Port, we can't find better for now, if you have better idea, please [share it](https://github.com/eclipse/leshan/issues).  
 This means that client UDP datagrams from the same IP/port will be redirect to the same Leshan server instance.
