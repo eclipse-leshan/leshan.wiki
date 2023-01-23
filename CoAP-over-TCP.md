@@ -2,7 +2,7 @@
 
 Since LWM2M v1.1.x, **CoAP over TCP** was added to LWM2M specification. Here we will try to summarize our understanding of this topic. Please do not hesitate to open an issue if something seems not clear, incomplete, or even wrong to you.  
 
-_:information_source: Note CoAP over TCP in Leshan is under development and is based on an experimental Californium feature ([#1047](https://github.com/eclipse/leshan/issues/1047))._
+_:information_source: Note that [#1047](https://github.com/eclipse/leshan/issues/1047) is an exploration issue about supporting CoAP over TCP in Leshan._
 
 # Why/When should I use **CoAP over TCP**
 
