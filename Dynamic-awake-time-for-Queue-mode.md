@@ -39,3 +39,5 @@ public class DynamicClientAwakeTimeProvider implements ClientAwakeTimeProvider {
 ```
 
 
+
+See also [#1397-comment-1422371246](https://github.com/eclipse/leshan/issues/1397#issuecomment-1422371246) for more information about this.
