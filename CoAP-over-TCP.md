@@ -16,10 +16,15 @@ The known reasons are :
  Using [LWM2M Queue Mode could help for UDP](https://github.com/eclipse/leshan/wiki/LWM2M-Devices-with-Dynamic-IP), but the "Always-Reachable" use case could be very difficult to achieve on UDP when NAT is involved. 
 3. You plan to transfer large payloads.
 
+Some reasons that are more rarely put forward:: 
+- Compare to DTLS, TLS is more popular and it's easier to find mature library.
+- `coap+tcp` doesn't use MID and so there is no message rate limit like in `coap`. (See : [rfc7252§4.5 - Message Deduplication](https://datatracker.ietf.org/doc/html/rfc7252#section-4.5)) 
+
 _Sources:_ 
  - [_LWM2M-v1.1.1@transport§6.2. Firewall Traversal_](http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Transport-V1_1_1-20190617-A.html#6-2-0-62-Firewall-Traversal)
  - [_LWM2M-v1.1.1@transport§6.3. NAT Traversal_](http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Transport-V1_1_1-20190617-A.html#6-3-0-63-NAT-Traversal)
  - [_RFC8323 - CoAP (Constrained Application Protocol) over TCP, TLS, and WebSockets § 1-Introduction_](https://www.rfc-editor.org/rfc/rfc8323#section-1)
+ - [Rogierc's comment](https://github.com/eclipse-californium/californium/issues/2092#issuecomment-1434734463)
 
 
 # TCP Connection lifecycle in LWM2M
