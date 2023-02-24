@@ -20,7 +20,7 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 | write |:green_heart: |:green_heart: |
 | observe |:green_heart:|:green_heart: |
 | cancel observe |:green_heart: |:green_heart: |
-| write attributes |:green_heart: |:green_heart: |
+| write attributes |:green_heart: |:no_entry: [#534](https://github.com/eclipse/leshan/issues/534) |
 
 | New data type |tlv|txt|json|cbor|senml-json|senml-cbor|
 |-|-|-|-|-|-|-|
