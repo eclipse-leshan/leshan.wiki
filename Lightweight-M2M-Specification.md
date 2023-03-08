@@ -1,6 +1,6 @@
-This page lists official OMA resources about **Lightweight M2M specification** :scroll:.
+This page lists official OMA resources about **Lightweight M2M specification**. :scroll:
 
-Core Specification could be found at Lightweight M2M are available [here](https://www.openmobilealliance.org/release/LightweightM2M/) but probably easier to find what you need with the link above :point_down: 
+**Lightweight M2M Core Specification** could be found [here](https://www.openmobilealliance.org/release/LightweightM2M/) but probably easier to find what you need with links below. :point_down: 
 
 If you need to ask questions related to LWM2M specification or search for clarification, you should look at: [OMA LwM2M for Developers - GitHub repository](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues).
 
