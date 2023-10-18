@@ -9,30 +9,31 @@ You can have a look to [LWM2M supported features](https://github.com/eclipse/les
 In a general way, you could have an idea about what will be available at short term looking at [opened PR](https://github.com/eclipse/leshan/pulls).  
 
 Current short/mid term topic are mainly housekeeping :
-- A minimal viable feature in OSCORE ([#725](https://github.com/eclipse/leshan/issues/725))
-- refactoring to add better transport layer abstraction ([#1222](https://github.com/eclipse/leshan/issues/1222))
+- work on transport layer abstraction ([#1025](https://github.com/eclipse-leshan/leshan/issues/1025))
+- Experiment Transport layer with java-coap (fork) ([#1373](https://github.com/eclipse-leshan/leshan/issues/1373))
 
 ## What is in the scope of the release 2.0.0 ?
 Potentially, any 1.1.x LWM2M feature could be integrated in Leshan 2.0.0.  
 
 Currently, users show interest and/or bring contributions for : 
-- OSCORE (:construction: [#725](https://github.com/eclipse/leshan/issues/725)),
 - ~Resource Instance Operation~ (:heavy_check_mark:  done)
 - ~SenML-JSON support~ (:heavy_check_mark: done),
 - ~SenML-CBOR support~ (:heavy_check_mark: done),
 - ~CBOR support~ (:heavy_check_mark: done),
 - ~Composite operation.~ (:heavy_check_mark: ~Read-Composite [#957](https://github.com/eclipse/leshan/issues/957)~ :heavy_check_mark: ~Write-Composite[#959](https://github.com/eclipse/leshan/pull/959)~, :heavy_check_mark: ~Observe-Composite [#1034](https://github.com/eclipse/leshan/issues/1034)~)
 - ~Send operation~, (:heavy_check_mark: [#971](https://github.com/eclipse/leshan/pull/971))
+- OSCORE (:construction: [#725](https://github.com/eclipse/leshan/issues/725)),
+- Write-Attribute at client side ([#534](https://github.com/eclipse-leshan/leshan/issues/534) )
 
-Those features should be available in final Leshan 2.0.0.
+Those features may be available in final Leshan 2.0.0.
 
 
 [**dachaac**](https://github.com/dachaac) began to work on _"Support of EST and better certificate support"_ (:construction:  [1135](https://github.com/eclipse/leshan/issues/1135)) but unfortunately there is no more activity on this anymore, if somebody is interested on this he should manifest himself on this issue. 
 
 Most missing impacting features are :
-- OSCORE (still in development [#725](https://github.com/eclipse/leshan/issues/725)) (needed by community)
-- Non-IP transport. ([#1046](https://github.com/eclipse/leshan/issues/1046))  (needed by community)
+- OSCORE (still in development but move very very slowly,no guarantee we will have a minimal viable feature for 2.0.0  [#725](https://github.com/eclipse/leshan/issues/725)) (needed by community)
 - CoAP over TCP transport. ([#1047](https://github.com/eclipse/leshan/issues/1047)) (never asked by community)
+- Non-IP transport. ([#1046](https://github.com/eclipse/leshan/issues/1046))  (needed by community, but not sure we can implement )
 
 To be able to add new transport layer and maybe decrease strong dependency to Californium an big task would be refactor the code to make easier to add new transport layer ([#1025](https://github.com/eclipse/leshan/issues/1025))
 
