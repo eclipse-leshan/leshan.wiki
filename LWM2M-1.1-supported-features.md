@@ -46,7 +46,7 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 
 | New Device Management request ||
 |-|-|
-| Read-Composite | :yellow_heart: [#989](https://github.com/eclipse/leshan/issues/989)  |
+| Read-Composite | :green_heart:  |
 | Write-Composite | :green_heart:  |
 
 | New Information reporting ||
