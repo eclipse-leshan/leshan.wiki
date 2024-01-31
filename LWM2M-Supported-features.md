@@ -93,6 +93,6 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Dimension | :green_heart: | :green_heart: (since 2.0) |
 | Minimum Period | :green_heart: | :no_entry: |
 | Maximum Period | :green_heart: | :no_entry: |
-| GreateThan | :green_heart: | :no_entry: |
-| LessThan | :green_heart: | :no_entry: |
+| Greate Than | :green_heart: | :no_entry: |
+| Less Than | :green_heart: | :no_entry: |
 | Step | :green_heart: | :no_entry: |
