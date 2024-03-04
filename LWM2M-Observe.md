@@ -33,7 +33,7 @@ It says :
 _"All notifications resulting from a GET request with an Observe Option MUST be returned within the same epoch of the same connection as the request."_
 This means that if you lost the DTLS connection, observe relation is lost...
 
-This problem is discussed at OMA (see [here](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues/177)) and IETF (see [there](https://www.ietf.org/mail-archive/web/core/current/msg08825.html)).
+This problem is discussed at OMA (see [here](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues/177)) and IETF (see [there](https://www.ietf.org/mail-archive/web/core/current/msg08825.html), [corrclar#9](https://github.com/core-wg/corrclar/issues/9)).
 
 At IETF, core team seems to be aware about the issue but we don't see any proposition to change this for now.
 
