@@ -1,5 +1,5 @@
-The purpose of this page is to list all known challenges outside the **Leshan** project itself, but which have an impact (could have an impact in the future ) on it.  
-If you want to discuss about one of this point, please create a dedicated issue. 
+The purpose of this page is to list all known challenges outside the **Leshan** project itself, but which have an impact (could have an impact in the future ) on it.
+If you want to discuss about one of this point, please create a dedicated issue. For general comment about the page you can use [#1591](https://github.com/eclipse-leshan/leshan/issues/1591).
 
 If your are concerned by some point and have a different point of view, let me know, then we will fix this page OR add your point of view. 
 
