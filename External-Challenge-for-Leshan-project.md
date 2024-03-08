@@ -124,7 +124,7 @@ LWM2M specification would be written in an open manner and authors would take ti
 
 Community could propose contribution (like PR) to modify/fix the specification. 
 
-Contributors could grant `author` right not based on how much he paid but on much it contributes to the specification.
+Contributors could grant `author` right not based on how much he paid but on much he contributes to the specification.
 
 Leshan would implement the version of the specification which is in progress and could give feedback before release of stable LWM2M version. 
 
