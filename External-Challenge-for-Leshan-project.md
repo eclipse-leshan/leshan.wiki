@@ -37,7 +37,6 @@ So we also try to provide [a `coap` endpoint based on it](https://github.com/ecl
 
 - probably less used than californium
 - maintained by mainly 1 committer (but can do that in his paid time)
-- not very active ? (e.g. when I wrote this line : no activity during last month)
 - not hosted by an open-source foundation. 
 
 #### In an Ideal world :  
