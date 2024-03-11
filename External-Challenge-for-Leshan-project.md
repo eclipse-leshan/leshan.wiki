@@ -29,14 +29,14 @@ So we also try to provide [a `coap` endpoint based on it](https://github.com/ecl
 
  `java-coap` pro : 
 
-- more simple code and more limited scope (only focus on implementing a `coap` java library)
-- support `coap+tcp`, 
+- Currently maintained by a small team, during their job time at Nordic Semiconductor which is using that library in their nRFCloud platform.
+- More simple code and more limited scope (only focus on implementing a `coap` java library)
+- Support `coap+tcp`, 
 - Friendly maintainer, seems to be open about changes. 
 
 `java-coap` con : 
 
 - probably less used than californium
-- maintained by mainly 1 committer (but can do that in his paid time)
 - not hosted by an open-source foundation. 
 
 #### In an Ideal world :  
@@ -67,6 +67,9 @@ Some tracks :
  - [BountyCastle](https://www.bouncycastle.org/java.html) has _"Lightweight APIs for ... DTLS (RFC 6347/ RFC 4347)."_
  - [JNFAJ](https://snf4j.org/) ?
  - Using Native library ? like [mbedtls](https://github.com/open-coap/java-coap/tree/master/coap-mbedtls), ...
+
+ Note that **java-coap** are using the mbedtls binding. Main maintainers says : 
+_"**mbedtls** is an actively developed, with many security experts (I happend to work with them in my previous work)."_
 
 #### In an Ideal world :
 
