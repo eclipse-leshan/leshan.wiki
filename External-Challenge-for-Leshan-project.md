@@ -73,7 +73,7 @@ _"**mbedtls** is an actively developed, with many security experts (I happend to
 
 #### In an Ideal world :
 
-A good, well-maintained, very active, open-source, DTLS only library for Java, managed by a friendly team  (ideally with some security expert and RFC authors).
+Full feature (D)TLS support in OpenJDK **OR** a good, well-maintained, very active, open-source, DTLS only library for Java, managed by a friendly team  (ideally with some security expert and RFC authors).
 
 Then this could be reused either with **Californium** or **java-coap** or for others `coap` library or even other use case.
 
