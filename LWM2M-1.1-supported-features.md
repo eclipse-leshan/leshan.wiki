@@ -20,7 +20,7 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 | write |:green_heart: |:green_heart: |
 | observe |:green_heart:|:green_heart: |
 | cancel observe |:green_heart: |:green_heart: |
-| write attributes |:green_heart: |:no_entry: [#534](https://github.com/eclipse/leshan/issues/534) |
+| write attributes |:green_heart: |:green_heart: |
 
 | New data type |tlv|txt|json|cbor|senml-json|senml-cbor|
 |-|-|-|-|-|-|-|
@@ -49,23 +49,24 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 | Read-Composite | :green_heart:  |
 | Write-Composite | :green_heart:  |
 
-| New Information reporting ||
-|-|-|
-| Send | :green_heart:  |
-| Observe-Composite | :green_heart: |
-| Cancel-Observe-Composite | :green_heart:|
+| New Information reporting | Server | Client |
+|-|-| - |
+| Send | :green_heart:  |:green_heart: |
+| Observe-Composite | :green_heart: |:green_heart: |
+| Cancel-Observe-Composite | :green_heart:|:green_heart: |
+| Write Attribute for Observe-Composite | :green_heart: | :no_entry:  |
 
 |Security||
 |-|-|
 |OSCORE| :yellow_heart: (**experimental**) [#725](https://github.com/eclipse/leshan/issues/725#issuecomment-1179011055) |
 |Certificate Usage| :green_heart: |
 
-|New Attributes ||
-|-|-|
-|short server id| :green_heart: |
-| server URI|  :green_heart: |
-| enabler version|  :green_heart: |
-| epmin/epmax |  :green_heart: |
+|New Attributes | Client | Server |
+|-|-|-|
+|short server id| :green_heart: | :green_heart: |
+| server URI|  :green_heart: | :green_heart: |
+| enabler version|  :green_heart: | :green_heart: |
+| epmin/epmax |  :no_entry: |:green_heart: |
 
 | New Transport Binding ||
 |-|-|
