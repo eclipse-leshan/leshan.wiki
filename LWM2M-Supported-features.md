@@ -23,15 +23,15 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | Execute | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | Create | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | Delete | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
-| Write attributes | :green_heart: | :no_entry: [#534](https://github.com/eclipse/leshan/issues/534) | :yellow_heart: [#341](https://github.com/eclipse/leshan/issues/341)| :no_entry: |
-| Discover | :green_heart: | :yellow_heart: [#534](https://github.com/eclipse/leshan/issues/534) |:yellow_heart: [#536](https://github.com/eclipse/leshan/issues/536)|:yellow_heart: |
+| Write attributes | :green_heart: | :green_heart: (since 2.0)  | :yellow_heart: [#341](https://github.com/eclipse/leshan/issues/341)| :green_heart: (since 2.0) |
+| Discover | :green_heart: | :green_heart: (since 2.0) |:yellow_heart: [#536](https://github.com/eclipse/leshan/issues/536)|:green_heart: (since 2.0) |
 
 ## Information Reporting
 |   | Server | Client | Server Demo | Client Demo |
 | ------------- | ------------- | ------------- |------------- |------------- |
 | Observe | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
 | Passive Cancel observation | :green_heart: | :green_heart: | :green_heart: | :green_heart: |
-| Active Cancel observation | :green_heart: | :green_heart: | :no_entry: | :green_heart: |
+| Active Cancel observation | :green_heart: | :green_heart:  | :green_heart: (since 2.0) | :green_heart: |
 | Notify | :green_heart: | :yellow_heart: [#596](https://github.com/eclipse/leshan/issues/596) | :green_heart: | :yellow_heart: [#596](https://github.com/eclipse/leshan/issues/596) |
 
 # Format
@@ -91,8 +91,8 @@ Keep in mind that sometimes features are supported by Leshan but not yet present
 | ------------- | ------------- | ------------- |
 | Version | :green_heart: | :green_heart: |
 | Dimension | :green_heart: | :green_heart: (since 2.0) |
-| Minimum Period | :green_heart: | :no_entry: |
-| Maximum Period | :green_heart: | :no_entry: |
-| Greate Than | :green_heart: | :no_entry: |
-| Less Than | :green_heart: | :no_entry: |
-| Step | :green_heart: | :no_entry: |
+| Minimum Period | :green_heart: | :green_heart: (since 2.0) |
+| Maximum Period | :green_heart: | :green_heart: (since 2.0) |
+| Greater Than |:green_heart: | :green_heart: (since 2.0) |
+| Less Than |:green_heart: | :green_heart: (since 2.0) |
+| Step |:green_heart: | :green_heart: (since 2.0) |
