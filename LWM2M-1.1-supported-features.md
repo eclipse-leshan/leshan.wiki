@@ -58,7 +58,7 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 
 |Security||
 |-|-|
-|OSCORE| :yellow_heart: (**experimental**) [#725](https://github.com/eclipse/leshan/issues/725#issuecomment-1179011055) |
+|OSCORE| :test_tube: (**experimental**) [#725](https://github.com/eclipse/leshan/issues/725#issuecomment-1179011055) |
 |Certificate Usage| :green_heart: |
 
 |New Attributes | Client | Server |
@@ -70,6 +70,6 @@ _(LWM2M 1.1 augments the LWM2M 1.0, look at [this page](https://github.com/eclip
 
 | New Transport Binding ||
 |-|-|
-| TCP |:no_entry: |
+| TCP |:test_tube: (**experimental**) [#1528](https://github.com/eclipse-leshan/leshan/pull/1528) [#1607](https://github.com/eclipse-leshan/leshan/pull/1607)|
 |LoRaWAN |:no_entry: |
 |CIoT|:no_entry: |
