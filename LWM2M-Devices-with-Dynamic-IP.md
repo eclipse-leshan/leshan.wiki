@@ -20,7 +20,7 @@ This should be OK with Leshan, you should look at [[LWM2M-Observe#requestnotific
 Using **Queue mode**, this is [mandatory](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues/391) and this `Update` request **MUST** be done before any other communications. If device doesn't do it, its registration will not be updated on `Notification` or `Send` requests which could lead to some behavior issue at Leshan side.
 
 
-## My device does send `Update` on wake-up, what should I do ?
+## My device doesn't send `Update` on wake-up, what should I do ?
 
 **You SHOULD fix your device behavior** because it doesn't fully comply the LWM2M specification and so could lead to interoperability issue.
 
