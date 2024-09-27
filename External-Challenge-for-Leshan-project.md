@@ -65,11 +65,12 @@ Some tracks :
 
  - [JSSE provide `DTLS` support at least since Java11](https://docs.oracle.com/en/java/javase/11/security/java-secure-socket-extension-jsse-reference-guide.html#GUID-93DEEE16-0B70-40E5-BBE7-55C3FD432345)  
  - [BountyCastle](https://www.bouncycastle.org/java.html) has _"Lightweight APIs for ... DTLS (RFC 6347/ RFC 4347)."_ ([eclipse security opinion about it](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/4426))
- - [JNFAJ](https://snf4j.org/) ?
  - Using Native library ? like [mbedtls](https://github.com/open-coap/java-coap/tree/master/coap-mbedtls), ...
 
  Note that **java-coap** are using the mbedtls binding. Main maintainers says : 
 _"**mbedtls** is an actively developed, with many security experts (I happend to work with them in my previous work)."_
+
+ [That repository](https://github.com/sbernard31/thermos) is an attempt to collect information and find a solution about that. 
 
 #### In an Ideal world :
 
