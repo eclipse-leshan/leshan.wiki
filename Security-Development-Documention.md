@@ -2,9 +2,13 @@
 
 The sandbox run over Debian stable and [unattended-upgrades](https://wiki.debian.org/UnattendedUpgrades) is used to keep the OS up to date allowing reboot if needed at 2:00.
 
-Eclipse foundation provides [upguard](https://www.upguard.com/) tooling to enforce security. (login at https://cyber-risk.upguard.com/)
+We also have Jenkins [jobs which check for dependency vulnerabilities :detective: ](https://ci.eclipse.org/leshan/job/leshan-weekly/).
 
-The sandbox does handle any sensitive data or doesn't have any specific right or privilege to access to eclipse foundation resource. 
+For Security concerning Leshan Library, see our [Security Policy :scroll: ](https://github.com/eclipse-leshan/leshan/security/policy).
+
+Eclipse foundation provides [upguard](https://www.upguard.com/) tooling to enforce sandbox security. (login at https://cyber-risk.upguard.com/)
+
+The sandbox does not handle any sensitive data or doesn't have any specific right or privilege to access to eclipse foundation resource. 
 
 Here some tools used to check configuration of Leshan sandbox hosted at https://leshan.eclipseprojects.io to try to follow security standard.
 
