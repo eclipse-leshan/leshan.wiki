@@ -20,6 +20,8 @@ Here some tools used to check configuration of Leshan sandbox hosted at https://
 | Immuniweb SSL Tests | :heavy_check_mark:  **A+** (06 Nov 2024) | https://www.immuniweb.com/ssl/leshan.eclipseprojects.io/EnXfNTsb/| |
 | Immuniweb Website Tests | :x:  **C** (06 Nov 2024) |https://www.immuniweb.com/websec/leshan.eclipseprojects.io/dJuBr5PI/ | Mainly because we are using Vue 2.7.16 with no more update ... see need to work on it [#1665](https://github.com/eclipse-leshan/leshan/issues/1665#issuecomment-2437847924)|
 
+This can also be used : https://www.hardenize.com/report/leshan.eclipseprojects.io 
+
 Here is a list of possible improvements : 
 
 | Criticity |  Improvement | Component | Comments |
