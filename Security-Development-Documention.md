@@ -22,6 +22,8 @@ Here some tools used to check configuration of Leshan sandbox hosted at https://
 
 This can also be used : https://www.hardenize.com/report/leshan.eclipseprojects.io 
 
+We should also use same kind of tools for enhance SSH Security. (We don't know if there is good safe one)
+
 Here is a list of possible improvements : 
 
 | Criticity |  Improvement | Component | Comments |
