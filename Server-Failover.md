@@ -3,7 +3,7 @@ This page aims to explain how Leshan Server behave after a restart/crash or rebo
 # Persistent state
 
 Here is a short description of what could be persisted or not with Leshan.
-- At **DTLS/Scandium** level : By default there is no persisted state. DTLS session or connection is not persisted. Scandium provide a way to persist Session but we have never tested it. (see below for more details)
+- At **DTLS/Scandium** level : By default there is no persisted state. DTLS session or connection is not persisted. Scandium provide a way to persist Session. (see below for more details)
 - At **CoAP/Californium** level : The only state which can be persisted is about observation. MID/Token for short living request cannot be persist.
 - At **LWM2M/Leshan** level : we can persist registrations, observations, bootstrap configuration and security information by implemented corresponding store.
 
