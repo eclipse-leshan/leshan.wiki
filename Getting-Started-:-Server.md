@@ -2,14 +2,16 @@ Here you will see how to code your own LWM2M server with Leshan.
 
 ## Get Leshan
 To develop your server you need to use the `leshan-server-cf` module.
-To know the [last 1.x version](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22leshan-server-cf%22).
+
+**IMPORTANT:** To use this getting started guide, use the latest 1.x version: https://central.sonatype.com/artifact/org.eclipse.leshan/leshan-server-cf/1.5.0.
+
 ### Using maven 
 ```xml
 <dependencies>
     <dependency>
         <groupId>org.eclipse.leshan</groupId>
         <artifactId>leshan-server-cf</artifactId>
-        <version><!-- use the last version --></version>                  
+        <version>1.5.0</version>                  
     </dependency>
     <!-- add any slf4j backend, here we use one of the smallest one: slf4j-simple -->
     <dependency>
