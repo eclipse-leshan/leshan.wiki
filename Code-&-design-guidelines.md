@@ -33,6 +33,12 @@ If your projects are already imported in eclipse, you should close eclipse befor
 * javadoc on API public methods
 * favour final keyword only for class attributes
 
+Every class with custom equals/hashcode(or something like this) should be tested using [EqualsVerifier](https://jqno.nl/equalsverifier/). In Leshan, this ensures that the equals and hashCode implementations comply with their respective contracts. EqualsVerifier is a library designed specifically for thoroughly testing these methods.
+To meet these requirements:
+* hashCode and equals methods must be declared as final to prevent unexpected behavior in subclasses.
+* The equals method should use the instanceof operator to verify the object's type and utilize equals for field-by-field comparison.
+* For classes designed to be extended, the [canEqual](https://www.artima.com/articles/how-to-write-an-equality-method-in-java) method should be implemented to properly handle equality checks across hierarchies.
+
 ## Tests
 * explicit test name as a sentence in snake case not in camel case: not testSendMessage() but send_a_message_and_expect_a_response()
 
