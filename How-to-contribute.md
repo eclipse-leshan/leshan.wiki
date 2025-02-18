@@ -75,3 +75,6 @@ Just modify your works in the same git branch then push it again.
 You can even rewrite your git history if you want using rebase and push --force : 
 - https://anavarre.net/how-to-rebase-a-github-pull-request/
 - https://help.github.com/articles/about-git-rebase/
+
+## Security
+Basic security knowledge is appreciated, you could have look at [Security Basis](https://github.com/eclipse-leshan/leshan/wiki/Security-Development-Documention#security-basis) documentation.
