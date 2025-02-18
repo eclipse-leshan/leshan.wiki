@@ -1,3 +1,20 @@
+# Security Basis 
+
+Leshan contributors but mainly committers are encouraged to learn basic about design secure software.
+They should at least read that basic principals : 
+* **economy of mechanism** (keep the design as simple and small as practical, e.g., by adopting sweeping simplifications)
+* **fail-safe defaults** (access decisions should deny by default, and projects' installation should be secure by default)
+* **complete mediation** (every access that might be limited must be checked for authority and be non-bypassable)
+* **open design** (security mechanisms should not depend on attacker ignorance of its design, but instead on more easily protected and changed information like keys and passwords)
+* **separation of privilege** (ideally, access to important objects should depend on more than one condition, so that defeating one protection system won't enable complete access. E.G., multi-factor authentication, such as requiring both a password and a hardware token, is stronger than single-factor authentication)
+* **least privilege** (processes should operate with the least privilege necessary)
+* **least common mechanism** (the design should minimize the mechanisms common to more than one user and depended on by all users, e.g., directories for temporary files)
+* **psychological acceptability** (the human interface must be designed for ease of use - designing for "least astonishment" can help)
+* **limited attack surface** (the attack surface - the set of the different points where an attacker can try to enter or extract data - should be limited)
+* **input validation with allowlists** (inputs should typically be checked to determine if they are valid before they are accepted; this validation should use allowlists (which only accept known-good values), not denylists (which attempt to list known-bad values)). 
+
+Ideally committer should follow the [Secure Software Development Fundamentals](https://openssf.org/edx-courses/) course  which is a free set of three courses that explain how to develop more secure software.
+
 # Leshan Sandbox
 
 The sandbox run over Debian stable and [unattended-upgrades](https://wiki.debian.org/UnattendedUpgrades) is used to keep the OS up to date allowing reboot if needed at 2:00.
