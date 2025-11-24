@@ -64,7 +64,7 @@ But I don't know if there is viable alternative for `DTLS`...
 Some tracks : 
 
  - [JSSE provide `DTLS` support at least since Java11](https://docs.oracle.com/en/java/javase/11/security/java-secure-socket-extension-jsse-reference-guide.html#GUID-93DEEE16-0B70-40E5-BBE7-55C3FD432345)  
- - [BountyCastle](https://www.bouncycastle.org/java.html) has _"Lightweight APIs for ... DTLS (RFC 6347/ RFC 4347)."_ ([eclipse security opinion about it](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/4426))
+ - [BountyCastle](https://www.bouncycastle.org/java.html) has _"Lightweight APIs for ... DTLS (RFC 6347/ RFC 4347)."_ ([eclipse security opinion about it](https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/4426)) and some experimentation started in Leshan [at client](https://github.com/eclipse-leshan/leshan/pull/1713) and [server](https://github.com/eclipse-leshan/leshan/pull/1717) side.
  - Using Native library ? like [mbedtls](https://github.com/open-coap/java-coap/tree/master/coap-mbedtls), ...
 
  Note that **java-coap** are using the mbedtls binding. Main maintainers says : 
