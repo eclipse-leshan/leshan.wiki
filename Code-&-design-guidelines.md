@@ -53,6 +53,6 @@ To meet these requirements:
 * never optimize upfront: "premature optimization is the root of all evil"
 
 ## Git
-* avoid merge commits, rebase your work on top of the master before pushing a pull-request
+* avoid merge commits, rebase your work on top of the `main` before pushing a pull-request
 * Do not hesitate to refer issue in commit summary line using this syntax : **GH-${issue_number}** (e.g. [GH-830](https://github.com/eclipse/leshan/issues/830))
 * Summary line (first commit line) MUST be 72 characters or less.
