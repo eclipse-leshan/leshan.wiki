@@ -13,7 +13,7 @@ This version of the specification is implemented by the current stable release o
 - `LWM2M v1.0` [(pdf)](https://www.openmobilealliance.org/release/LightweightM2M/V1_0-20170208-A/OMA-TS-LightweightM2M-V1_0-20170208-A.pdf)
 
 ## Lightweight M2M v1.1.x
-This specification version is currently in development in **Leshan v2.0.0-Mx**. (current `master`)
+This specification version is currently in development in **Leshan v2.0.0-Mx**. (current `main`)
 
 - `LWM2M v1.1.1` : Core [(html)](https://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Core-V1_1_1-20190617-A.html) [(pdf)](https://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/OMA-TS-LightweightM2M_Core-V1_1_1-20190617-A.pdf) / Transport [(html)](https://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Transport-V1_1_1-20190617-A.html) [(pdf)](https://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/OMA-TS-LightweightM2M_Transport-V1_1_1-20190617-A.pdf)  _- latest v1.1.x_
 - `LWM2M v1.1` : Core [(html)](https://www.openmobilealliance.org/release/LightweightM2M/V1_1-20180710-A/HTML-Version/OMA-TS-LightweightM2M_Core-V1_1-20180710-A.html) [(pdf)](https://www.openmobilealliance.org/release/LightweightM2M/V1_1-20180710-A/PDF-version/OMA-TS-LightweightM2M_Core-V1_1-20180710-A.pdf) / Transport [(html)](https://www.openmobilealliance.org/release/LightweightM2M/V1_1-20180710-A/HTML-Version/OMA-TS-LightweightM2M_Transport-V1_1-20180710-A.html) [(pdf)](https://www.openmobilealliance.org/release/LightweightM2M/V1_1-20180710-A/PDF-version/OMA-TS-LightweightM2M_Transport-V1_1-20180710-A.pdf)
